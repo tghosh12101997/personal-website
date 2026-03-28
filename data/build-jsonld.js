@@ -3,6 +3,7 @@
  * Reads data/profile.json and outputs Schema.org JSON-LD (@graph) to stdout.
  * Use to regenerate the <script type="application/ld+json"> block in index.html.
  * Run: node data/build-jsonld.js
+ * To write the output into index.html: node data/inject-jsonld.js
  */
 
 const fs = require("fs");
@@ -18,6 +19,21 @@ const projects = profile.projects || [];
 const thesis = profile.thesis || {};
 const knowsAbout = profile.knowsAbout || [];
 const certifications = profile.certifications || [];
+
+function projectDescription(p) {
+  if (p.problem && p.solution) {
+    const parts = [`Problem: ${p.problem}`, `Solution: ${p.solution}`];
+    if (p.outcome) parts.push(`Outcome: ${p.outcome}`);
+    return parts.join(" ");
+  }
+  return p.description || "";
+}
+
+function projectDateCreated(p) {
+  const d = p.date || "";
+  const first = d.split("–")[0]?.trim() || d.split("-")[0]?.trim() || d;
+  return first || undefined;
+}
 
 const graph = [
   {
@@ -42,7 +58,11 @@ const graph = [
     alumniOf: (education || []).slice(0, 2).map((e) => ({
       "@type": "CollegeOrUniversity",
       name: e.institution,
-      address: { "@type": "PostalAddress", addressLocality: e.location?.split(",")[0] || "", addressCountry: e.location?.includes("Germany") ? "DE" : "IN" },
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: e.location?.split(",")[0]?.trim() || "",
+        addressCountry: e.location?.includes("Germany") ? "DE" : "IN",
+      },
     })),
     knowsAbout: knowsAbout,
     hasCredential: (certifications || []).map((name) => ({
@@ -50,12 +70,21 @@ const graph = [
       credentialCategory: "professional certification",
       name,
     })),
-    mainEntityOfPage: { "@type": "ProfilePage", description: "Professional profile and resume of " + person.name + ", " + person.jobTitle + "." },
+    mainEntityOfPage: {
+      "@type": "ProfilePage",
+      description:
+        "Professional profile and resume of " +
+        person.name +
+        ", " +
+        person.jobTitle +
+        ".",
+    },
   },
   {
     "@type": "ItemList",
     name: "Work Experience",
-    itemListElement: experience.slice(0, 8).map((exp, i) => ({
+    description: "Professional experience timeline",
+    itemListElement: experience.map((exp, i) => ({
       "@type": "ListItem",
       position: i + 1,
       item: {
@@ -93,8 +122,8 @@ const graph = [
       item: {
         "@type": "CreativeWork",
         name: p.name,
-        dateCreated: p.date?.split("–")[0]?.trim() || p.date,
-        description: p.description,
+        dateCreated: projectDateCreated(p),
+        description: projectDescription(p),
         keywords: Array.isArray(p.keywords) ? p.keywords.join(", ") : p.keywords,
       },
     })),
@@ -102,13 +131,16 @@ const graph = [
 ];
 
 if (thesis.title) {
+  const kw = Array.isArray(thesis.keywords) ? thesis.keywords.join(", ") : thesis.keywords;
   graph.push({
     "@type": "ScholarlyArticle",
     name: thesis.title,
     dateCreated: thesis.date,
     author: { "@id": "#person" },
-    description: "FAIR-compliant research data infrastructure and knowledge graph for DRACO laser experiment.",
-    keywords: Array.isArray(thesis.keywords) ? thesis.keywords.join(", ") : thesis.keywords,
+    description:
+      thesis.scholarlyDescription ||
+      "FAIR-compliant research data infrastructure and knowledge graph for DRACO laser experiment.",
+    keywords: kw,
   });
 }
 

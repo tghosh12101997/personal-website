@@ -3,8 +3,8 @@
   "person": {
     "name": "Tathagata Ghosh",
     "jobTitle": "Data Engineer",
-    "headline": "Data Engineer | Knowledge Graphs, ETL, Python, SQL, Cloud & Analytics Platforms",
-    "summary": "Building reliable, scalable, and well-governed data systems that turn complex, unstructured information into usable products.",
+    "headline": "Data engineer · Semantics, pipelines, and governed data systems",
+    "summary": "Data engineer focused on knowledge graphs, FAIR research data, and reliable cloud and application data systems. Python, SQL, ETL, GCP.",
     "email": ["tghosh12101997@gmail.com", "gh.tathagata@gmail.com"],
     "telephone": "+49 152 0825 8194",
     "location": {
@@ -35,7 +35,7 @@
       "location": "Visakhapatnam, India (Remote)",
       "startDate": "2024-10",
       "endDate": null,
-      "description": "Multi-tenant SaaS for workforce/operations management. React, Node.js, FastAPI, Flask, MongoDB, Docker. PaddleOCR, local LLM. JWT, RBAC, audit logging. Ant Design, Mantine, Recharts, Framer Motion."
+      "description": "Multi-tenant SaaS for workforce and operations management (platform in active development, roughly ~70% complete). Microservices: React, Node.js, FastAPI, Flask, MongoDB, Docker Compose (4+ services). JWT with refresh, RBAC, rate limiting, audit logging, tenant-isolated storage. Dashboards: Ant Design, Mantine, Recharts, Framer Motion; job/workflow pipelines. AI-assisted document processing: PaddleOCR, local LLM classification and extraction."
     },
     {
       "role": "Data Science and Visualization Student Assistant",
@@ -43,7 +43,7 @@
       "location": "Dresden, Germany",
       "startDate": "2024-04",
       "endDate": "2025-03",
-      "description": "DRACO DataMaster: FAIR-compliant research data infrastructure. MongoDB, MinIO, RDF/OWL, Protégé. ETL pipelines, InfluxDB, Grafana. OUTPUT2024."
+      "description": "DRACO DataMaster: FAIR-oriented research data infrastructure for the DRACO laser experiment. PostgreSQL to MongoDB with ontology-driven schema; CEPH/MinIO at terabyte scale; knowledge graph RDF/JSON-LD and OWL in Protégé; ETL in Python (ThreadPoolExecutor); InfluxDB and Grafana for monitoring. Presented RDM work at OUTPUT2024 (TU Dresden)."
     },
     {
       "role": "Student RPA Developer — GCP focus",
@@ -51,7 +51,7 @@
       "location": "Magdeburg, Germany",
       "startDate": "2024-02",
       "endDate": "2024-11",
-      "description": "Cognitive RPA HR toolkit. Document AI, Vertex AI, BigQuery TF-IDF, Cloud Composer. 75% reduction in screening time. Terraform, Cloud Run, Looker Studio."
+      "description": "Cognitive RPA HR proof-of-concept: Flask portal, Google Document AI and Vertex AI NLP for skills/education extraction (project documentation cites ~40% better parsing than typical ATS). BigQuery with TF-IDF and cosine similarity; Cloud Function for top-five applicant–job matches; Cloud Composer (Airflow) orchestration; Terraform, Docker, Cloud Run; Looker Studio and Stackdriver. 75% reduction in initial screening time for the evaluated workflow."
     },
     {
       "role": "Wissenschaftlicher Hilfskraft (Research Data Management)",
@@ -59,7 +59,7 @@
       "location": "Magdeburg, Germany",
       "startDate": "2023-03",
       "endDate": "2023-09",
-      "description": "DMPs (FAIR/CARE), RDMO, RADAR, bilingual RDM websites, legal/ethical data handling."
+      "description": "Data Management Plans (FAIR/CARE); evaluated RDMO and RADAR; revamped bilingual RDM websites; supported legal and ethical data handling for scientific projects."
     },
     {
       "role": "Technischer Mitarbeiter IT (Datenintegrationszentrum, MIRACUM)",
@@ -67,7 +67,7 @@
       "location": "Magdeburg, Germany",
       "startDate": "2022-05",
       "endDate": "2022-12",
-      "description": "Healthcare data, FHIR, OMOP, Python ETL, PostgreSQL, MIRACUM project."
+      "description": "Healthcare data integration for Project MIRACUM: FHIR server research and implementation; OMOP for medical informatics support; Python ETL and PostgreSQL for transform, store, and reporting; deployment in local and intranet environments."
     },
     {
       "role": "Accenture Google Cloud Winter School",
@@ -75,7 +75,7 @@
       "location": "Germany",
       "startDate": "2023-02",
       "endDate": "2023-03",
-      "description": "Cloud foundations, Google Cloud technologies, complex application examples."
+      "description": "Cloud operations foundations and hands-on Google Cloud technologies with complex application scenarios."
     },
     {
       "role": "Real-Time Analyst · Fraud Prevention Representative",
@@ -83,7 +83,7 @@
       "location": "Ahmedabad, India",
       "startDate": "2020-01",
       "endDate": "2021-09",
-      "description": "IEX NICE, Aspect WFM, workforce scheduling, fraud prevention (AirBnB)."
+      "description": "Real-Time Analyst (Nov 2020–Sep 2021): IEX NICE, Aspect WFM, workforce scheduling, intraday service-level monitoring, remote team coordination. Fraud Prevention Representative (Jan–Oct 2020): Airbnb fraud prevention via chat and email."
     },
     {
       "role": "Trainee Mechanical Engineer",
@@ -91,7 +91,7 @@
       "location": "Visakhapatnam, India",
       "startDate": "2019-08",
       "endDate": "2019-12",
-      "description": "Compliance, safety, site supervision."
+      "description": "Mechanical execution per contract; client coordination; safety; work breakdown structure; site supervision."
     },
     {
       "role": "Executive Trainee",
@@ -99,7 +99,7 @@
       "location": "Visakhapatnam, India",
       "startDate": "2019-02",
       "endDate": "2019-08",
-      "description": "Lean, Six Sigma, JIT. ~45% defect reduction, Kanban, real-time dashboards."
+      "description": "Lean (Kanban), Six Sigma (DMAIC), JIT; ~45% defect reduction in four months, ~30% improvement in on-time shipment, near-zero missing-garment incidents; cutting-to-stitching handover ≤30 minutes; real-time WIP/throughput dashboards; QA hub and barcode staging."
     },
     {
       "role": "Co-Founder & President",
@@ -107,7 +107,7 @@
       "location": "Visakhapatnam, India",
       "startDate": "2016-09",
       "endDate": "2019-04",
-      "description": "National Ornithopter workshop, 150+ participants, 3 states."
+      "description": "Founded the club; national-level ornithopter workshop with 150+ participants from three states; president through 2019."
     },
     {
       "role": "Summer Intern (Quality Assurance)",
@@ -115,7 +115,7 @@
       "location": "Jamshedpur, India",
       "startDate": "2018-05",
       "endDate": "2018-06",
-      "description": "Process validation, CNC machine, QA department."
+      "description": "Process validation for CNC equipment in the QA department (internship project)."
     }
   ],
   "education": [
@@ -126,7 +126,7 @@
       "startDate": "2021-04",
       "endDate": "2025-03",
       "specializations": ["Databases", "In-Memory Technology", "System Architecture", "DevOps"],
-      "thesis": "DRACO DataMaster — FAIR-compliant research data infrastructure and knowledge graph (HZDR)."
+      "thesis": "DRACO DataMaster — FAIR research data infrastructure and knowledge graph (HZDR)."
     },
     {
       "degree": "B.Tech Mechanical Engineering",
@@ -142,7 +142,10 @@
       "name": "OttoBot — Transformer-based Educational Chatbot",
       "date": "2023-11 – 2024-02",
       "organization": "OVGU Magdeburg",
-      "description": "RAG chatbot for OVGU policies. LangChain, Llama-2, HuggingFace, FAISS, Streamlit.",
+      "problem": "Students and staff need fast, accurate answers about OVGU policies without hunting PDFs and portals.",
+      "solution": "RAG chatbot with LangChain, Llama-2, HuggingFace embeddings, FAISS, crawlers and Unstructured URL Loader, Streamlit UI—open-source end to end.",
+      "outcome": "Context-aware answers grounded in ingested university content (see paper).",
+      "description": "RAG chatbot for OVGU policies and procedures. LangChain, Llama-2, HuggingFace, FAISS, Streamlit.",
       "keywords": ["Llama-2", "LangChain", "HuggingFace", "FAISS", "RAG", "Streamlit", "Python"],
       "url": "project/OTTOBoT.pdf"
     },
@@ -150,6 +153,9 @@
       "name": "OCR Strategy for Keyword Extraction & Slide Recommendation",
       "date": "2022-11 – 2023-02",
       "organization": "OVGU Magdeburg",
+      "problem": "SQLValidator users need targeted feedback linking mistakes to the right lecture slides during online exercises.",
+      "solution": "OCR (Tesseract) to keywords, TF-IDF and cosine similarity to rank slides; preprocessing, bilingual stop-word handling, tuned similarity threshold.",
+      "outcome": "72% precision on English slide recommendations in the evaluated setup.",
       "description": "SQLValidator recommendation subsystem. Tesseract, TF-IDF, cosine similarity, 72% precision.",
       "keywords": ["Tesseract", "OCR", "TF-IDF", "Cosine Similarity", "Python", "NLTK", "PyQt"],
       "url": "project/ocr.pdf"
@@ -158,6 +164,9 @@
       "name": "Project Partner Recommendation System (Big Five)",
       "date": "2022-05 – 2022-10",
       "organization": "IEEE WCCCT 2023",
+      "problem": "Course projects fail when team personalities and preferences are misaligned.",
+      "solution": "Big Five questionnaire plus collaborative filtering and utility-based recommendation so teams stay within an academic score band while matching collaboration style.",
+      "outcome": "Co-authored IEEE WCCCT 2023 paper with Chukwuka Victor Obionwu, Damanpreet Singh Walia, Taruna Tiwari, David Broneske, and Gunter Saake.",
       "description": "Team-formation using Big Five personality, collaborative filtering, utility-based recommendation.",
       "keywords": ["Big Five", "Collaborative Filtering", "Recommendation Systems", "KNN", "PHP", "Python"],
       "url": "project/project%20partner.pdf"
@@ -165,19 +174,37 @@
   ],
   "thesis": {
     "title": "DRACO DataMaster: A Metadata-Driven Approach Utilizing Ontologies and Knowledge Graphs for the Laser Particle Acceleration",
+    "shortTitle": "DRACO DataMaster",
+    "subtitle": "A metadata-driven approach using ontologies and knowledge graphs for laser particle acceleration research",
     "date": "2025-02",
     "institution": "Otto-von-Guericke Universität Magdeburg",
     "supervisors": ["Prof. Dr.-Ing. Bernhard Preim (OVGU)", "Dr. Oliver Knodel (HZDR)"],
     "url": "Thesis/Tathagata_Ghosh_236477_Thesis_compressed.pdf",
-    "keywords": ["Python", "MongoDB", "MinIO", "Protégé", "RDFLib", "Streamlit", "PyVis", "Plotly", "Docker"]
+    "scholarlyDescription": "FAIR-compliant research data infrastructure and knowledge graph for the DRACO laser experiment at HZDR. Ontologies, RDF/OWL, automated pipelines from tabular data to knowledge graphs, MongoDB, MinIO, interactive visualization.",
+    "keywords": ["Knowledge graphs", "Ontology", "FAIR", "MongoDB", "Python", "RDFLib", "Streamlit", "PyVis", "Plotly", "Pandas", "NumPy", "NetworkX", "Docker", "MinIO", "Protégé"]
   },
   "skills": {
-    "top": ["JavaScript", "PHP", "Data Warehouse Architecture", "Python", "SQL", "ETL", "Knowledge Graphs"],
     "categories": [
-      { "name": "Scientific SW & Data", "items": "RDF/OWL, FAIR/CARE, ontology engineering, knowledge graphs, Protégé" },
-      { "name": "Languages & Backend", "items": "Python (Pandas, NumPy), SQL, Bash, Flask, FastAPI, Git/GitLab CI, Docker, GCP, MongoDB, MinIO" },
-      { "name": "Frontend & Visualization", "items": "React, PyVis, Streamlit, Looker Studio, Power BI, Grafana, Ant Design, Mantine UI, Recharts" },
-      { "name": "Data & AI", "items": "Vertex AI, Document AI, PaddleOCR, LLM inference, CI/CD, automated testing" }
+      {
+        "name": "Data Engineering",
+        "items": "ETL and data modeling · Python (Pandas, NumPy) · SQL · Bash · MongoDB, MinIO, PostgreSQL · streaming and batch patterns in research and product settings"
+      },
+      {
+        "name": "Knowledge Graphs / Semantics",
+        "items": "RDF, RDFS, OWL · ontology engineering in Protégé · RDFLib · JSON-LD · FAIR and CARE principles · semantic traceability for scientific data"
+      },
+      {
+        "name": "Cloud / DevOps",
+        "items": "GCP (Document AI, Vertex AI, BigQuery, Composer, Cloud Run) · Docker · Terraform · Git / GitLab CI · reproducible pipelines and automated testing"
+      },
+      {
+        "name": "Analytics / Visualization",
+        "items": "Streamlit · PyVis (Vis.js) · Plotly · Recharts · Grafana · Looker Studio · Power BI · Ant Design and Mantine for operational dashboards"
+      },
+      {
+        "name": "Applied AI",
+        "items": "LLM inference and RAG patterns · PaddleOCR · LangChain-style orchestration · embedding and retrieval (e.g. FAISS) where product needs demand it"
+      }
     ]
   },
   "certifications": [
@@ -198,10 +225,20 @@
     "GCP",
     "Ontology",
     "RDF",
-    "OWL"
+    "OWL",
+    "MinIO",
+    "Research Data Management"
   ],
   "references": [
-    { "quote": "… fulfilled the student assistance tasks to the fullest satisfaction. His behavior towards colleagues and research partners was always exemplary.", "author": "Annette Strauch-Davey", "context": "OVGU (RDM website & Egotech training)" },
-    { "quote": "We thank Mr. Ghosh for his performance and wish him all the best for the future.", "author": "Prof. Dr. J. Bernarding & Dr.-Ing. T. Herrmann", "context": "IBMI / DIZ, Otto-von-Guericke-Universität Magdeburg" }
+    {
+      "quote": "… fulfilled the student assistance tasks to the fullest satisfaction. His behavior towards colleagues and research partners was always exemplary.",
+      "author": "Annette Strauch-Davey",
+      "context": "OVGU (RDM website & Egotech training)"
+    },
+    {
+      "quote": "We thank Mr. Ghosh for his performance and wish him all the best for the future.",
+      "author": "Prof. Dr. J. Bernarding & Dr.-Ing. T. Herrmann",
+      "context": "IBMI / DIZ, Otto-von-Guericke-Universität Magdeburg"
+    }
   ]
 }
