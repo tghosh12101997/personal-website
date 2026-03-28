@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tathagata Ghosh — Data Engineer | Knowledge Graphs, ETL, Python, SQL, Cloud</title>
+  <meta name="description" content="Tathagata Ghosh — Data Engineer focused on knowledge graphs, ETL, Python, SQL, cloud & analytics. DRACO DataMaster, FAIR data, Magdeburg, Germany. Open to work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Canonical structured data: single source of truth in data/profile.json; below is Schema.org JSON-LD for SEO and rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#person",
+        "name": "Tathagata Ghosh",
+        "jobTitle": "Data Engineer",
+        "description": "Building reliable, scalable, and well-governed data systems. Knowledge graphs, ETL, Python, SQL, Cloud & Analytics.",
+        "email": "tghosh12101997@gmail.com",
+        "telephone": "+49 152 0825 8194",
+        "url": "https://linkedin.com/in/t-ghosh",
+        "sameAs": ["https://linkedin.com/in/t-ghosh", "https://github.com"],
+        "image": "assets/photo.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Magdeburg", "addressRegion": "Saxony-Anhalt", "addressCountry": "DE" },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Otto-von-Guericke Universität Magdeburg", "address": { "@type": "PostalAddress", "addressLocality": "Magdeburg", "addressCountry": "DE" } },
+          { "@type": "CollegeOrUniversity", "name": "GITAM University", "address": { "@type": "PostalAddress", "addressLocality": "Visakhapatnam", "addressCountry": "IN" } }
+        ],
+        "knowsAbout": ["Data Engineering", "Knowledge Graphs", "ETL", "Python", "SQL", "FAIR principles", "MongoDB", "GCP", "Ontology", "RDF", "OWL"],
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "professional certification", "name": "A Hands-on Introduction to Engineering Simulations" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "professional certification", "name": "SQL" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "professional certification", "name": "Introduction to programming with MATLAB" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "professional certification", "name": "HTML Essential Training" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "professional certification", "name": "Introduction to CSS" }
+        ],
+        "mainEntityOfPage": { "@type": "ProfilePage", "description": "Professional profile and resume of Tathagata Ghosh, Data Engineer." }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Work Experience",
+        "description": "Professional experience timeline",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "Role", "roleName": "Full-Stack Developer (Freelance)", "startDate": "2024-10", "description": "Multi-tenant SaaS, React, Node.js, FastAPI, MongoDB, Docker, PaddleOCR, LLM.", "worksFor": { "@type": "Organization", "name": "OWIPL" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "Role", "roleName": "Data Science and Visualization Student Assistant", "startDate": "2024-04", "endDate": "2025-03", "description": "DRACO DataMaster, FAIR-compliant research data, MongoDB, MinIO, knowledge graphs.", "worksFor": { "@type": "Organization", "name": "Helmholtz-Zentrum Dresden-Rossendorf (HZDR)" } } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "Role", "roleName": "Student RPA Developer — GCP focus", "startDate": "2024-02", "endDate": "2024-11", "description": "Cognitive RPA HR toolkit, Document AI, Vertex AI, BigQuery, 75% screening time reduction.", "worksFor": { "@type": "Organization", "name": "Otto-von-Guericke-Universität Magdeburg" } } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "Role", "roleName": "Wissenschaftlicher Hilfskraft (Research Data Management)", "startDate": "2023-03", "endDate": "2023-09", "worksFor": { "@type": "Organization", "name": "Otto-von-Guericke-Universität Magdeburg" } } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "Role", "roleName": "Technischer Mitarbeiter IT (MIRACUM)", "startDate": "2022-05", "endDate": "2022-12", "worksFor": { "@type": "Organization", "name": "Universitätsmedizin Magdeburg" } } }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Education",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.Sc. Digital Engineering", "startDate": "2021-04", "endDate": "2025-03", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "Otto-von-Guericke Universität Magdeburg" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.Tech Mechanical Engineering", "startDate": "2015-09", "endDate": "2019-04", "recognizedBy": { "@type": "CollegeOrUniversity", "name": "GITAM University" } } }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "Projects",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "OttoBot — Transformer-based Educational Chatbot", "dateCreated": "2023-11", "description": "RAG chatbot for OVGU. LangChain, Llama-2, HuggingFace, FAISS, Streamlit.", "keywords": "RAG, Llama-2, LangChain, Python" } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "OCR Strategy for Keyword Extraction & Slide Recommendation", "dateCreated": "2022-11", "description": "SQLValidator recommendation subsystem. Tesseract, TF-IDF, cosine similarity, 72% precision.", "keywords": "OCR, Tesseract, TF-IDF, Python" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Project Partner Recommendation System (Big Five)", "dateCreated": "2022-05", "description": "Team-formation using Big Five personality, collaborative filtering. IEEE WCCCT 2023.", "keywords": "Recommendation Systems, Big Five, KNN" } }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "name": "DRACO DataMaster: A Metadata-Driven Approach Utilizing Ontologies and Knowledge Graphs for the Laser Particle Acceleration",
+        "dateCreated": "2025-02",
+        "author": { "@id": "#person" },
+        "description": "FAIR-compliant research data infrastructure and knowledge graph for DRACO laser experiment. Ontologies, RDF/OWL, MongoDB, MinIO.",
+        "keywords": "Knowledge graphs, Ontology, FAIR, MongoDB, Python, RDFLib, Streamlit"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="header">
+    <a href="#" class="logo">TG</a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#profile-graph">Graph</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#thesis">Thesis</a>
+      <a href="#skills">Skills</a>
+      <a href="#testimonials">References</a>
+      <a href="#contact">Contact</a>
+      <a href="resume.pdf" class="nav__cv" download>Download CV</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero hero--graph">
+      <div class="hero__graph-wrap">
+        <svg class="hero__graph" viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="var(--accent)"/><stop offset="100%" stop-color="var(--relation)"/></linearGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <!-- Edges from center to nodes -->
+          <path d="M 200 200 L 200 95" class="hero__edge" fill="none"/>
+          <path d="M 200 200 L 305 200" class="hero__edge" fill="none"/>
+          <path d="M 200 200 L 200 305" class="hero__edge" fill="none"/>
+          <path d="M 200 200 L 95 200" class="hero__edge" fill="none"/>
+          <!-- Center node (behind content) -->
+          <circle cx="200" cy="200" r="72" class="hero__center-node"/>
+          <!-- Outer nodes -->
+          <a href="#experience" class="hero__graph-node"><circle cx="200" cy="70" r="28" class="hero__node-circle"/><text x="200" y="76" class="hero__node-label">Experience</text></a>
+          <a href="#projects" class="hero__graph-node"><circle cx="320" cy="200" r="28" class="hero__node-circle"/><text x="320" y="206" class="hero__node-label">Projects</text></a>
+          <a href="#education" class="hero__graph-node"><circle cx="200" cy="330" r="28" class="hero__node-circle"/><text x="200" y="336" class="hero__node-label">Education</text></a>
+          <a href="#contact" class="hero__graph-node"><circle cx="80" cy="200" r="28" class="hero__node-circle"/><text x="80" y="206" class="hero__node-label">Contact</text></a>
+        </svg>
+      </div>
+      <div class="hero__center-content">
+        <div class="hero__text">
+          <p class="hero__greeting">rdf:type → Person</p>
+          <h1 class="hero__name">Tathagata Ghosh</h1>
+          <p class="hero__tagline">Data Engineer | Knowledge Graphs, ETL, Python, SQL, Cloud & Analytics. Building reliable, scalable, and well-governed data systems.</p>
+          <p class="hero__open">Open to Work — Data Engineer / Cloud Data Engineer / Analytics Engineer · Germany / EU (Hybrid or Remote)</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary">Get in touch</a>
+            <a href="resume.pdf" class="btn btn--secondary" download>Download CV</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="assets/photo.png" alt="Tathagata Ghosh" class="hero__photo" width="200" height="200">
+        </div>
+      </div>
+    </section>
+
+    <section class="triples" aria-label="Knowledge graph triples">
+      <h2 class="triples__title">Graph · Key triples</h2>
+      <p class="triples__intro">Subject — predicate → object (semantic relations)</p>
+      <div class="triples__list">
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">worksAt</span><span class="triple__object">OWIPL</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">worksAt</span><span class="triple__object">HZDR</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">studiedAt</span><span class="triple__object">Otto-von-Guericke Universität</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">created</span><span class="triple__object">DRACO DataMaster</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">created</span><span class="triple__object">OttoBot</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">knowsAbout</span><span class="triple__object">Knowledge Graphs</span></div>
+        <div class="triple"><span class="triple__subject">Tathagata</span><span class="triple__predicate">locatedIn</span><span class="triple__object">Magdeburg, Germany</span></div>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="highlights__inner">
+        <div class="highlights__item">
+          <span class="highlights__value">75%</span>
+          <span class="highlights__label">faster screening</span>
+          <span class="highlights__sub">Cognitive RPA HR toolkit (GCP)</span>
+        </div>
+        <div class="highlights__item">
+          <span class="highlights__value">FAIR</span>
+          <span class="highlights__label">research data</span>
+          <span class="highlights__sub">DRACO DataMaster @ HZDR</span>
+        </div>
+        <div class="highlights__item">
+          <span class="highlights__value">M.Sc.</span>
+          <span class="highlights__label">Digital Engineering</span>
+          <span class="highlights__sub">OVGU Magdeburg</span>
+        </div>
+        <div class="highlights__item">
+          <span class="highlights__value">EU</span>
+          <span class="highlights__label">Open to work</span>
+          <span class="highlights__sub">Germany · Hybrid or Remote</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile-graph" class="section graph-section">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>ProfileGraph</h2>
+      <p class="graph-section__intro">Instance of the profile ontology — central node and relations.</p>
+      <div class="graph-viz">
+        <svg class="graph-viz__svg" viewBox="0 0 500 380" aria-label="Profile knowledge graph">
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="var(--relation)"/></marker>
+            <linearGradient id="nodePerson" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#14b8a6"/><stop offset="100%" stop-color="#0d9488"/></linearGradient>
+            <linearGradient id="nodeOrg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#6d28d9"/></linearGradient>
+          </defs>
+          <!-- Edges -->
+          <line x1="250" y1="120" x2="120" y2="100" class="graph-viz__edge" marker-end="url(#arrow)"/>
+          <line x1="250" y1="120" x2="380" y2="100" class="graph-viz__edge" marker-end="url(#arrow)"/>
+          <line x1="250" y1="120" x2="250" y2="260" class="graph-viz__edge" marker-end="url(#arrow)"/>
+          <line x1="250" y1="260" x2="120" y2="280" class="graph-viz__edge" marker-end="url(#arrow)"/>
+          <line x1="250" y1="260" x2="380" y2="280" class="graph-viz__edge" marker-end="url(#arrow)"/>
+          <!-- Center: Person -->
+          <circle cx="250" cy="120" r="42" fill="url(#nodePerson)" class="graph-viz__node graph-viz__node--center"/>
+          <text x="250" y="118" class="graph-viz__label graph-viz__label--center">Tathagata</text>
+          <text x="250" y="132" class="graph-viz__label graph-viz__label--small">Person</text>
+          <!-- Orgs / Projects -->
+          <circle cx="120" cy="100" r="32" fill="url(#nodeOrg)" class="graph-viz__node"/>
+          <text x="120" y="105" class="graph-viz__label">HZDR</text>
+          <circle cx="380" cy="100" r="32" fill="url(#nodeOrg)" class="graph-viz__node"/>
+          <text x="380" y="105" class="graph-viz__label">OVGU</text>
+          <circle cx="250" cy="260" r="32" fill="url(#nodeOrg)" class="graph-viz__node"/>
+          <text x="250" y="265" class="graph-viz__label">OWIPL</text>
+          <circle cx="120" cy="280" r="28" class="graph-viz__node graph-viz__node--project"/>
+          <text x="120" y="285" class="graph-viz__label graph-viz__label--small">DRACO</text>
+          <circle cx="380" cy="280" r="28" class="graph-viz__node graph-viz__node--project"/>
+          <text x="380" y="285" class="graph-viz__label graph-viz__label--small">OttoBot</text>
+          <!-- Edge labels -->
+          <text x="180" y="95" class="graph-viz__edge-label">worksAt</text>
+          <text x="305" y="95" class="graph-viz__edge-label">studiedAt</text>
+          <text x="248" y="195" class="graph-viz__edge-label">worksAt</text>
+          <text x="175" y="275" class="graph-viz__edge-label">created</text>
+          <text x="305" y="275" class="graph-viz__edge-label">created</text>
+        </svg>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>About</h2>
+      <div class="about__content">
+        <p>I'm a Data Engineer at heart, focused on building <strong>reliable, scalable, and well-governed data systems</strong> that turn complex, unstructured information into usable products.</p>
+        <p>My core background is in data engineering, cloud platforms, and metadata-driven architectures—working with Python, SQL, distributed processing, and modern storage layers. At HZDR, I built a FAIR-aligned research data platform (<strong>DRACO DataMaster</strong>) using ontologies, knowledge graphs, MongoDB, and object storage (MinIO) to structure and serve large-scale scientific data for high-energy physics workflows.</p>
+        <p>Alongside this, I work as a freelance engineer for a stealth SaaS startup, contributing to an ERP-style platform where data modeling, visualization, workflow automation, and DevOps converge—including system design, analytics dashboards, API-driven data services, and containerized deployments with Docker.</p>
+        <p>What drives me is building end-to-end data products: from ingestion and modeling, to governance, visualization, and operational reliability. I'm seeking opportunities in the data and cloud engineering domain where I can keep growing while contributing to impactful, production-grade platforms.</p>
+        <p class="about__focus"><strong>Focus areas:</strong> Data Engineering & ETL · Python & SQL · Metadata systems & Knowledge Graphs · Cloud & DevOps (Docker, CI/CD, GCP) · Analytics & Visualization</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Experience</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Full-Stack Developer (Freelance)</span>
+            <span class="timeline__company">OWIPL</span>
+            <span class="timeline__date">Oct 2024 – Present</span>
+            <span class="timeline__place">Visakhapatnam, India (Remote)</span>
+          </div>
+          <div class="timeline__body">
+            <p>Architecting and developing a multi-tenant SaaS platform for workforce and operations management (~70% complete). Designed scalable microservices with React, Node.js, FastAPI, Flask, MongoDB, and Docker. Built an AI-assisted document processing pipeline using PaddleOCR and local LLM inference for classification and structured extraction. Implemented JWT auth with refresh tokens, RBAC, rate-limiting, audit logging, and user-isolated storage. Developed multi-role dashboards (user, organization, admin) with Ant Design, Mantine UI, Recharts, and Framer Motion; job/workflow pipelines with multi-state tracking; and orchestrated 4+ services with Docker Compose and health-check monitoring.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Data Science and Visualization Student Assistant</span>
+            <span class="timeline__company">Helmholtz-Zentrum Dresden-Rossendorf (HZDR)</span>
+            <span class="timeline__date">Apr 2024 – Mar 2025</span>
+            <span class="timeline__place">Dresden, Germany</span>
+          </div>
+          <div class="timeline__body">
+            <p>Built <strong>DRACO DataMaster</strong>—a FAIR-compliant, open-source research data infrastructure for a laser experiment. Migrated PostgreSQL to MongoDB with an ontology-driven schema; stored terabytes in CEPH/MinIO. Developed a knowledge graph with RDF/JSON-LD and Protégé (OWL) for semantic interoperability. Implemented ETL pipelines (Python, ThreadPoolExecutor), InfluxDB + Grafana dashboards for real-time monitoring. Presented RDM solutions at OUTPUT2024 (TU Dresden).</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Student RPA Developer — GCP focus</span>
+            <span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span>
+            <span class="timeline__date">Feb 2024 – Nov 2024</span>
+            <span class="timeline__place">Magdeburg, Germany</span>
+          </div>
+          <div class="timeline__body">
+            <p>Architected a <strong>Cognitive RPA</strong> proof-of-concept: Flask-based portal where candidates submit forms and CVs and get instant role matching via Google Cloud. Document AI & Vertex AI NLP for extracting and normalizing skills/education (≈40% better parsing than typical ATS). BigQuery pipelines with TF-IDF and cosine similarity; Python Cloud Function ranks top-5 applicant–job matches. Cloud Composer (Airflow) orchestrated form → Document AI → Vertex AI → TF-IDF → BigQuery. Terraform, Docker, Cloud Run for IaC and CI/CD. Looker Studio dashboard for application volumes and fit-score distributions; Stackdriver for pipeline monitoring. <strong>75% reduction in initial screening time.</strong></p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Wissenschaftlicher Hilfskraft (Research Data Management)</span>
+            <span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span>
+            <span class="timeline__date">Mar 2023 – Sep 2023</span>
+            <span class="timeline__place">Magdeburg, Germany</span>
+          </div>
+          <div class="timeline__body">
+            <p>Drafted and implemented Data Management Plans (DMPs) following FAIR and CARE principles. Evaluated RDM tools (RDMO, RADAR) and revamped bilingual RDM websites for improved accessibility. Supported legal and ethical data handling for scientific projects.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Technischer Mitarbeiter IT (Datenintegrationszentrum, MIRACUM)</span>
+            <span class="timeline__company">Universitätsmedizin Magdeburg</span>
+            <span class="timeline__date">May 2022 – Dec 2022</span>
+            <span class="timeline__place">Magdeburg, Germany</span>
+          </div>
+          <div class="timeline__body">
+            <p>Utilized healthcare data, standardized documentation, and supported clinical research for Project MIRACUM. Deployed software in local environment and intranet; completed FHIR server research and implementation; implemented OMOP data model for medical informatics students. Python ETL scripts, PostgreSQL for data transformation; collect, store, and retrieve medical data for analysis and reporting.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Accenture Google Cloud Winter School</span>
+            <span class="timeline__company">Magdeburg</span>
+            <span class="timeline__date">Feb 2023 – Mar 2023</span>
+            <span class="timeline__place">Germany</span>
+          </div>
+          <div class="timeline__body">
+            <p>Theoretical foundations for cloud operation and use; hands-on with Google Cloud technologies and complex application examples.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Real-Time Analyst · Fraud Prevention Representative</span>
+            <span class="timeline__company">TTEC</span>
+            <span class="timeline__date">Jan 2020 – Sep 2021</span>
+            <span class="timeline__place">Ahmedabad, India</span>
+          </div>
+          <div class="timeline__body">
+            <p>Real-Time Analyst (Nov 2020 – Sep 2021): Workforce scheduling & planning with IEX NICE & Aspect WFM; real-time management, absenteeism tracking, PTO, intraday SL monitoring; managed teams in remote locations. Fraud Prevention Representative (Jan–Oct 2020): AirBnB fraud prevention—customer chats/emails, fraud identification and resolution, productivity and quality targets, customer experience.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Trainee Mechanical Engineer</span>
+            <span class="timeline__company">Pooja Priya Construction</span>
+            <span class="timeline__date">Aug 2019 – Dec 2019</span>
+            <span class="timeline__place">Visakhapatnam, India</span>
+          </div>
+          <div class="timeline__body">
+            <p>Compliance of mechanical execution per contract; client follow-up; safety standards; work breakdown structure; site supervision.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Executive Trainee</span>
+            <span class="timeline__company">Brandix Apparel Solutions Ltd.</span>
+            <span class="timeline__date">Feb 2019 – Aug 2019</span>
+            <span class="timeline__place">Visakhapatnam, India</span>
+          </div>
+          <div class="timeline__body">
+            <p>End-to-end redesign of garment production workflow using Lean (Kanban), Six Sigma (DMAIC), and JIT. Dynamic line segregation by destination country; color-coded Kanban and batch labels; real-time dashboards (WIP, throughput, staging). Cutting-to-stitching handover ≤30 mins. ~45% defect reduction in 4 months; near-zero missing-garment incidents; ~30% improvement in on-time shipment. QA hub consolidation, barcode scanners, and shipment-ID staging.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Co-Founder & President</span>
+            <span class="timeline__company">GITAM Aeromodelling Club</span>
+            <span class="timeline__date">Sep 2016 – Apr 2019</span>
+            <span class="timeline__place">Visakhapatnam, India</span>
+          </div>
+          <div class="timeline__body">
+            <p>Started Aeromodelling Club at GITAM University; national-level Ornithopter workshop (150+ participants from 3 states); president until 2019.</p>
+          </div>
+        </article>
+        <article class="timeline__item">
+          <div class="timeline__meta">
+            <span class="timeline__role">Summer Intern (Quality Assurance)</span>
+            <span class="timeline__company">Tata Motors</span>
+            <span class="timeline__date">May 2018 – June 2018</span>
+            <span class="timeline__place">Jamshedpur, India</span>
+          </div>
+          <div class="timeline__body">
+            <p>Process validation of CNC machine as part of internship project in QA department.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Projects</h2>
+      <p class="projects__intro">Three selected projects from my work at Otto-von-Guericke Universität Magdeburg: educational chatbots, slide recommendation systems, and team-formation tools.</p>
+      <div class="projects__main">
+        <article class="card card--project card--project-main">
+          <h3>OttoBot — Transformer-based Educational Chatbot</h3>
+          <p class="card__date">Nov 2023 – Feb 2024 · OVGU Magdeburg</p>
+          <p>OttoBot is a university guide at your fingertips: a Transformer-based educational chatbot for Otto-von-Guericke University that answers questions about OVGU policies and procedures using retrieval-augmented generation (RAG). We integrated LangChain with Llama-2, HuggingFace embeddings, and FAISS for semantic search, plus web crawlers and Unstructured URL Loader for ingesting live content. The system combines document loaders, character text splitting, vector stores, and a Streamlit UI—all with open-source tools—to deliver tailored, context-aware answers for students and staff.</p>
+          <ul class="tag-list">
+            <li>Llama-2</li><li>LangChain</li><li>HuggingFace</li><li>FAISS</li><li>RAG</li><li>Streamlit</li><li>Python</li>
+          </ul>
+          <a href="project/OTTOBoT.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
+        </article>
+        <article class="card card--project card--project-main">
+          <h3>OCR Strategy for Keyword Extraction & Slide Recommendation</h3>
+          <p class="card__date">Nov 2022 – Feb 2023 · OVGU Magdeburg</p>
+          <p>A recommendation subsystem for SQLValidator that delivers automatic instructional feedback during online exercise sessions. We used optical character recognition (Tesseract) to extract keywords from lecture slides and exercise sheets, then applied TF-IDF and cosine similarity to map SQL tasks to the most relevant course slides. When a student submits an incorrect solution, the system recommends specific lecture slides to review. The pipeline includes preprocessing (cropping, logo masking), NLTK stop-word removal, keyword dictionaries for German and English, and a 0.2 similarity threshold—achieving 72% precision for English slides.</p>
+          <ul class="tag-list">
+            <li>Tesseract</li><li>OCR</li><li>TF-IDF</li><li>Cosine Similarity</li><li>Python</li><li>NLTK</li><li>PyQt</li>
+          </ul>
+          <a href="project/ocr.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
+        </article>
+        <article class="card card--project card--project-main">
+          <h3>Project Partner Recommendation System (Big Five)</h3>
+          <p class="card__date">May 2022 – Oct 2022 · IEEE WCCCT 2023</p>
+          <p>A team-formation recommendation system for university course projects that addresses the challenge of project breakdowns due to mismatched personalities and preferences. We used a Big Five personality questionnaire to elicit collaboration-relevant traits (neuroticism, agreeableness, conscientiousness, extraversion, openness), then combined collaborative filtering—grouping students with similar personality profiles—with utility-based recommendation so that team academic scores fall within a chosen threshold. The result is academically balanced teams better suited to productive collaboration. Co-authored with Chukwuka Victor Obionwu, Damanpreet Singh Walia, Taruna Tiwari, David Broneske, and Gunter Saake.</p>
+          <ul class="tag-list">
+            <li>Big Five</li><li>Collaborative Filtering</li><li>Recommendation Systems</li><li>KNN</li><li>PHP</li><li>Python</li>
+          </ul>
+          <a href="project/project%20partner.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
+        </article>
+      </div>
+      <div class="projects__other">
+        <h3>Other projects</h3>
+        <p>Credit Card Fraud Detection (BQML, GCP, Google Data Studio) · Apr–Sep 2021</p>
+      </div>
+    </section>
+
+    <section id="education" class="section education">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Education</h2>
+      <div class="education__grid">
+        <article class="card card--edu">
+          <h3>M.Sc. Digital Engineering</h3>
+          <p class="card__org">Otto-von-Guericke Universität Magdeburg</p>
+          <p class="card__date">Apr 2021 – Mar 2025 · Magdeburg, Germany</p>
+          <p>Specializations: Databases, In-Memory Technology, System Architecture, DevOps. Master's thesis: DRACO DataMaster — FAIR-compliant research data infrastructure and knowledge graph (supervised by HZDR).</p>
+        </article>
+        <article class="card card--edu">
+          <h3>B.Tech Mechanical Engineering</h3>
+          <p class="card__org">GITAM University</p>
+          <p class="card__date">Sep 2015 – Apr 2019 · Visakhapatnam, India</p>
+          <p>Specializations: Operation Management, Material Technology, Mechanics, Statistics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="thesis" class="section thesis">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Thesis</h2>
+      <div class="thesis__content">
+        <p class="thesis__title-line"><strong>DRACO DataMaster: A Metadata-Driven Approach Utilizing Ontologies and Knowledge Graphs for the Laser Particle Acceleration</strong></p>
+        <p>Otto-von-Guericke Universität Magdeburg, February 2025. Supervised by Prof. Dr.-Ing. Bernhard Preim (OVGU) and Dr. Oliver Knodel (HZDR).</p>
+        <div class="thesis__abstract">
+          <h3>Abstract</h3>
+          <p>DRACO (Dresden Laser Acceleration Source) is a state-of-the-art high-power ultra-short pulse laser experiment at the Helmholtz-Zentrum Dresden-Rossendorf (HZDR). This thesis develops a <strong>DRACO DataMaster</strong> extension for advanced data handling: an automated pipeline that builds <strong>knowledge graphs</strong> from unsorted tabular data, enriched with metadata via <strong>ontologies</strong> tailored for DRACO experiments. The approach aligns with <strong>FAIR principles</strong> (Findable, Accessible, Interoperable, Reusable), enabling deeper scientific insight through improved data integration, structuring, and visualization—and a robust toolset for data-driven research at HZDR.</p>
+        </div>
+        <div class="thesis__key">
+          <h3>Key contributions</h3>
+          <ul>
+            <li><strong>Knowledge graph–based exploration</strong> — Force-directed layout (Barnes-Hut, O(N log N)) to visualize relationships between experimental entities (devices, shots, measurements).</li>
+            <li><strong>Interactive visualization</strong> — Real-time filtering, parameterized measurement plots, and device-activity views for anomaly detection and validation.</li>
+            <li><strong>Ontology-driven data management</strong> — RDF/OWL ontology (Protégé, RDFLib); MongoDB and MinIO for structured storage; semantic consistency and efficient retrieval.</li>
+            <li><strong>UX & accessibility</strong> — Shneiderman’s mantra, colorblind-safe palettes (Paul Tol), and reproducible pipelines (Git, Docker).</li>
+          </ul>
+        </div>
+        <div class="thesis__research-questions">
+          <h3>Research questions addressed</h3>
+          <ul>
+            <li><strong>RQ1:</strong> How can knowledge graphs enhance the interpretability of complex experimental datasets?</li>
+            <li><strong>RQ2:</strong> What role does interactive visualization play in anomaly detection and validation?</li>
+            <li><strong>RQ3:</strong> How can an ontology-based framework improve data integration, retrieval, and interoperability?</li>
+          </ul>
+        </div>
+        <div class="thesis__tech">
+          <h3>Tech stack</h3>
+          <p>Python 3.9 · MongoDB · MinIO · Protégé (OWL) · RDFLib · Streamlit · PyVis (Vis.js) · Plotly · Pandas · NumPy · NetworkX · Docker</p>
+        </div>
+        <a href="Thesis/Tathagata_Ghosh_236477_Thesis_compressed.pdf" class="btn btn--primary" download>Download full thesis (PDF)</a>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Skills</h2>
+      <div class="skills__grid">
+        <div class="skill-group">
+          <h4>Top skills</h4>
+          <p>JavaScript · PHP · Data Warehouse Architecture · Python · SQL · ETL · Knowledge Graphs</p>
+        </div>
+        <div class="skill-group">
+          <h4>Scientific SW & Data</h4>
+          <p>RDF/OWL, FAIR/CARE principles, ontology engineering, semantic traceability, knowledge graphs, Protégé</p>
+        </div>
+        <div class="skill-group">
+          <h4>Languages & Backend</h4>
+          <p>Python (Pandas, NumPy), SQL, Bash · Flask, FastAPI · Git/GitLab CI, Docker, GCP, MongoDB, MinIO</p>
+        </div>
+        <div class="skill-group">
+          <h4>Frontend & Visualization</h4>
+          <p>React, PyVis (Vis.js), Streamlit · Looker Studio, Power BI, Grafana · Ant Design, Mantine UI, Recharts</p>
+        </div>
+        <div class="skill-group">
+          <h4>Data & AI</h4>
+          <p>Vertex AI, Document AI, PaddleOCR, LLM inference · Reproducible research, CI/CD, automated testing</p>
+        </div>
+        <div class="skill-group">
+          <h4>Certifications</h4>
+          <p>A Hands-on Introduction to Engineering Simulations · SQL · Introduction to programming with MATLAB · HTML Essential Training · Introduction to CSS</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section testimonials">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>References</h2>
+      <div class="testimonials__grid">
+        <blockquote class="testimonial">
+          <p>… fulfilled the student assistance tasks to the fullest satisfaction. His behavior towards colleagues and research partners was always exemplary.</p>
+          <footer>— Annette Strauch-Davey, OVGU (RDM website & Egotech training)</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>We thank Mr. Ghosh for his performance and wish him all the best for the future.</p>
+          <footer>— Prof. Dr. J. Bernarding & Dr.-Ing. T. Herrmann, IBMI / DIZ, Otto-von-Guericke-Universität Magdeburg</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Contact</h2>
+      <p class="contact__text">Open to Data Engineer / Cloud Data Engineer / Analytics Engineer roles in Germany or EU (Hybrid or Remote). Work authorization available. Say hello or share an idea.</p>
+      <div class="contact__links">
+        <a href="mailto:tghosh12101997@gmail.com" class="link">tghosh12101997@gmail.com</a>
+        <a href="mailto:gh.tathagata@gmail.com" class="link">gh.tathagata@gmail.com</a>
+        <a href="tel:+4915208258194" class="link">+49 152 0825 8194</a>
+        <a href="https://linkedin.com/in/t-ghosh" target="_blank" rel="noopener noreferrer" class="link">LinkedIn · t-ghosh</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link">GitHub</a>
+      </div>
+      <p class="contact__location">Magdeburg, Saxony-Anhalt, Germany</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Tathagata Ghosh. Built with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

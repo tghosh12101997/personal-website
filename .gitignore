@@ -1,0 +1,14 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
+.cursor/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Optional: large local exports (uncomment if you prefer not to track)
+# linkedin _resuuume/

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tathagata-ghosh.dev/profile.schema.json",
+  "title": "Professional Profile",
+  "description": "Structured profile data for resume/portfolio — single source of truth for Person, Experience, Education, Projects, Skills, and Schema.org JSON-LD generation.",
+  "type": "object",
+  "properties": {
+    "person": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "jobTitle": { "type": "string" },
+        "headline": { "type": "string" },
+        "summary": { "type": "string" },
+        "email": { "type": "array", "items": { "type": "string", "format": "email" } },
+        "telephone": { "type": "string" },
+        "location": { "type": "object" },
+        "url": { "type": "string", "format": "uri" },
+        "sameAs": { "type": "array", "items": { "type": "string", "format": "uri" } },
+        "image": { "type": "string" },
+        "openToWork": { "type": "object" }
+      }
+    },
+    "highlights": { "type": "array", "items": { "type": "object" } },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": { "type": "string" },
+          "organization": { "type": "string" },
+          "location": { "type": "string" },
+          "startDate": { "type": "string" },
+          "endDate": { "type": ["string", "null"] },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "education": { "type": "array", "items": { "type": "object" } },
+    "projects": { "type": "array", "items": { "type": "object" } },
+    "thesis": { "type": "object" },
+    "skills": { "type": "object" },
+    "certifications": { "type": "array", "items": { "type": "string" } },
+    "knowsAbout": { "type": "array", "items": { "type": "string" } },
+    "references": { "type": "array", "items": { "type": "object" } }
+  }
+}
