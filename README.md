@@ -18,7 +18,7 @@ Then visit `http://localhost:8000`.
 
 ## Customize
 
-- **Resume** — The "Download CV" button and nav link point to `resume.pdf` in the site root. Replace it with your latest CV when you update.
+- **Resume** — The "Download CV" button and nav link point to `Tathagata_Ghosh_Resume.pdf` in the site root. Source: `resume/Tathagata_Ghosh_Resume.html` + `resume/resume-print.css`. Regenerate the PDF with `resume/generate-pdf.ps1` (Chrome required) or print the HTML to PDF — see `resume/README.md`.
 - **Contact** — Email, phone, and LinkedIn are in the Contact section; add your GitHub URL when ready.
 - **Copy** — All sections are filled from your resume; edit `index.html` to tweak wording or add roles/projects.
 - **Colors** — Accent and theme variables are at the top of `styles.css` (teal accent by default).

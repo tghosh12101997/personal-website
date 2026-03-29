@@ -1,0 +1,204 @@
+/* Print-first resume — edit Tathagata_Ghosh_Resume.html for content */
+@page {
+  size: A4;
+  margin: 11mm 14mm;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 10.5pt;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.35;
+  color: #1a1a1a;
+  background: #fff;
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 12mm 14mm;
+}
+
+@media print {
+  body {
+    padding: 0;
+    max-width: none;
+  }
+}
+
+.resume-header {
+  border-bottom: 2px solid #0d9488;
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.65rem;
+}
+
+.resume-name {
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+.resume-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0d9488;
+  margin-top: 0.2rem;
+}
+
+.resume-contact {
+  font-size: 0.82rem;
+  color: #334155;
+  margin-top: 0.35rem;
+  line-height: 1.45;
+}
+
+.resume-contact a {
+  color: #0d9488;
+  text-decoration: none;
+}
+
+h2 {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #475569;
+  margin: 0.65rem 0 0.35rem;
+  padding-bottom: 0.15rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+h2:first-of-type {
+  margin-top: 0.35rem;
+}
+
+.summary {
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-size: 0.8rem;
+  color: #334155;
+}
+
+.skills-row strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.job {
+  margin-bottom: 0.55rem;
+  page-break-inside: avoid;
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+  font-size: 0.88rem;
+}
+
+.job-role {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.job-org {
+  font-weight: 600;
+  color: #475569;
+}
+
+.job-meta {
+  font-size: 0.78rem;
+  color: #64748b;
+  margin-left: auto;
+}
+
+ul.compact {
+  margin: 0.2rem 0 0 1rem;
+  padding: 0;
+  font-size: 0.82rem;
+  color: #334155;
+}
+
+ul.compact li {
+  margin-bottom: 0.15rem;
+}
+
+.projects-compact {
+  font-size: 0.82rem;
+  color: #334155;
+}
+
+.projects-compact dt {
+  font-weight: 700;
+  color: #0f172a;
+  margin-top: 0.35rem;
+}
+
+.projects-compact dt:first-child {
+  margin-top: 0.2rem;
+}
+
+.projects-compact dd {
+  margin: 0.1rem 0 0 0;
+  padding-left: 0;
+}
+
+.edu-line {
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 0.25rem;
+}
+
+.edu-line strong {
+  color: #0f172a;
+}
+
+.interests {
+  font-size: 0.8rem;
+  color: #334155;
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.interests li {
+  margin-bottom: 0.12rem;
+}
+
+.page-break {
+  page-break-before: always;
+  break-before: page;
+}
+
+.note-screen {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 1rem;
+  padding: 0.5rem;
+  background: #f8fafc;
+  border-radius: 4px;
+}
+
+@media print {
+  .note-screen {
+    display: none;
+  }
+}

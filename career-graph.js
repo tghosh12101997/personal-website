@@ -50,7 +50,7 @@
     node('me', 'Tathagata Ghosh', 'person', {
       classes: 'core',
       summary:
-        'Data engineer and full-stack developer: knowledge graphs, FAIR research data, ETL, cloud, and product delivery. Use the filters and phase nodes to explore each chapter of the path.',
+        'Research data infrastructure and stewardship: FAIR-aligned systems, ontologies and knowledge graphs (DRACO DataMaster, HZDR), OVGU RDM, MIRACUM, plus supporting software delivery. Use filters and phase nodes to explore each chapter.',
       link: '#about',
     }),
 
@@ -75,10 +75,10 @@
       link: '#experience',
     }),
 
-    node('mot_hub', 'Why data & digital?', 'motivation', {
+    node('mot_hub', 'Why research data?', 'motivation', {
       classes: 'core',
       summary:
-        'Across Brandix and later TTEC, data showed up everywhere—in operations, quality, workforce decisions, and product and process improvement. The same pattern held across sectors and motivated the move into formal digital and data engineering.',
+        'Across Brandix and TTEC, data consistently underpinned operations, quality, workforce decisions, and improvement work. That pattern across sectors motivated M.Sc. Digital Engineering and a focus on research data infrastructure, FAIR practice, and semantic systems.',
       link: '#about',
     }),
 
@@ -586,7 +586,7 @@
     elTitle.textContent = 'Career graph';
     elType.textContent = 'Interactive';
     elSummary.textContent =
-      'Pan and zoom the canvas. Click a phase to expand that era; click the motivation hub to unpack the “why data” thread. Filter chips focus the view. Click empty space to clear highlights.';
+      'Pan and zoom the canvas. Click a phase to expand that era; tap “Why research data?” to unpack the motivation thread. Filter chips focus the view. Click empty space to clear highlights.';
     elLink.hidden = true;
   }
 

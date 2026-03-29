@@ -584,6 +584,44 @@ a:hover {
   font-size: 0.68rem;
   padding: 0.45rem 0.72rem;
 }
+
+/* Grouped triple rows (Graph · Key triples) */
+.triples__rows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  max-width: min(72rem, 100%);
+  margin: 0 auto;
+  padding: 0.25rem 0.75rem 0.35rem;
+}
+.triples__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0 0.65rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.045);
+}
+.triples__row:last-child {
+  border-bottom: none;
+  padding-bottom: 0.15rem;
+}
+.triples__row--narrative {
+  padding-top: 0.15rem;
+  padding-bottom: 0.2rem;
+  border-bottom: none;
+  opacity: 0.98;
+}
+.triples__rows .triple-chip {
+  font-size: 0.68rem;
+  padding: 0.45rem 0.72rem;
+}
+
 .triple-chip {
   font-family: var(--font-mono);
   font-size: 0.72rem;
@@ -1227,6 +1265,52 @@ a:hover {
   font-weight: 600;
 }
 
+/* Research data interests */
+.research-interests__lead {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  max-width: 42rem;
+  margin: -0.5rem 0 1.25rem;
+}
+
+.research-interests__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 44rem;
+}
+
+.research-interests__list li {
+  position: relative;
+  padding-left: 1.15rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.62;
+  color: var(--text-muted);
+}
+
+.research-interests__list li:last-child {
+  margin-bottom: 0;
+}
+
+.research-interests__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px rgba(20, 184, 166, 0.35);
+}
+
+.research-interests__list strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* Experience timeline — graph spine + nodes */
 .timeline {
   display: flex;
@@ -1441,6 +1525,17 @@ a:hover {
 
 .card__link:hover {
   text-decoration: underline;
+}
+
+.card__link--inline {
+  display: inline;
+  margin: 0;
+  font-weight: 600;
+}
+
+.card--project-flagship {
+  border-color: rgba(20, 184, 166, 0.28);
+  box-shadow: 0 0 0 1px rgba(20, 184, 166, 0.06), 0 20px 48px rgba(0, 0, 0, 0.28);
 }
 
 .tag-list {
@@ -1744,9 +1839,27 @@ a:hover {
   color: var(--text);
   font-weight: 600;
 }
+.skills__intro a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.skills__intro a:hover {
+  color: var(--text);
+}
 .skill-group--technical::before {
   opacity: 0.95;
 }
+
+.skill-group--rdm {
+  border-color: rgba(20, 184, 166, 0.15);
+}
+
+.skill-group--rdm::before {
+  background: linear-gradient(to bottom, #14b8a6, #7c3aed);
+  opacity: 1;
+}
+
 .skill-group--ops {
   border-color: rgba(148, 163, 184, 0.12);
 }
@@ -1998,6 +2111,14 @@ a:hover {
     padding-bottom: 0.35rem;
     -webkit-overflow-scrolling: touch;
     scroll-snap-type: x proximity;
+  }
+  .triples__rows {
+    gap: 0.65rem;
+    padding-inline: 0.5rem;
+  }
+  .triples__row {
+    gap: 0.42rem;
+    padding: 0.25rem 0 0.55rem;
   }
   .triple-chip {
     scroll-snap-align: start;
