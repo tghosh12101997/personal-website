@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tathagata Ghosh — Research Data &amp; Knowledge Graphs | FAIR, Ontologies, RDM</title>
-  <meta name="description" content="Tathagata Ghosh — Research data infrastructure, FAIR stewardship, ontology-driven systems, and knowledge graphs (DRACO DataMaster, HZDR). M.Sc. OVGU. Open to RDM, data stewardship, research software, and PhD paths in Germany/EU.">
+  <title>Tathagata Ghosh — Research Data, Knowledge Graphs & Semantic Decision Support</title>
+  <meta name="description" content="Tathagata Ghosh — research data infrastructure, FAIR stewardship, ontology-driven systems, knowledge graphs, semantic decision support, RDF/SPARQL/SHACL, and reproducible data pipelines. Open to RDM, data stewardship, research software, and PhD paths in Germany/EU.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -18,13 +18,13 @@
         "@id": "#person",
         "name": "Tathagata Ghosh",
         "jobTitle": "Research Data Engineer",
-        "description": "Research data infrastructure and stewardship: FAIR and CARE-aligned practices, metadata and ontology-driven systems, knowledge graphs (RDF/OWL), and reproducible pipelines. HZDR DRACO DataMaster, OVGU RDM. Python, SQL, ETL, MongoDB, MinIO, Docker, GCP.",
+        "description": "Research data infrastructure, FAIR stewardship, ontology-driven systems, knowledge graphs, RDF/SPARQL/SHACL, semantic decision support, and reproducible data pipelines.",
         "email": "tghosh12101997@gmail.com",
         "telephone": "+49 152 0825 8194",
-        "url": "https://linkedin.com/in/t-ghosh",
+        "url": "https://ghoshtathagata.de/",
         "sameAs": [
           "https://linkedin.com/in/t-ghosh",
-          "https://github.com"
+          "https://github.com/tghosh12101997"
         ],
         "image": "assets/photo.png",
         "address": {
@@ -37,20 +37,12 @@
           {
             "@type": "CollegeOrUniversity",
             "name": "Otto-von-Guericke Universität Magdeburg",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Magdeburg",
-              "addressCountry": "DE"
-            }
+            "address": {"@type": "PostalAddress", "addressLocality": "Magdeburg", "addressCountry": "DE"}
           },
           {
             "@type": "CollegeOrUniversity",
             "name": "GITAM University",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Visakhapatnam",
-              "addressCountry": "IN"
-            }
+            "address": {"@type": "PostalAddress", "addressLocality": "Visakhapatnam", "addressCountry": "IN"}
           }
         ],
         "knowsAbout": [
@@ -60,256 +52,23 @@
           "Knowledge Graphs",
           "Ontology Engineering",
           "RDF",
+          "RDFS",
           "OWL",
+          "SPARQL",
+          "SHACL",
+          "DCAT",
           "Semantic Interoperability",
-          "Metadata",
-          "ETL",
           "Python",
           "SQL",
+          "ETL",
           "MongoDB",
           "MinIO",
           "Docker",
           "GCP",
-          "Reproducible Research"
+          "Supply Chain Resilience",
+          "Semantic Decision Support"
         ],
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "professional certification",
-            "name": "A Hands-on Introduction to Engineering Simulations"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "professional certification",
-            "name": "SQL"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "professional certification",
-            "name": "Introduction to programming with MATLAB"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "professional certification",
-            "name": "HTML Essential Training"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "professional certification",
-            "name": "Introduction to CSS"
-          }
-        ],
-        "mainEntityOfPage": {
-          "@type": "ProfilePage",
-          "description": "Professional profile of Tathagata Ghosh — research data infrastructure, FAIR stewardship, and knowledge graphs."
-        }
-      },
-      {
-        "@type": "ItemList",
-        "name": "Work Experience",
-        "description": "Professional experience timeline",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "Role",
-              "roleName": "Full-Stack Developer (Freelance)",
-              "startDate": "2024-10",
-              "description": "Multi-tenant SaaS for workforce and operations management (platform in active development, roughly ~70% complete). Microservices: React, Node.js, FastAPI, Flask, MongoDB, Docker Compose (4+ services). JWT with refresh, RBAC, rate limiting, audit logging, tenant-isolated storage. Dashboards: Ant Design, Mantine, Recharts, Framer Motion; job/workflow pipelines. AI-assisted document processing: PaddleOCR, local LLM classification and extraction.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "OWIPL"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "Role",
-              "roleName": "Data Science and Visualization Student Assistant",
-              "startDate": "2024-04",
-              "endDate": "2025-03",
-              "description": "DRACO DataMaster: FAIR-oriented research data infrastructure for the DRACO laser experiment. PostgreSQL to MongoDB with ontology-driven schema; CEPH/MinIO at terabyte scale; knowledge graph RDF/JSON-LD and OWL in Protégé; ETL in Python (ThreadPoolExecutor); InfluxDB and Grafana for monitoring. Presented RDM work at OUTPUT2024 (TU Dresden).",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Helmholtz-Zentrum Dresden-Rossendorf (HZDR)"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "Role",
-              "roleName": "Student RPA Developer — GCP focus",
-              "startDate": "2024-02",
-              "endDate": "2024-11",
-              "description": "Cognitive RPA HR proof-of-concept: Flask portal, Google Document AI and Vertex AI NLP for skills/education extraction (project documentation cites ~40% better parsing than typical ATS). BigQuery with TF-IDF and cosine similarity; Cloud Function for top-five applicant–job matches; Cloud Composer (Airflow) orchestration; Terraform, Docker, Cloud Run; Looker Studio and Stackdriver. 75% reduction in initial screening time for the evaluated workflow.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Otto-von-Guericke-Universität Magdeburg"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@type": "Role",
-              "roleName": "Wissenschaftlicher Hilfskraft (Research Data Management)",
-              "startDate": "2023-03",
-              "endDate": "2023-09",
-              "description": "Data Management Plans (FAIR/CARE); evaluated RDMO and RADAR; revamped bilingual RDM websites; supported legal and ethical data handling for scientific projects.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Otto-von-Guericke-Universität Magdeburg"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "item": {
-              "@type": "Role",
-              "roleName": "Technischer Mitarbeiter IT (Datenintegrationszentrum, MIRACUM)",
-              "startDate": "2022-05",
-              "endDate": "2022-12",
-              "description": "Healthcare data integration for Project MIRACUM: FHIR server research and implementation; OMOP for medical informatics support; Python ETL and PostgreSQL for transform, store, and reporting; deployment in local and intranet environments.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Universitätsmedizin Magdeburg"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "item": {
-              "@type": "Role",
-              "roleName": "Accenture Google Cloud Winter School",
-              "startDate": "2023-02",
-              "endDate": "2023-03",
-              "description": "Cloud operations foundations and hands-on Google Cloud technologies with complex application scenarios.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Magdeburg"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "item": {
-              "@type": "Role",
-              "roleName": "Real-Time Analyst · Fraud Prevention Representative",
-              "startDate": "2020-01",
-              "endDate": "2021-09",
-              "description": "Real-Time Analyst (Nov 2020–Sep 2021): IEX NICE, Aspect WFM, workforce scheduling, intraday service-level monitoring, remote team coordination. Fraud Prevention Representative (Jan–Oct 2020): Airbnb fraud prevention via chat and email.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "TTEC"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 8,
-            "item": {
-              "@type": "Role",
-              "roleName": "Trainee Mechanical Engineer",
-              "startDate": "2019-08",
-              "endDate": "2019-12",
-              "description": "Mechanical execution per contract; client coordination; safety; work breakdown structure; site supervision.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Pooja Priya Construction"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 9,
-            "item": {
-              "@type": "Role",
-              "roleName": "Executive Trainee",
-              "startDate": "2019-02",
-              "endDate": "2019-08",
-              "description": "Lean (Kanban), Six Sigma (DMAIC), JIT; ~45% defect reduction in four months, ~30% improvement in on-time shipment, near-zero missing-garment incidents; cutting-to-stitching handover ≤30 minutes; real-time WIP/throughput dashboards; QA hub and barcode staging.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Brandix Apparel Solutions Ltd."
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 10,
-            "item": {
-              "@type": "Role",
-              "roleName": "Co-Founder & President",
-              "startDate": "2016-09",
-              "endDate": "2019-04",
-              "description": "Founded the club; national-level ornithopter workshop with 150+ participants from three states; president through 2019.",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "GITAM Aeromodelling Club"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 11,
-            "item": {
-              "@type": "Role",
-              "roleName": "Summer Intern (Quality Assurance)",
-              "startDate": "2018-05",
-              "endDate": "2018-06",
-              "description": "Process validation for CNC equipment in the QA department (internship project).",
-              "worksFor": {
-                "@type": "Organization",
-                "name": "Tata Motors"
-              }
-            }
-          }
-        ]
-      },
-      {
-        "@type": "ItemList",
-        "name": "Education",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "degree",
-              "name": "M.Sc. Digital Engineering",
-              "startDate": "2021-04",
-              "endDate": "2025-03",
-              "recognizedBy": {
-                "@type": "CollegeOrUniversity",
-                "name": "Otto-von-Guericke Universität Magdeburg"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "degree",
-              "name": "B.Tech Mechanical Engineering",
-              "startDate": "2015-09",
-              "endDate": "2019-04",
-              "recognizedBy": {
-                "@type": "CollegeOrUniversity",
-                "name": "GITAM University"
-              }
-            }
-          }
-        ]
+        "mainEntityOfPage": {"@type": "ProfilePage", "description": "Professional profile of Tathagata Ghosh."}
       },
       {
         "@type": "ItemList",
@@ -320,10 +79,10 @@
             "position": 1,
             "item": {
               "@type": "CreativeWork",
-              "name": "OttoBot — Transformer-based Educational Chatbot",
-              "dateCreated": "2023-11",
-              "description": "Problem: Students and staff need fast, accurate answers about OVGU policies without hunting PDFs and portals. Solution: RAG chatbot with LangChain, Llama-2, HuggingFace embeddings, FAISS, crawlers and Unstructured URL Loader, Streamlit UI—open-source end to end. Outcome: Context-aware answers grounded in ingested university content (see paper).",
-              "keywords": "Llama-2, LangChain, HuggingFace, FAISS, RAG, Streamlit, Python"
+              "name": "SemOpsKG — Semantic Decision Support for Production-Aware Supply-Chain Resilience",
+              "description": "A real-data semantic decision-support prototype integrating supply-chain, logistics, trade, port-delay, and geospatial datasets into an RDF knowledge graph for production-to-shipment risk analysis, SPARQL querying, SHACL validation, and scenario simulation.",
+              "url": "https://github.com/tghosh12101997/SemOpsKG-Semantic_Decision_Support_for_Production_Aware_Supply_Chain_Resilience",
+              "keywords": "RDF, SPARQL, SHACL, Streamlit, supply chain, knowledge graph, logistics, semantic decision support"
             }
           },
           {
@@ -331,10 +90,10 @@
             "position": 2,
             "item": {
               "@type": "CreativeWork",
-              "name": "OCR Strategy for Keyword Extraction & Slide Recommendation",
-              "dateCreated": "2022-11",
-              "description": "Problem: SQLValidator users need targeted feedback linking mistakes to the right lecture slides during online exercises. Solution: OCR (Tesseract) to keywords, TF-IDF and cosine similarity to rank slides; preprocessing, bilingual stop-word handling, tuned similarity threshold. Outcome: 72% precision on English slide recommendations in the evaluated setup.",
-              "keywords": "Tesseract, OCR, TF-IDF, Cosine Similarity, Python, NLTK, PyQt"
+              "name": "SupplyKG",
+              "description": "RDF knowledge graph for supply-chain risk and disruption analysis using supply-chain datasets, DCAT metadata, SHACL validation, SPARQL queries, and Streamlit dashboards.",
+              "url": "https://github.com/tghosh12101997/SupplyKG",
+              "keywords": "RDF, SPARQL, SHACL, DCAT, supply chain, Streamlit"
             }
           },
           {
@@ -342,23 +101,34 @@
             "position": 3,
             "item": {
               "@type": "CreativeWork",
-              "name": "Project Partner Recommendation System (Big Five)",
-              "dateCreated": "2022-05",
-              "description": "Problem: Course projects fail when team personalities and preferences are misaligned. Solution: Big Five questionnaire plus collaborative filtering and utility-based recommendation so teams stay within an academic score band while matching collaboration style. Outcome: Co-authored IEEE WCCCT 2023 paper with Chukwuka Victor Obionwu, Damanpreet Singh Walia, Taruna Tiwari, David Broneske, and Gunter Saake.",
-              "keywords": "Big Five, Collaborative Filtering, Recommendation Systems, KNN, PHP, Python"
+              "name": "Knowledge Graph LLM QA",
+              "description": "A knowledge graph question-answering system that converts natural language questions into SPARQL queries and retrieves answers from RDF/Turtle knowledge graphs using rule-based and LLM reasoning.",
+              "url": "https://github.com/tghosh12101997/knowledge-graph-llm-qa",
+              "keywords": "Knowledge graph, SPARQL, RDF, LLM, QA"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "PaperGraph AI",
+              "description": "A PDF-to-RDF and knowledge graph pipeline for scientific literature, later extended toward graph-based LLM question answering.",
+              "url": "https://github.com/tghosh12101997/papergraph-ai",
+              "keywords": "PDF parsing, RDF, knowledge graph, LLM QA"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "CreativeWork",
+              "name": "DRACO DataMaster",
+              "description": "FAIR-compliant research data infrastructure and knowledge graph for the DRACO laser experiment at HZDR.",
+              "keywords": "FAIR, ontology, knowledge graph, RDF, MongoDB, MinIO, Streamlit"
             }
           }
         ]
-      },
-      {
-        "@type": "ScholarlyArticle",
-        "name": "DRACO DataMaster: A Metadata-Driven Approach Utilizing Ontologies and Knowledge Graphs for the Laser Particle Acceleration",
-        "dateCreated": "2025-02",
-        "author": {
-          "@id": "#person"
-        },
-        "description": "FAIR-compliant research data infrastructure and knowledge graph for the DRACO laser experiment at HZDR. Ontologies, RDF/OWL, automated pipelines from tabular data to knowledge graphs, MongoDB, MinIO, interactive visualization.",
-        "keywords": "Knowledge graphs, Ontology, FAIR, MongoDB, Python, RDFLib, Streamlit, PyVis, Plotly, Pandas, NumPy, NetworkX, Docker, MinIO, Protégé"
       }
     ]
   }
@@ -383,9 +153,7 @@
       <a href="Tathagata_Ghosh_Resume.pdf" class="nav__cv" download>Download CV</a>
     </nav>
     <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
+      <span></span><span></span><span></span>
     </button>
   </header>
 
@@ -395,8 +163,8 @@
         <div class="hero__text">
           <p class="hero__greeting"><span class="hero__greeting-kernel">rdf:type</span> <span class="hero__greeting-arrow" aria-hidden="true">→</span> <span class="hero__greeting-type">foaf:Person</span></p>
           <h1 id="hero-heading" class="hero__name">Tathagata Ghosh</h1>
-          <p class="hero__role">Research data · FAIR stewardship · Knowledge graphs</p>
-          <p class="hero__tagline">I work at the intersection of <strong>research data management</strong>, <strong>metadata and ontologies</strong>, and <strong>knowledge graphs</strong>—making scientific data easier to integrate, interpret, and reuse. My deepest experience is in <strong>FAIR-oriented infrastructure</strong> for experimental workflows (DRACO at HZDR); I also ship robust <strong>data and software</strong> where implementation quality matters.</p>
+          <p class="hero__role">Research data · FAIR stewardship · Knowledge graphs · Semantic decision support</p>
+          <p class="hero__tagline">I work at the intersection of <strong>research data management</strong>, <strong>metadata and ontologies</strong>, <strong>knowledge graphs</strong>, and <strong>semantic decision-support systems</strong>—making complex data easier to integrate, validate, query, and reuse.</p>
           <p class="hero__open">Open to research data management, data stewardship, research software engineering, and PhD-related opportunities · Germany &amp; EU · Hybrid or remote</p>
           <div class="hero__cta">
             <a href="#contact" class="btn btn--primary">Get in touch</a>
@@ -429,346 +197,133 @@
     <section class="triples identity-strip reveal-on-scroll" aria-label="Career graph triples">
       <div class="identity-strip__head">
         <h2 class="identity-strip__title">Graph · Key triples</h2>
-        <p class="identity-strip__sub">A slice of the <strong>career graph</strong>: phases, study and <strong>research-support roles</strong> (OVGU RDM, MIRACUM, HZDR), how they connect, and outputs such as <strong>DRACO DataMaster</strong> and the thesis. Same facts as the interactive graph below—structured like triples for clarity.</p>
+        <p class="identity-strip__sub">A slice of the <strong>career graph</strong>: operations roots, Digital Engineering, RDM support roles, HZDR DRACO DataMaster, and recent knowledge graph projects.</p>
       </div>
       <div class="triples__rows">
         <div class="triples__row" role="list" aria-label="Career phases">
           <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">pursued</span> <span class="triple-chip__o">Bachelor phase</span></div>
           <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">pursued</span> <span class="triple-chip__o">Master phase</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">pursued</span> <span class="triple-chip__o">Current phase</span></div>
+          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">built</span> <span class="triple-chip__o">SemOpsKG</span></div>
         </div>
-        <div class="triples__row" role="list" aria-label="Study and transitions">
-          <div class="triple-chip triple-chip--phase" role="listitem"><span class="triple-chip__s">bach:</span><span class="triple-chip__subj">phase</span> <span class="triple-chip__p">studiedAt</span> <span class="triple-chip__o">GITAM · B.Tech</span></div>
-          <div class="triple-chip triple-chip--phase" role="listitem"><span class="triple-chip__s">ms:</span><span class="triple-chip__subj">phase</span> <span class="triple-chip__p">studiedAt</span> <span class="triple-chip__o">OVGU · M.Sc.</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">transitionedTo</span> <span class="triple-chip__o">Master phase</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">transitionedTo</span> <span class="triple-chip__o">Current phase</span></div>
-        </div>
-        <div class="triples__row" role="list" aria-label="Research and work context">
-          <div class="triple-chip triple-chip--phase" role="listitem"><span class="triple-chip__s">ms:</span><span class="triple-chip__subj">phase</span> <span class="triple-chip__p">parallel</span> <span class="triple-chip__o">work @ OVGU / UMMD / HZDR</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">workedAt</span> <span class="triple-chip__o">HZDR</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">worksAt</span> <span class="triple-chip__o">OWIPL</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">locatedIn</span> <span class="triple-chip__o">Magdeburg</span></div>
-        </div>
-        <div class="triples__row" role="list" aria-label="Outputs, thesis, and projects">
+        <div class="triples__row" role="list" aria-label="Outputs and projects">
           <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">built</span> <span class="triple-chip__o">DRACO DataMaster</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">authored</span> <span class="triple-chip__o">M.Sc. thesis</span></div>
-          <div class="triple-chip triple-chip--meta" role="listitem"><span class="triple-chip__s">th:</span><span class="triple-chip__subj">Thesis</span> <span class="triple-chip__p">about</span> <span class="triple-chip__o">DRACO DataMaster</span></div>
-          <div class="triple-chip triple-chip--meta" role="listitem"><span class="triple-chip__s">th:</span><span class="triple-chip__subj">Thesis</span> <span class="triple-chip__p">relatedTo</span> <span class="triple-chip__o">HZDR · Knodel</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">created</span> <span class="triple-chip__o">OttoBot</span></div>
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">developed</span> <span class="triple-chip__o">OCR · Partner rec.</span></div>
-        </div>
-        <div class="triples__row triples__row--narrative" role="list" aria-label="Development narrative">
-          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">strengthened</span> <span class="triple-chip__o">Data Eng. · ops roots</span></div>
+          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">created</span> <span class="triple-chip__o">PaperGraph AI</span></div>
+          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">developed</span> <span class="triple-chip__o">KG LLM QA</span></div>
+          <div class="triple-chip" role="listitem"><span class="triple-chip__s">tg:</span><span class="triple-chip__subj">Person</span> <span class="triple-chip__p">extended</span> <span class="triple-chip__o">SupplyKG → SemOpsKG</span></div>
         </div>
       </div>
     </section>
 
     <section class="highlights reveal-on-scroll" aria-label="Career highlights">
       <div class="highlights__inner">
-        <div class="highlights__item">
-          <span class="highlights__value">DRACO</span>
-          <span class="highlights__label">RDM platform</span>
-          <span class="highlights__sub">Ontology-driven · HZDR</span>
-        </div>
-        <div class="highlights__item">
-          <span class="highlights__value">FAIR</span>
-          <span class="highlights__label">stewardship</span>
-          <span class="highlights__sub">DMPs · CARE · OVGU RDM</span>
-        </div>
-        <div class="highlights__item">
-          <span class="highlights__value">M.Sc.</span>
-          <span class="highlights__label">Digital Engineering</span>
-          <span class="highlights__sub">Thesis · knowledge graphs</span>
-        </div>
-        <div class="highlights__item">
-          <span class="highlights__value">EU</span>
-          <span class="highlights__label">Open to opportunities</span>
-          <span class="highlights__sub">RDM · stewardship · research software · PhD paths</span>
-        </div>
+        <div class="highlights__item"><span class="highlights__value">DRACO</span><span class="highlights__label">RDM platform</span><span class="highlights__sub">Ontology-driven · HZDR</span></div>
+        <div class="highlights__item"><span class="highlights__value">FAIR</span><span class="highlights__label">stewardship</span><span class="highlights__sub">DMPs · CARE · OVGU RDM</span></div>
+        <div class="highlights__item"><span class="highlights__value">KG</span><span class="highlights__label">semantic systems</span><span class="highlights__sub">RDF · SPARQL · SHACL</span></div>
+        <div class="highlights__item"><span class="highlights__value">EU</span><span class="highlights__label">Open to opportunities</span><span class="highlights__sub">RDM · research software · PhD paths</span></div>
       </div>
     </section>
 
     <section id="about" class="section about reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>About</h2>
       <div class="about__content">
-        <p class="about__lead">I focus on <strong>research data infrastructure</strong> and <strong>data stewardship</strong>: how metadata, standards, and semantics help scientific data stay <strong>findable, interoperable, and reusable</strong>—not only at publication time, but throughout active experiments.</p>
-        <p>At <strong>HZDR</strong>, I built <strong>DRACO DataMaster</strong> as a student assistant: a FAIR-aligned stack for the DRACO laser experiment, with <strong>ontology-driven modeling</strong>, RDF/OWL in Protégé, automated Python ETL, MongoDB and MinIO at scale, and interactive exploration for validation—so heterogeneous experimental data can be integrated and interpreted with clear provenance. I presented this research data management work at OUTPUT2024 (TU Dresden).</p>
-        <p>Earlier at <strong>OVGU</strong>, I supported <strong>Research Data Management</strong> as a Hilfskraft: Data Management Plans, FAIR and CARE, evaluation of RDMO and RADAR, and bilingual RDM web content—work that sits close to what universities expect from stewardship and policy-facing roles. At <strong>Universitätsmedizin Magdeburg</strong> (MIRACUM), I worked on clinical data integration with FHIR, OMOP, and PostgreSQL—exposure to standardized health data that complements my later scientific RDM focus.</p>
-        <p>Alongside that trajectory, I have delivered <strong>end-to-end software and data systems</strong> in other settings (including a multi-tenant SaaS build with Docker-based services and document pipelines). That implementation experience supports the same goal: dependable, documented systems researchers and operators can actually run.</p>
-        <p class="about__closing">I am looking for roles where I can contribute to <strong>metadata-driven infrastructures</strong>, <strong>semantic interoperability</strong>, and <strong>reproducible workflows</strong>—in research groups, RDM teams, or doctoral projects that need both conceptual clarity and solid engineering.</p>
+        <p class="about__lead">I focus on <strong>research data infrastructure</strong> and <strong>data stewardship</strong>: how metadata, standards, and semantics help scientific and operational data stay <strong>findable, interoperable, reusable, and explainable</strong>.</p>
+        <p>At <strong>HZDR</strong>, I built <strong>DRACO DataMaster</strong> as a student assistant: a FAIR-aligned stack for the DRACO laser experiment, with ontology-driven modelling, RDF/OWL in Protégé, automated Python ETL, MongoDB and MinIO at scale, and interactive exploration for validation.</p>
+        <p>Earlier at <strong>OVGU</strong>, I supported Research Data Management through Data Management Plans, FAIR/CARE, evaluation of RDMO and RADAR, and bilingual RDM web content. At <strong>Universitätsmedizin Magdeburg</strong>, I worked on clinical data integration with FHIR, OMOP, Python ETL, and PostgreSQL.</p>
+        <p>My recent portfolio work extends this path into practical semantic systems: PaperGraph AI, KG LLM QA, SupplyKG, and SemOpsKG. These projects show how documents, scientific data, and operational data can become RDF knowledge graphs that can be queried, validated, and visualized.</p>
+        <p class="about__closing">I am looking for roles where I can contribute to <strong>metadata-driven infrastructures</strong>, <strong>semantic interoperability</strong>, <strong>knowledge graphs</strong>, and <strong>reproducible workflows</strong>.</p>
       </div>
     </section>
 
     <section id="research-interests" class="section research-interests reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>ResearchDataInterests</h2>
-      <p class="research-interests__lead">Areas I want to grow in and contribute to—aligned with my HZDR, OVGU, and thesis work, not a separate wish list.</p>
+      <p class="research-interests__lead">Areas I want to grow in and contribute to—aligned with HZDR, OVGU, thesis work, and recent semantic data projects.</p>
       <ul class="research-interests__list">
-        <li><strong>FAIR data stewardship</strong> and responsible handling of research data (including CARE where communities require it)</li>
+        <li><strong>FAIR data stewardship</strong> and responsible handling of research data</li>
         <li><strong>Metadata-driven</strong> and policy-aware research infrastructures</li>
         <li><strong>Semantic interoperability</strong> and ontology-based integration across instruments, databases, and workflows</li>
-        <li><strong>Knowledge graphs</strong> and linked data for discovery, validation, and reuse in science</li>
-        <li><strong>Research software</strong> that is maintainable, documented, and embedded in real lab or institutional processes</li>
-        <li><strong>Reproducible pipelines</strong> (containers, versioning, observability) from acquisition through publication support</li>
-        <li><strong>Scientific data lifecycle</strong> support—from planning and DMPs to long-term access and cross-team handover</li>
+        <li><strong>Knowledge graphs</strong>, RDF, SPARQL, SHACL, and linked data for discovery, validation, and reuse</li>
+        <li><strong>Semantic decision support</strong> for operational and scientific workflows</li>
+        <li><strong>Reproducible pipelines</strong> from acquisition through validation and publication support</li>
       </ul>
     </section>
 
     <section id="profile-graph" class="section graph-section graph-section--cy reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>ProfileGraph</h2>
-      <p class="graph-section__intro">This is an <strong>interactive career graph</strong>, not a static org chart. It traces how earlier <strong>engineering and operations</strong> experience feeds into a path centered on <strong>research data, stewardship, and semantic systems</strong>—HZDR, OVGU, MIRACUM, thesis work, and supporting software delivery. <strong>Zoom, pan, and click</strong> nodes to explore connections; use filters or expand a phase for detail.</p>
+      <p class="graph-section__intro">This is an <strong>interactive career graph</strong>. It traces how earlier engineering and operations experience feeds into a path centered on <strong>research data, stewardship, semantic systems, and decision-support prototypes</strong>.</p>
       <div class="graph-section__main">
         <aside class="graph-section__motivation-card" aria-labelledby="why-de-heading">
-          <h3 id="why-de-heading" class="graph-section__motivation-title">Why research data &amp; stewardship?</h3>
+          <h3 id="why-de-heading" class="graph-section__motivation-title">Why research data &amp; semantic systems?</h3>
           <div class="graph-section__motivation-body">
-            <p>Across <strong>Brandix</strong> and <strong>TTEC</strong>, I kept seeing the same pattern in very different industries: data sat behind operational improvement, hiring and planning, fraud handling, product decisions, and how management actually steered the work. It was never decorative—it was what people used to decide and improve. That repeated exposure is what pushed me toward <strong>M.Sc. Digital Engineering</strong> and, over time, toward <strong>research data infrastructure</strong>—systems where metadata, semantics, and FAIR-minded practice make data <strong>usable, interoperable, and trustworthy</strong> for science and institutions, not only for operations.</p>
-            <p>The shift was deliberate. I wanted breadth <strong>across domains</strong> rather than a single sector, and to contribute <strong>early where digitalization meets real workflows</strong>—now especially in university and lab settings. I still take on <strong>demanding, varied projects</strong> (cloud pipelines, retrieval, research platforms, careful software delivery) because <strong>curiosity and learning by building</strong> are central to how I work.</p>
+            <p>Across <strong>Brandix</strong> and <strong>TTEC</strong>, I kept seeing the same pattern in very different industries: data sat behind operational improvement, planning, fraud handling, and management decisions. That repeated exposure pushed me toward <strong>Digital Engineering</strong> and later toward <strong>research data infrastructure</strong> and semantic data systems.</p>
+            <p>My recent <strong>SemOpsKG</strong> project extends this motivation into a concrete semantic decision-support prototype: it models production-to-shipment risk, logistics reliability, trade dependency, port-delay factors, and disruption scenarios as RDF knowledge graph entities that can be queried with SPARQL, validated with SHACL, and visualized through an interactive dashboard.</p>
           </div>
-          <p class="graph-section__motivation-hint">In the graph, open the <strong class="graph-legend__motivation">Motivation</strong> filter or tap <strong>“Why research data?”</strong> to see this thread in the nodes.</p>
+          <p class="graph-section__motivation-hint">Use the career graph to explore this transition from operations to Digital Engineering, RDM, and knowledge graphs.</p>
         </aside>
         <div class="career-graph graph-section__career-graph" aria-describedby="profile-graph-desc">
-        <p id="profile-graph-desc" class="visually-hidden">Interactive Cytoscape.js graph: phases, organizations, roles, projects, thesis, skills, and motivation nodes with semantic relationships. Use filters and click nodes for details.</p>
-        <div class="career-graph__toolbar">
-          <div class="career-graph__filters" data-career-graph-filters role="tablist" aria-label="Graph view filters">
-            <button type="button" class="career-graph__chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button type="button" class="career-graph__chip" data-filter="bachelor" role="tab" aria-selected="false">Bachelor</button>
-            <button type="button" class="career-graph__chip" data-filter="master" role="tab" aria-selected="false">Master</button>
-            <button type="button" class="career-graph__chip" data-filter="current" role="tab" aria-selected="false">Current</button>
-            <button type="button" class="career-graph__chip" data-filter="motivation" role="tab" aria-selected="false">Motivation</button>
-            <button type="button" class="career-graph__chip" data-filter="skills" role="tab" aria-selected="false">Skills</button>
+          <p id="profile-graph-desc" class="visually-hidden">Interactive Cytoscape.js graph.</p>
+          <div class="career-graph__toolbar">
+            <div class="career-graph__filters" data-career-graph-filters role="tablist" aria-label="Graph view filters">
+              <button type="button" class="career-graph__chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="career-graph__chip" data-filter="bachelor" role="tab" aria-selected="false">Bachelor</button>
+              <button type="button" class="career-graph__chip" data-filter="master" role="tab" aria-selected="false">Master</button>
+              <button type="button" class="career-graph__chip" data-filter="current" role="tab" aria-selected="false">Current</button>
+              <button type="button" class="career-graph__chip" data-filter="motivation" role="tab" aria-selected="false">Motivation</button>
+              <button type="button" class="career-graph__chip" data-filter="skills" role="tab" aria-selected="false">Skills</button>
+            </div>
+            <div class="career-graph__zoom" role="group" aria-label="Zoom controls">
+              <button type="button" class="career-graph__zoom-btn" data-cy-zoom="out" aria-label="Zoom out">−</button>
+              <button type="button" class="career-graph__zoom-btn" data-cy-zoom="fit" aria-label="Reset zoom and center">⊙</button>
+              <button type="button" class="career-graph__zoom-btn" data-cy-zoom="in" aria-label="Zoom in">+</button>
+            </div>
           </div>
-          <div class="career-graph__zoom" role="group" aria-label="Zoom controls">
-            <button type="button" class="career-graph__zoom-btn" data-cy-zoom="out" aria-label="Zoom out">−</button>
-            <button type="button" class="career-graph__zoom-btn" data-cy-zoom="fit" aria-label="Reset zoom and center">⊙</button>
-            <button type="button" class="career-graph__zoom-btn" data-cy-zoom="in" aria-label="Zoom in">+</button>
+          <div class="career-graph__body">
+            <div id="cy-career" class="career-graph__cy" role="application" aria-label="Career knowledge graph canvas"></div>
+            <aside id="career-graph-panel" class="career-graph__panel" aria-live="polite">
+              <p class="career-graph__panel-kicker">Selected node</p>
+              <h3 class="career-graph__panel-title" id="cgp-title">Career graph</h3>
+              <p class="career-graph__panel-type" id="cgp-type">Interactive</p>
+              <p class="career-graph__panel-summary" id="cgp-summary">Pan and zoom the canvas. Click a phase to expand that era. Filter chips focus the view. Click empty space to clear highlights.</p>
+              <a id="cgp-link" class="career-graph__panel-link" href="#" hidden>Jump to section →</a>
+            </aside>
           </div>
-        </div>
-        <div class="career-graph__body">
-          <div id="cy-career" class="career-graph__cy" role="application" aria-label="Career knowledge graph canvas"></div>
-          <aside id="career-graph-panel" class="career-graph__panel" aria-live="polite">
-            <p class="career-graph__panel-kicker">Selected node</p>
-            <h3 class="career-graph__panel-title" id="cgp-title">Career graph</h3>
-            <p class="career-graph__panel-type" id="cgp-type">Interactive</p>
-            <p class="career-graph__panel-summary" id="cgp-summary">Pan and zoom the canvas. Click a phase to expand that era; tap “Why research data?” for the motivation thread. Filter chips focus the view. Click empty space to clear highlights.</p>
-            <a id="cgp-link" class="career-graph__panel-link" href="#" hidden>Jump to section →</a>
-          </aside>
-        </div>
         </div>
       </div>
-      <p class="graph-section__legend career-graph__legend" aria-hidden="true">
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--person"></span> Person</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--phase"></span> Phase</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--motivation"></span> Motivation</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--edu"></span> Education</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--role"></span> Role</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--org"></span> Organization</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--artifact"></span> Project</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--thesis"></span> Thesis</span>
-        <span class="graph-legend__item"><span class="graph-legend__swatch graph-legend__swatch--skill"></span> Skill</span>
-      </p>
     </section>
 
     <section id="experience" class="section experience reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Experience</h2>
       <div class="timeline">
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Full-Stack Developer (Freelance)</h3>
-            <span class="timeline__company">OWIPL</span>
-            <time class="timeline__date" datetime="2024-10">Oct 2024 – Present</time>
-            <span class="timeline__place">Visakhapatnam, India (Remote)</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Context</h4>
-              <p class="exp-block__text">Freelance engineering on a multi-tenant SaaS product (workforce and operations)—<strong>supporting evidence</strong> of full-stack delivery, not my primary research identity. Platform in active development (~70% complete).</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Systems &amp; data</h4>
-              <ul class="exp-list">
-                <li>Microservices stack (React, Node.js, FastAPI, Flask, MongoDB) with Docker Compose, health checks, tenant-isolated storage, audit logging, and RBAC—patterns relevant to <strong>operational research software</strong> and multi-user data boundaries.</li>
-                <li>JWT with refresh, rate limiting, and documented APIs—emphasis on maintainable services and clear data access paths.</li>
-                <li>Workflow-centric dashboards; document pipelines with PaddleOCR and local LLM steps for classification and extraction—applied <strong>structured information</strong> from unstructured inputs.</li>
-              </ul>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Tools</h4>
-              <p class="exp-block__text">Ant Design, Mantine, Recharts, Framer Motion.</p>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Full-Stack Developer (Freelance)</h3><span class="timeline__company">OWIPL</span><time class="timeline__date" datetime="2024-10">Oct 2024 – Present</time><span class="timeline__place">Visakhapatnam, India (Remote)</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Multi-tenant SaaS for workforce and operations management. Microservices with React, Node.js, FastAPI, Flask, MongoDB, Docker Compose, JWT, RBAC, audit logging, tenant-isolated storage, and document-processing pipelines.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Data Science and Visualization Student Assistant</h3>
-            <span class="timeline__company">Helmholtz-Zentrum Dresden-Rossendorf (HZDR)</span>
-            <time class="timeline__date" datetime="2024-04">Apr 2024 – Mar 2025</time>
-            <span class="timeline__place">Dresden, Germany</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Impact</h4>
-              <p class="exp-block__text"><strong>Primary research-data role:</strong> built <strong>DRACO DataMaster</strong>—FAIR-oriented infrastructure for the DRACO laser experiment—so experimental data, <strong>metadata</strong>, and <strong>semantics</strong> stay aligned for integration, retrieval, and reuse across the workflow.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">RDM · semantics · infrastructure</h4>
-              <ul class="exp-list">
-                <li>Ontology-driven schema design; migration from PostgreSQL to MongoDB; object storage on CEPH/MinIO at terabyte scale—supporting the <strong>scientific data lifecycle</strong> and large-file handling.</li>
-                <li>Knowledge graph (RDF/JSON-LD, OWL in Protégé) for <strong>semantic interoperability</strong> and experiment-wide linking of entities.</li>
-                <li>Python ETL (including ThreadPoolExecutor), reproducible service layout, InfluxDB and Grafana for monitoring—transparent, operable pipelines for the group.</li>
-              </ul>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Community</h4>
-              <p class="exp-block__text">Presented RDM work at OUTPUT2024 (TU Dresden).</p>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Data Science and Visualization Student Assistant</h3><span class="timeline__company">Helmholtz-Zentrum Dresden-Rossendorf (HZDR)</span><time class="timeline__date" datetime="2024-04">Apr 2024 – Mar 2025</time><span class="timeline__place">Dresden, Germany</span></div>
+          <div class="timeline__body"><p class="exp-block__text"><strong>Primary research-data role:</strong> built DRACO DataMaster, a FAIR-oriented research data infrastructure for the DRACO laser experiment using ontology-driven modelling, RDF/OWL, Python ETL, MongoDB, MinIO, Streamlit, PyVis, Plotly, and Docker. Presented RDM work at OUTPUT2024.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Student RPA Developer — GCP focus</h3>
-            <span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span>
-            <time class="timeline__date" datetime="2024-02">Feb 2024 – Nov 2024</time>
-            <span class="timeline__place">Magdeburg, Germany</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Impact</h4>
-              <p class="exp-block__text">University proof-of-concept for structured <strong>document intelligence</strong> in HR workflows: forms and CVs ingested, entities extracted, ranked matches returned. Project documentation reported <strong>75% reduction in initial screening time</strong> for the evaluated flow—relevant to <strong>metadata extraction</strong>, semi-structured data, and orchestrated pipelines in institutional settings.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Pipelines · cloud · governance hooks</h4>
-              <ul class="exp-list">
-                <li>Flask portal with Google Document AI and Vertex AI NLP for skills/education extraction (project documentation cites ~40% better parsing than typical ATS for evaluated inputs).</li>
-                <li>BigQuery, TF-IDF/cosine similarity, Cloud Functions; Airflow (Composer) for end-to-end orchestration—patterns transferable to <strong>reproducible ETL</strong> and scheduled research jobs.</li>
-                <li>Terraform, Docker, Cloud Run; Looker Studio and Stackdriver—observable, deployable services.</li>
-              </ul>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Tools</h4>
-              <p class="exp-block__text">GCP (Document AI, Vertex AI, BigQuery, Composer, Cloud Run), Terraform, Python, Looker Studio.</p>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Student RPA Developer — GCP focus</h3><span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span><time class="timeline__date" datetime="2024-02">Feb 2024 – Nov 2024</time><span class="timeline__place">Magdeburg, Germany</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Cognitive RPA HR proof-of-concept with Flask, Google Document AI, Vertex AI NLP, BigQuery, TF-IDF/cosine similarity, Cloud Functions, Composer/Airflow, Cloud Run, Docker, Terraform, and Looker Studio.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Wissenschaftlicher Hilfskraft (Research Data Management)</h3>
-            <span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span>
-            <time class="timeline__date" datetime="2023-03">Mar 2023 – Sep 2023</time>
-            <span class="timeline__place">Magdeburg, Germany</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Impact</h4>
-              <p class="exp-block__text">Direct <strong>research data stewardship</strong> support: clearer bilingual RDM presence for researchers, practical <strong>Data Management Plans</strong>, and alignment with <strong>FAIR and CARE</strong> expectations.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Stewardship · documentation · tooling</h4>
-              <ul class="exp-list">
-                <li>DMP drafting and iteration; evaluation of RDMO and RADAR for institutional research data workflows.</li>
-                <li>Revamped bilingual RDM web content; supported legal and ethical data handling questions alongside scientific teams.</li>
-              </ul>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Wissenschaftlicher Hilfskraft (Research Data Management)</h3><span class="timeline__company">Otto-von-Guericke-Universität Magdeburg</span><time class="timeline__date" datetime="2023-03">Mar 2023 – Sep 2023</time><span class="timeline__place">Magdeburg, Germany</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Research data stewardship support: DMPs, FAIR/CARE, RDMO and RADAR evaluation, bilingual RDM content, and support for legal and ethical data handling.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Technischer Mitarbeiter IT (Datenintegrationszentrum, MIRACUM)</h3>
-            <span class="timeline__company">Universitätsmedizin Magdeburg</span>
-            <time class="timeline__date" datetime="2022-05">May 2022 – Dec 2022</time>
-            <span class="timeline__place">Magdeburg, Germany</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Impact</h4>
-              <p class="exp-block__text">Contributed to <strong>clinical research data integration</strong> (Project MIRACUM): standards-based exchange, reproducible ETL, and deployment in trusted environments—foundational exposure to <strong>interoperable health data</strong> that complements scientific RDM.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Standards · ETL · deployment</h4>
-              <ul class="exp-list">
-                <li>FHIR server research and implementation; OMOP for medical informatics support—<strong>semantic and structural conventions</strong> for multi-site data.</li>
-                <li>Python ETL and PostgreSQL for transform, storage, and reporting; local and intranet deployment.</li>
-              </ul>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Technischer Mitarbeiter IT (Datenintegrationszentrum, MIRACUM)</h3><span class="timeline__company">Universitätsmedizin Magdeburg</span><time class="timeline__date" datetime="2022-05">May 2022 – Dec 2022</time><span class="timeline__place">Magdeburg, Germany</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Healthcare data integration for MIRACUM: FHIR server research, OMOP support, Python ETL, PostgreSQL, and local/intranet deployment.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Accenture Google Cloud Winter School</h3>
-            <span class="timeline__company">Magdeburg</span>
-            <time class="timeline__date" datetime="2023-02">Feb 2023 – Mar 2023</time>
-            <span class="timeline__place">Germany</span>
-          </div>
-          <div class="timeline__body">
-            <p class="exp-block__text">Intensive GCP foundations—useful background for <strong>cloud-hosted research services</strong>, managed pipelines, and operational monitoring in RDM contexts.</p>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Real-Time Analyst · Fraud Prevention Representative</h3><span class="timeline__company">TTEC</span><time class="timeline__date" datetime="2020-01">Jan 2020 – Sep 2021</time><span class="timeline__place">Ahmedabad, India</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Workforce scheduling, intraday service-level monitoring, remote team coordination, and fraud-prevention operations. This work shaped my interest in operational data and decision support.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Real-Time Analyst · Fraud Prevention Representative</h3>
-            <span class="timeline__company">TTEC</span>
-            <time class="timeline__date" datetime="2020-01">Jan 2020 – Sep 2021</time>
-            <span class="timeline__place">Ahmedabad, India</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Real-Time Analyst</h4>
-              <p class="exp-block__text">Nov 2020 – Sep 2021: workforce scheduling and planning with IEX NICE and Aspect WFM; intraday service-level monitoring; coordination across remote teams.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Fraud Prevention Representative</h4>
-              <p class="exp-block__text">Jan – Oct 2020: Airbnb fraud prevention via chat and email; investigation, resolution, and quality targets.</p>
-            </div>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Executive Trainee</h3><span class="timeline__company">Brandix Apparel Solutions Ltd.</span><time class="timeline__date" datetime="2019-02">Feb 2019 – Aug 2019</time><span class="timeline__place">Visakhapatnam, India</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Production workflow redesign using Lean, Six Sigma, JIT, Kanban, WIP/throughput dashboards, QA hub consolidation, and shipment staging. Achieved roughly 45% defect reduction and ~30% improvement in on-time shipment in the evaluated workflow.</p></div>
         </article>
         <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Trainee Mechanical Engineer</h3>
-            <span class="timeline__company">Pooja Priya Construction</span>
-            <time class="timeline__date" datetime="2019-08">Aug 2019 – Dec 2019</time>
-            <span class="timeline__place">Visakhapatnam, India</span>
-          </div>
-          <div class="timeline__body">
-            <p class="exp-block__text">Mechanical execution against contract; client coordination; safety standards; work breakdown structure; site supervision.</p>
-          </div>
-        </article>
-        <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Executive Trainee</h3>
-            <span class="timeline__company">Brandix Apparel Solutions Ltd.</span>
-            <time class="timeline__date" datetime="2019-02">Feb 2019 – Aug 2019</time>
-            <span class="timeline__place">Visakhapatnam, India</span>
-          </div>
-          <div class="timeline__body">
-            <div class="exp-block">
-              <h4 class="exp-block__label">Impact</h4>
-              <p class="exp-block__text">Production workflow redesign using Lean (Kanban), Six Sigma (DMAIC), and JIT: roughly <strong>45% defect reduction</strong> in four months, <strong>~30% improvement in on-time shipment</strong>, and near-zero missing-garment incidents; cutting-to-stitching handover held to ≤30 minutes.</p>
-            </div>
-            <div class="exp-block">
-              <h4 class="exp-block__label">Tools &amp; methods</h4>
-              <p class="exp-block__text">Dynamic line segregation by destination; color-coded Kanban; real-time WIP and throughput dashboards; QA hub consolidation with barcode scanners and shipment staging.</p>
-            </div>
-          </div>
-        </article>
-        <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Co-Founder &amp; President</h3>
-            <span class="timeline__company">GITAM Aeromodelling Club</span>
-            <time class="timeline__date" datetime="2016-09">Sep 2016 – Apr 2019</time>
-            <span class="timeline__place">Visakhapatnam, India</span>
-          </div>
-          <div class="timeline__body">
-            <p class="exp-block__text">Founded the club; ran a national-level ornithopter workshop with 150+ participants from three states; served as president through 2019.</p>
-          </div>
-        </article>
-        <article class="timeline__item">
-          <div class="timeline__meta">
-            <h3 class="timeline__role">Summer Intern (Quality Assurance)</h3>
-            <span class="timeline__company">Tata Motors</span>
-            <time class="timeline__date" datetime="2018-05">May 2018 – June 2018</time>
-            <span class="timeline__place">Jamshedpur, India</span>
-          </div>
-          <div class="timeline__body">
-            <p class="exp-block__text">Process validation for CNC equipment as part of the QA department internship project.</p>
-          </div>
+          <div class="timeline__meta"><h3 class="timeline__role">Trainee Mechanical Engineer · Co-Founder · Internships</h3><span class="timeline__company">Pooja Priya Construction · GITAM Aeromodelling Club · Tata Motors</span><time class="timeline__date" datetime="2016-09">2016 – 2019</time><span class="timeline__place">India</span></div>
+          <div class="timeline__body"><p class="exp-block__text">Mechanical execution, QA process validation, student club founding and leadership, and national-level workshop coordination.</p></div>
         </article>
       </div>
     </section>
@@ -776,18 +331,8 @@
     <section id="education" class="section education reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Education</h2>
       <div class="education__grid">
-        <article class="card card--edu">
-          <h3>M.Sc. Digital Engineering</h3>
-          <p class="card__org">Otto-von-Guericke Universität Magdeburg</p>
-          <p class="card__date">Apr 2021 – Mar 2025 · Magdeburg, Germany</p>
-          <p>Focus: databases, system architecture, DevOps. Master’s thesis: <strong>DRACO DataMaster</strong> at HZDR—FAIR-aligned research data infrastructure, ontology-driven modeling, and knowledge graphs (supervision: OVGU &amp; HZDR).</p>
-        </article>
-        <article class="card card--edu">
-          <h3>B.Tech Mechanical Engineering</h3>
-          <p class="card__org">GITAM University</p>
-          <p class="card__date">Sep 2015 – Apr 2019 · Visakhapatnam, India</p>
-          <p>Focus: operations management, materials, mechanics, statistics.</p>
-        </article>
+        <article class="card card--edu"><h3>M.Sc. Digital Engineering</h3><p class="card__org">Otto-von-Guericke Universität Magdeburg</p><p class="card__date">Apr 2021 – Mar 2025 · Magdeburg, Germany</p><p>Focus: databases, system architecture, DevOps, research data infrastructure, semantic systems. Thesis: DRACO DataMaster at HZDR.</p></article>
+        <article class="card card--edu"><h3>B.Tech Mechanical Engineering</h3><p class="card__org">GITAM University</p><p class="card__date">Sep 2015 – Apr 2019 · Visakhapatnam, India</p><p>Focus: operations management, materials, mechanics, statistics, and production systems.</p></article>
       </div>
     </section>
 
@@ -799,37 +344,9 @@
         <p class="thesis__subtitle">A metadata-driven approach using ontologies and knowledge graphs for laser particle acceleration research</p>
         <p class="thesis__meta">Otto-von-Guericke Universität Magdeburg, February 2025 · Supervisors: Prof. Dr.-Ing. Bernhard Preim (OVGU), Dr. Oliver Knodel (HZDR)</p>
         <div class="thesis__grid">
-          <div class="thesis__panel">
-            <h4 class="thesis__panel-title">Problem</h4>
-            <p>DRACO at HZDR generates rich, heterogeneous experimental data. Without strong metadata and semantics, integration, retrieval, and reuse lag behind what the science demands.</p>
-          </div>
-          <div class="thesis__panel">
-            <h4 class="thesis__panel-title">Contribution</h4>
-            <p>An automated path from messy tabular inputs to <strong>knowledge graphs</strong> enriched with <strong>experiment-specific ontologies</strong>, aligned with <strong>FAIR</strong> so teams can integrate, structure, and visualize data for data-driven research.</p>
-          </div>
-          <div class="thesis__panel thesis__panel--wide">
-            <h4 class="thesis__panel-title">Methods</h4>
-            <ul class="thesis__panel-list">
-              <li><strong>Graph exploration</strong> — Force-directed layout (Barnes–Hut, O(N log N)) linking devices, shots, and measurements.</li>
-              <li><strong>Interactive analytics</strong> — Filtering, parameterized measurement plots, device-activity views for validation and anomaly review.</li>
-              <li><strong>Ontology-driven data management</strong> — RDF/OWL in Protégé with RDFLib; MongoDB and MinIO for structured and object storage.</li>
-              <li><strong>UX &amp; reproducibility</strong> — Shneiderman-style interaction patterns, colorblind-safe palettes (Paul Tol), Git and Docker for repeatable runs.</li>
-            </ul>
-          </div>
-          <div class="thesis__panel thesis__panel--wide">
-            <h4 class="thesis__panel-title">Research questions</h4>
-            <ul class="thesis__panel-list thesis__panel-list--compact">
-              <li><strong>RQ1</strong> — How do knowledge graphs improve interpretability of complex experimental datasets?</li>
-              <li><strong>RQ2</strong> — What role does interactive visualization play in anomaly detection and validation?</li>
-              <li><strong>RQ3</strong> — How does an ontology-based framework improve integration, retrieval, and interoperability?</li>
-            </ul>
-          </div>
-          <div class="thesis__panel thesis__panel--full">
-            <h4 class="thesis__panel-title">Tools</h4>
-            <ul class="thesis-tools" aria-label="Thesis technology stack">
-              <li>Python 3.9</li><li>MongoDB</li><li>MinIO</li><li>Protégé (OWL)</li><li>RDFLib</li><li>Streamlit</li><li>PyVis (Vis.js)</li><li>Plotly</li><li>Pandas</li><li>NumPy</li><li>NetworkX</li><li>Docker</li>
-            </ul>
-          </div>
+          <div class="thesis__panel"><h4 class="thesis__panel-title">Problem</h4><p>DRACO at HZDR generates rich, heterogeneous experimental data. Without strong metadata and semantics, integration, retrieval, and reuse lag behind what the science demands.</p></div>
+          <div class="thesis__panel"><h4 class="thesis__panel-title">Contribution</h4><p>An automated path from messy tabular inputs to <strong>knowledge graphs</strong> enriched with <strong>experiment-specific ontologies</strong>, aligned with <strong>FAIR</strong>.</p></div>
+          <div class="thesis__panel thesis__panel--wide"><h4 class="thesis__panel-title">Methods</h4><ul class="thesis__panel-list"><li>Force-directed graph exploration linking devices, shots, and measurements.</li><li>Interactive filtering, measurement plots, and device-activity views.</li><li>RDF/OWL in Protégé with RDFLib; MongoDB and MinIO for data and object storage.</li><li>Streamlit, PyVis, Plotly, Pandas, NumPy, NetworkX, Docker, Git.</li></ul></div>
         </div>
         <a href="Thesis/Tathagata_Ghosh_236477_Thesis_compressed.pdf" class="btn btn--primary thesis__cta" download>Download full thesis (PDF)</a>
       </div>
@@ -837,128 +354,118 @@
 
     <section id="projects" class="section projects reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Projects</h2>
-      <p class="projects__intro">The <strong>thesis section above</strong> is the authoritative write-up of DRACO DataMaster. Below: the same flagship summarized as a project card, plus further <strong>OVGU</strong> work on knowledge access, retrieval, and applied data systems—unchanged facts, research-oriented framing.</p>
+      <p class="projects__intro">A focused trajectory from research-data infrastructure to document-to-graph systems, SPARQL question answering, and semantic decision support for operations and logistics.</p>
+
       <div class="projects__main">
         <article class="card card--project card--project-main card--project-flagship">
-          <header class="project-card__head">
-            <h3>DRACO DataMaster — FAIR research data &amp; knowledge graph</h3>
-            <p class="card__date">Apr 2024 – Mar 2025 · <span class="project-card__venue">HZDR · Master’s thesis</span></p>
-          </header>
-          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> DRACO at HZDR produces large, heterogeneous experimental datasets; without strong metadata and semantics, integration and reuse lag behind what the science needs.</p>
-          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Metadata-driven pipelines, experiment-specific ontologies (Protégé / OWL), RDF and RDFLib, MongoDB and MinIO, and interactive graph and chart tooling so teams can validate, explore, and link data across the workflow.</p>
-          <ul class="tag-list" aria-label="Stack">
-            <li>FAIR</li><li>OWL</li><li>RDFLib</li><li>MongoDB</li><li>MinIO</li><li>Python</li><li>Streamlit</li><li>PyVis</li><li>Docker</li>
-          </ul>
-          <p class="project-card__outcome"><span class="project-card__k">Thesis</span> Full treatment, methods, and research questions are in the <a href="#thesis" class="card__link card__link--inline">Thesis</a> section; PDF available for download there.</p>
+          <header class="project-card__head"><h3>SemOpsKG — Semantic Decision Support for Production-Aware Supply-Chain Resilience</h3><p class="card__date">2026 · Recent GitHub project</p></header>
+          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> Supply-chain risk is rarely isolated. Shipment delay can connect to production bottlenecks, WIP pressure, quality issues, route disruptions, port delays, and country-level logistics reliability.</p>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Integrated DataCo supply-chain data, World Bank LPI, UN Comtrade, OpenStreetMap/Overpass logistics nodes, and port-delay factor data into a semantic decision-support prototype with RDF, SPARQL, SHACL, and Streamlit.</p>
+          <p class="project-card__outcome"><span class="project-card__k">Scale</span> 180,519 order/shipment records · 975 logistics nodes · 136,184 RDF triples.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Python</li><li>RDFLib</li><li>RDF/RDFS</li><li>SPARQL</li><li>SHACL</li><li>Streamlit</li><li>Plotly</li><li>NetworkX</li><li>UN Comtrade</li><li>OpenStreetMap</li></ul>
+          <div class="semopskg-gallery" aria-label="SemOpsKG dashboard screenshots">
+            <img src="assets/images/semopskg/research-overview.jpg" alt="SemOpsKG research overview dashboard">
+            <img src="assets/images/semopskg/production-risk.jpg" alt="SemOpsKG production-to-shipment risk dashboard">
+            <img src="assets/images/semopskg/knowledge-graph-network.jpg" alt="SemOpsKG knowledge graph network dashboard">
+          </div>
+          <a href="https://github.com/tghosh12101997/SemOpsKG-Semantic_Decision_Support_for_Production_Aware_Supply_Chain_Resilience" class="card__link" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
         </article>
+
+        <article class="card card--project card--project-main card--project-flagship">
+          <header class="project-card__head"><h3>DRACO DataMaster — FAIR research data &amp; knowledge graph</h3><p class="card__date">Apr 2024 – Mar 2025 · HZDR · Master’s thesis</p></header>
+          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> DRACO at HZDR produces large, heterogeneous experimental datasets; without strong metadata and semantics, integration and reuse lag behind what the science needs.</p>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Metadata-driven pipelines, experiment-specific ontologies, RDF/RDFLib, MongoDB, MinIO, and interactive graph and chart tooling.</p>
+          <ul class="tag-list" aria-label="Stack"><li>FAIR</li><li>OWL</li><li>RDFLib</li><li>MongoDB</li><li>MinIO</li><li>Python</li><li>Streamlit</li><li>PyVis</li><li>Docker</li></ul>
+          <p class="project-card__outcome"><span class="project-card__k">Thesis</span> Full methods and research questions are in the <a href="#thesis" class="card__link card__link--inline">Thesis</a> section.</p>
+        </article>
+
         <article class="card card--project card--project-main">
-          <header class="project-card__head">
-            <h3>OttoBot — Transformer-based Educational Chatbot</h3>
-            <p class="card__date"><time datetime="2023-11">Nov 2023</time> – <time datetime="2024-02">Feb 2024</time> · OVGU Magdeburg</p>
-          </header>
-          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> Students and staff need fast, accurate answers about OVGU policies without hunting PDFs and portals—an <strong>institutional knowledge access</strong> problem.</p>
-          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> RAG-style system: LangChain, Llama-2, HuggingFace embeddings, FAISS, crawlers and Unstructured URL Loader, Streamlit UI—grounding answers in ingested university content (open-source end to end).</p>
-          <ul class="tag-list" aria-label="Stack">
-            <li>Llama-2</li><li>LangChain</li><li>HuggingFace</li><li>FAISS</li><li>RAG</li><li>Streamlit</li><li>Python</li>
-          </ul>
-          <p class="project-card__outcome"><span class="project-card__k">Outcome</span> Context-aware answers grounded in ingested university content (see paper).</p>
+          <header class="project-card__head"><h3>SupplyKG — RDF Knowledge Graph for Supply-Chain Risk Analysis</h3><p class="card__date">2026 · GitHub project</p></header>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> RDF knowledge graph for supply-chain risk and disruption analysis using supply-chain datasets, DCAT metadata, SHACL validation, SPARQL queries, and Streamlit dashboards.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Python</li><li>RDFLib</li><li>SPARQL</li><li>SHACL</li><li>DCAT</li><li>Streamlit</li></ul>
+          <a href="https://github.com/tghosh12101997/SupplyKG" class="card__link" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+        </article>
+
+        <article class="card card--project card--project-main">
+          <header class="project-card__head"><h3>Knowledge Graph LLM QA — Natural Language to SPARQL</h3><p class="card__date">2026 · GitHub project</p></header>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Converts natural-language questions into SPARQL queries and retrieves answers from RDF/Turtle knowledge graphs using rule-based and LLM-assisted reasoning.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Python</li><li>RDFLib</li><li>SPARQL</li><li>Turtle</li><li>LLM reasoning</li></ul>
+          <a href="https://github.com/tghosh12101997/knowledge-graph-llm-qa" class="card__link" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+        </article>
+
+        <article class="card card--project card--project-main">
+          <header class="project-card__head"><h3>PaperGraph AI — Scientific Literature to Knowledge Graph Pipeline</h3><p class="card__date">2026 · GitHub project</p></header>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> PDF-to-RDF pipeline that evolved into a knowledge graph and LLM question-answering system for scientific literature.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Python</li><li>RDFLib</li><li>PDF parsing</li><li>Knowledge graphs</li><li>LLM QA</li></ul>
+          <a href="https://github.com/tghosh12101997/papergraph-ai" class="card__link" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+        </article>
+
+        <article class="card card--project card--project-main">
+          <header class="project-card__head"><h3>OttoBot — Transformer-based Educational Chatbot</h3><p class="card__date">Nov 2023 – Feb 2024 · OVGU Magdeburg</p></header>
+          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> Students and staff need fast, accurate answers about OVGU policies without hunting PDFs and portals.</p>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> RAG-style system with LangChain, Llama-2, HuggingFace embeddings, FAISS, crawlers, Unstructured URL Loader, and Streamlit.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Llama-2</li><li>LangChain</li><li>HuggingFace</li><li>FAISS</li><li>RAG</li><li>Streamlit</li><li>Python</li></ul>
           <a href="project/OTTOBoT.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
         </article>
+
         <article class="card card--project card--project-main">
-          <header class="project-card__head">
-            <h3>OCR Strategy for Keyword Extraction &amp; Slide Recommendation</h3>
-            <p class="card__date"><time datetime="2022-11">Nov 2022</time> – <time datetime="2023-02">Feb 2023</time> · OVGU Magdeburg</p>
-          </header>
-          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> Learners using SQLValidator need feedback tied to the <strong>right lecture material</strong>—linking exercise errors to relevant slides.</p>
-          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> OCR (Tesseract) to recover text from slides, keywording, TF-IDF and cosine similarity for <strong>information retrieval</strong>-style ranking; bilingual stop-word handling and tuned thresholds.</p>
-          <ul class="tag-list" aria-label="Stack">
-            <li>Tesseract</li><li>OCR</li><li>TF-IDF</li><li>Cosine Similarity</li><li>Python</li><li>NLTK</li><li>PyQt</li>
-          </ul>
-          <p class="project-card__outcome"><span class="project-card__k">Outcome</span> <strong>72% precision</strong> on English slide recommendations in the evaluated setup.</p>
+          <header class="project-card__head"><h3>OCR Strategy for Keyword Extraction &amp; Slide Recommendation</h3><p class="card__date">Nov 2022 – Feb 2023 · OVGU Magdeburg</p></header>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> OCR, keywording, TF-IDF, and cosine similarity for linking SQLValidator errors to relevant lecture slides.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Tesseract</li><li>OCR</li><li>TF-IDF</li><li>Cosine Similarity</li><li>Python</li><li>NLTK</li></ul>
           <a href="project/ocr.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
         </article>
+
         <article class="card card--project card--project-main">
-          <header class="project-card__head">
-            <h3>Project Partner Recommendation System (Big Five)</h3>
-            <p class="card__date">May 2022 – Oct 2022 · <span class="project-card__venue">IEEE WCCCT 2023</span></p>
-          </header>
-          <p class="project-card__line project-card__line--problem"><span class="project-card__k">Problem</span> Course projects suffer when team composition ignores preferences and performance constraints—an <strong>applied data and decision-support</strong> question in an academic setting.</p>
-          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Big Five questionnaire plus collaborative filtering and utility-based recommendation so teams respect score bands while matching collaboration style.</p>
-          <ul class="tag-list" aria-label="Stack">
-            <li>Big Five</li><li>Collaborative Filtering</li><li>Recommendation Systems</li><li>KNN</li><li>PHP</li><li>Python</li>
-          </ul>
-          <p class="project-card__outcome"><span class="project-card__k">Publication</span> Co-authored with Chukwuka Victor Obionwu, Damanpreet Singh Walia, Taruna Tiwari, David Broneske, and Gunter Saake.</p>
+          <header class="project-card__head"><h3>Project Partner Recommendation System (Big Five)</h3><p class="card__date">May 2022 – Oct 2022 · IEEE WCCCT 2023</p></header>
+          <p class="project-card__line project-card__line--solution"><span class="project-card__k">Approach</span> Big Five questionnaire plus collaborative filtering and utility-based recommendation to form better course project teams.</p>
+          <ul class="tag-list" aria-label="Stack"><li>Big Five</li><li>Collaborative Filtering</li><li>Recommendation Systems</li><li>KNN</li><li>PHP</li><li>Python</li></ul>
           <a href="project/project%20partner.pdf" class="card__link" target="_blank" rel="noopener noreferrer">Read paper (PDF)</a>
         </article>
       </div>
+
       <div class="projects__other">
         <h3>Other projects</h3>
-        <p>Credit Card Fraud Detection (BQML, GCP, Google Data Studio) · Apr–Sep 2021</p>
+        <p>Discworld Person Browser · FastAPI API browser · <a href="https://github.com/tghosh12101997/discworld-person-browser" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+        <p>Credit Card Fraud Detection · BQML, GCP, Google Data Studio</p>
       </div>
     </section>
 
     <section id="skills" class="section skills reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Skills</h2>
-      <p class="skills__intro">Grouped for <strong>research data and stewardship</strong> contexts; technical depth reflects HZDR, OVGU RDM, MIRACUM, thesis, and supporting software work—see the <a href="#profile-graph">career graph</a> for how they connect.</p>
+      <p class="skills__intro">Grouped for <strong>research data, semantic infrastructure, and decision-support</strong> contexts.</p>
       <div class="skills__grid">
-        <div class="skill-group skill-group--technical skill-group--rdm">
-          <h3 class="skill-group__title">Research data &amp; stewardship</h3>
-          <p>FAIR and CARE principles · Data Management Plans · metadata modeling and documentation · bilingual RDM web content · evaluation of tools (e.g. RDMO, RADAR) · research data lifecycle support · presentation of RDM work (e.g. OUTPUT2024)</p>
-        </div>
-        <div class="skill-group skill-group--technical">
-          <h3 class="skill-group__title">Semantic technologies</h3>
-          <p>RDF, RDFS, OWL · ontology engineering in Protégé · RDFLib · JSON-LD · knowledge graphs · semantic interoperability for scientific data</p>
-        </div>
-        <div class="skill-group skill-group--technical">
-          <h3 class="skill-group__title">Data engineering &amp; infrastructure</h3>
-          <p>Python · SQL · ETL (batch and threaded) · MongoDB · MinIO · PostgreSQL · Docker · Docker Compose · Git / GitLab CI · GCP (Document AI, Vertex AI, BigQuery, Composer, Cloud Run, Terraform)</p>
-        </div>
-        <div class="skill-group skill-group--technical">
-          <h3 class="skill-group__title">Visualization &amp; research support</h3>
-          <p>Streamlit · PyVis (Vis.js) · Plotly · NetworkX · Grafana · Looker Studio · interactive exploration and validation of complex datasets</p>
-        </div>
-        <div class="skill-group skill-group--ops">
-          <h3 class="skill-group__title">Collaboration &amp; coordination</h3>
-          <p>Stakeholder communication · clear documentation and process notes · project coordination · cross-functional collaboration · support mindset alongside researchers and operators · earlier experience in operations, QA, and team leadership (student club)</p>
-        </div>
-        <div class="skill-group skill-group--certs">
-          <h3 class="skill-group__title">Certifications</h3>
-          <p>A Hands-on Introduction to Engineering Simulations · SQL · Introduction to programming with MATLAB · HTML Essential Training · Introduction to CSS</p>
-        </div>
+        <div class="skill-group skill-group--technical skill-group--rdm"><h3 class="skill-group__title">Research data &amp; stewardship</h3><p>FAIR and CARE principles · Data Management Plans · metadata modeling and documentation · RDMO · RADAR · research data lifecycle support · RDM presentations</p></div>
+        <div class="skill-group skill-group--technical"><h3 class="skill-group__title">Semantic technologies</h3><p>RDF, RDFS, OWL · ontology engineering in Protégé · RDFLib · JSON-LD · knowledge graphs · semantic interoperability · SPARQL query design · SHACL validation · DCAT-style metadata</p></div>
+        <div class="skill-group skill-group--technical"><h3 class="skill-group__title">Data engineering &amp; infrastructure</h3><p>Python · SQL · ETL · pandas · MongoDB · MinIO · PostgreSQL · Docker · Docker Compose · Git / GitLab CI · GCP · BigQuery · Airflow · Terraform</p></div>
+        <div class="skill-group skill-group--technical"><h3 class="skill-group__title">Visualization &amp; research support</h3><p>Streamlit · PyVis (Vis.js) · Plotly · NetworkX · Grafana · Looker Studio · interactive exploration and validation of complex datasets · semantic dashboarding</p></div>
+        <div class="skill-group skill-group--ops"><h3 class="skill-group__title">Operations &amp; decision support</h3><p>Lean · Six Sigma · WIP tracking · shipment planning · workflow dashboards · stakeholder communication · process documentation · cross-functional collaboration</p></div>
+        <div class="skill-group skill-group--certs"><h3 class="skill-group__title">Certifications</h3><p>A Hands-on Introduction to Engineering Simulations · SQL · Introduction to programming with MATLAB · HTML Essential Training · Introduction to CSS</p></div>
       </div>
     </section>
 
     <section id="testimonials" class="section testimonials reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>References</h2>
       <div class="testimonials__grid">
-        <blockquote class="testimonial">
-          <p>… fulfilled the student assistance tasks to the fullest satisfaction. His behavior towards colleagues and research partners was always exemplary.</p>
-          <footer>— Annette Strauch-Davey, OVGU (RDM website &amp; Egotech training)</footer>
-        </blockquote>
-        <blockquote class="testimonial">
-          <p>We thank Mr. Ghosh for his performance and wish him all the best for the future.</p>
-          <footer>— Prof. Dr. J. Bernarding &amp; Dr.-Ing. T. Herrmann, IBMI / DIZ, Otto-von-Guericke-Universität Magdeburg</footer>
-        </blockquote>
+        <blockquote class="testimonial"><p>… fulfilled the student assistance tasks to the fullest satisfaction. His behavior towards colleagues and research partners was always exemplary.</p><footer>— Annette Strauch-Davey, OVGU</footer></blockquote>
+        <blockquote class="testimonial"><p>We thank Mr. Ghosh for his performance and wish him all the best for the future.</p><footer>— Prof. Dr. J. Bernarding &amp; Dr.-Ing. T. Herrmann, IBMI / DIZ, Otto-von-Guericke-Universität Magdeburg</footer></blockquote>
       </div>
     </section>
 
     <section id="contact" class="section contact reveal-on-scroll">
       <h2 class="section__title section__title--class"><span class="class-prefix">ex:</span>Contact</h2>
-      <p class="contact__text">Open to <strong>research data management</strong>, <strong>data stewardship</strong>, <strong>research software / infrastructure</strong>, and <strong>PhD or project</strong> opportunities in Germany or the EU (hybrid or remote). Happy to discuss how DRACO DataMaster, OVGU RDM, and MIRACUM experience maps to your group. Work authorization available.</p>
+      <p class="contact__text">Open to <strong>research data management</strong>, <strong>data stewardship</strong>, <strong>research software / infrastructure</strong>, and <strong>PhD or project</strong> opportunities in Germany or the EU.</p>
       <div class="contact__links">
         <a href="mailto:tghosh12101997@gmail.com" class="link">tghosh12101997@gmail.com</a>
         <a href="mailto:gh.tathagata@gmail.com" class="link">gh.tathagata@gmail.com</a>
         <a href="tel:+4915208258194" class="link">+49 152 0825 8194</a>
         <a href="https://linkedin.com/in/t-ghosh" target="_blank" rel="noopener noreferrer" class="link">LinkedIn · t-ghosh</a>
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="link">GitHub</a>
+        <a href="https://github.com/tghosh12101997" target="_blank" rel="noopener noreferrer" class="link">GitHub · tghosh12101997</a>
       </div>
       <p class="contact__location">Magdeburg, Saxony-Anhalt, Germany</p>
     </section>
   </main>
 
-  <footer class="footer">
-    <p>© <span id="year"></span> Tathagata Ghosh. Built with care.</p>
-  </footer>
+  <footer class="footer"><p>© <span id="year"></span> Tathagata Ghosh. Built with care.</p></footer>
 
   <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js" crossorigin="anonymous"></script>
   <script src="career-graph.js"></script>
