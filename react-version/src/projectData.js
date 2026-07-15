@@ -356,6 +356,20 @@ export function matchesFilter(project, filter) {
   return project.tags.includes(filter)
 }
 
+export function getProjectProof(project) {
+  const researchCategories = ['Research Software', 'Scientific Data', 'Knowledge Graphs', 'AI / RAG']
+  const isResearch = researchCategories.includes(project.category)
+    || project.tags.some((t) => ['Research Software', 'Scientific Data', 'Knowledge Graphs', 'AI / RAG'].includes(t))
+
+  return {
+    technical: project.technicalProof || project.built || project.demonstrates,
+    product: project.productProof || `Addresses a real workflow need: ${project.problem} The project shows how I translate that problem into a usable solution through ${project.type.toLowerCase()} thinking and practical implementation.`,
+    research: isResearch
+      ? (project.openScienceRelevance || project.demonstrates)
+      : null,
+  }
+}
+
 export function getRelatedProjects(current, limit = 3) {
   const scored = projects
     .filter((p) => p.id !== current.id)

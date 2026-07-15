@@ -1,5 +1,8 @@
 import { useState, useEffect } from 'react'
-import { projects, FILTER_OPTIONS, getProjectById, matchesFilter, getRelatedProjects } from './projectData.js'
+import { projects, FILTER_OPTIONS, getProjectById, matchesFilter, getRelatedProjects, getProjectProof } from './projectData.js'
+import { CAREER_EVOLUTION_STAGES, EXPERIENCE } from './experienceData.js'
+import { SKILL_GROUPS, SKILL_LEGEND, STRENGTHENING_ITEMS, getLevelMeta } from './skillsData.js'
+import { RESEARCH_IDEAS, getConnectedIdeas } from './researchIdeasData.js'
 
 /* photo.png must live in public/photo.png for Vite static serving */
 
@@ -13,46 +16,13 @@ const LINKS = {
 
 const NAV_ITEMS = [
   { label: 'Home', type: 'home', href: '#home' },
-  { label: 'Journey', type: 'section', href: '#journey' },
   { label: 'Projects', type: 'section', href: '#projects' },
   { label: 'Experience', type: 'section', href: '#experience' },
-  { label: 'Open Science', type: 'view', view: 'openScience' },
   { label: 'Skills', type: 'section', href: '#skills' },
+  { label: 'Research Ideas', type: 'section', href: '#research-ideas' },
+  { label: 'Open Science', type: 'view', view: 'openScience' },
   { label: 'About', type: 'section', href: '#about' },
   { label: 'Contact', type: 'section', href: '#contact' },
-]
-
-const CAREER_EVOLUTION_STAGES = [
-  {
-    stage: 1,
-    title: 'Operations Foundation',
-    org: 'Brandix / TTEC',
-    text: 'Learned how production, service operations, reporting, deadlines, and process coordination work in real environments.',
-  },
-  {
-    stage: 2,
-    title: 'Data and Reporting',
-    org: 'TTEC / Early analytics work',
-    text: 'Worked with monitoring, service-level visibility, reporting, fraud review, and operational decision support.',
-  },
-  {
-    stage: 3,
-    title: 'Research Data',
-    org: 'MIRACUM / OVGU',
-    text: 'Moved into research and clinical data environments, working with ETL, metadata, FAIR documentation, and research data management.',
-  },
-  {
-    stage: 4,
-    title: 'Scientific Infrastructure',
-    org: 'HZDR / DRACO DataMaster',
-    text: 'Built metadata-driven research infrastructure using MongoDB, MinIO, RDF/OWL, Streamlit, Docker, and knowledge graphs.',
-  },
-  {
-    stage: 5,
-    title: 'Full-Stack Systems',
-    org: 'OWIPL / Portfolio Projects',
-    text: 'Expanded into frontend and full-stack development to build usable platforms, APIs, dashboards, and end-to-end products.',
-  },
 ]
 
 const OPEN_SCIENCE_LAB = [
@@ -170,13 +140,6 @@ const JOURNEY = [
   },
 ]
 
-const SKILLS = [
-  { category: 'Frontend', items: ['React', 'TypeScript', 'Tailwind CSS', 'HTML5/CSS3', 'Next.js'], level: 85 },
-  { category: 'Backend', items: ['Node.js', 'Python', 'FastAPI', 'Express.js', 'REST APIs'], level: 90 },
-  { category: 'Data', items: ['Python', 'SQL', 'Pandas', 'ETL/Pipelines', 'Data Modeling'], level: 92 },
-  { category: 'DevOps', items: ['Docker', 'AWS/GCP basics', 'Git & GitHub', 'CI/CD', 'Linux'], level: 78 },
-]
-
 const STATS = [
   { value: '15+', label: 'Projects Completed' },
   { value: '5+', label: 'Years of Experience' },
@@ -190,63 +153,6 @@ const VALUE_CARDS = [
   { title: 'Faster Iteration', text: 'I build, test, and ship features quickly.' },
   { title: 'User-Centric Impact', text: 'I design experiences that people love to use.' },
   { title: 'Scalable & Reliable', text: 'I build systems that grow and stay resilient.' },
-]
-
-const EXPERIENCE = [
-  {
-    company: 'Brandix',
-    role: 'Operations / Production Coordination Experience',
-    period: 'Feb 2019 – Oct 2019',
-      location: 'Visakhapatnam, Andhra Pradesh, India',
-    description: 'Worked in an operations-focused environment where production timelines, reporting accuracy, coordination, and process visibility were critical. This experience gave me early exposure to how real-world operational systems work: people, materials, deadlines, quality checks, and management reporting all need to stay aligned.',
-    impact: 'This shaped my interest in using data and software to improve operational visibility and decision-making.',
-    skills: ['Operations', 'Production Workflows', 'Reporting', 'Coordination', 'Process Visibility', 'Stakeholder Communication'],
-  },
-  {
-    company: 'TTEC',
-    role: 'Real-Time Analyst / Fraud Prevention Representative',
-    period: 'Jan 2020 – Sep 2021',
-    location: 'Ahmedabad, Gujarat, India',
-    description: 'Worked on workforce scheduling, intraday service-level monitoring, operational reporting, fraud investigation, customer communication, and issue resolution in a time-sensitive service environment.',
-    impact: 'This experience taught me how dashboards, metrics, and accurate reporting support operational decisions.',
-    skills: ['Workforce Analytics', 'Service Levels', 'Reporting', 'Fraud Review', 'Excel', 'Operations Monitoring'],
-  },
-  {
-    company: 'Universitätsmedizin Magdeburg / MIRACUM',
-    role: 'Technical IT Staff',
-    period: 'May 2022 – Dec 2022',
-    location: 'Magdeburg, Germany',
-    description: 'Worked on clinical research data integration using Python ETL, PostgreSQL, FHIR, OMOP, and local/intranet deployment support.',
-    impact: 'This introduced me to healthcare research data, interoperability, and structured data models.',
-    skills: ['Python', 'PostgreSQL', 'ETL', 'FHIR', 'OMOP', 'Clinical Data'],
-  },
-  {
-    company: 'Otto-von-Guericke Universität Magdeburg',
-    role: 'Research Data Management Assistant',
-    period: 'Mar 2023 – Sep 2023',
-    location: 'Magdeburg, Germany',
-    description: 'Supported research data stewardship, DMP workflows, FAIR/CARE-aligned documentation, RDMO/RADAR evaluation, and bilingual web content for researchers.',
-    impact: 'This strengthened my understanding of FAIR research data, metadata, and researcher-facing documentation.',
-    skills: ['FAIR', 'CARE', 'RDMO', 'RADAR', 'Documentation', 'Metadata', 'Research Support'],
-  },
-  {
-    company: 'Helmholtz-Zentrum Dresden-Rossendorf (HZDR)',
-    role: 'Data Science and Visualization Student Assistant / Master\'s Thesis',
-    period: 'Apr 2024 – Mar 2025',
-    location: 'Dresden, Germany',
-    description: 'Built DRACO DataMaster, a FAIR-oriented research data infrastructure for experimental workflows, combining metadata-driven pipelines, MongoDB, MinIO, RDF/OWL modelling, Streamlit dashboards, PyVis graph exploration, and Docker-based reproducibility.',
-    impact: 'This project connected scientific data infrastructure, knowledge graphs, dashboards, and research software engineering.',
-    skills: ['Python', 'MongoDB', 'MinIO', 'RDF/OWL', 'RDFLib', 'Streamlit', 'PyVis', 'Plotly', 'Docker'],
-  },
-  {
-    company: 'OWIPL',
-    role: 'Full-Stack Developer / Platform Builder',
-    period: 'Oct 2024 – Present',
-    location: 'Remote',
-    description: 'Developed full-stack HR automation and analytics concepts, including platform workflows, dashboards, backend logic, tenant-aware services, document pipelines, and user-facing operational tools.',
-    impact: 'This moved my work from data infrastructure toward end-to-end software products.',
-    skills: ['React', 'Node.js', 'FastAPI', 'Flask', 'MongoDB', 'Docker', 'Dashboards', 'Platform Design'],
-  },
 ]
 
 function SafeImage({ src, alt, className }) {
@@ -371,24 +277,29 @@ function CareerEvolution() {
     <section id="journey" className="section career-evolution">
       <div className="section-head">
         <h2>Career Evolution</h2>
-        <p className="career-subtitle">My path was not linear, and that is the point.</p>
+        <p className="career-subtitle">Operations → Data → Research Infrastructure → Full-Stack Systems</p>
       </div>
       <div className="career-intro glass">
         <p>
-          I started in operations, where I saw how real-world workflows depend on timing, coordination, and reliable information.
+          My path was not linear, and that is the point. I started in operations, where I saw how real workflows depend on timing, coordination, reporting, and reliable information.
           Then I moved into data, where I learned how to measure systems and turn raw information into insight.
           Research software taught me how to structure complex scientific data so it can be reused and trusted.
           Frontend development taught me how to make that work visible and usable.
           Full-stack development now lets me connect the whole chain: data, backend logic, databases, interfaces, and users.
         </p>
       </div>
-      <div className="career-timeline">
+      <div className="evolution-grid">
         {CAREER_EVOLUTION_STAGES.map((stage) => (
-          <article key={stage.stage} className="career-stage glass">
+          <article key={stage.stage} className="evolution-card glass">
             <div className="career-stage-num">Stage {stage.stage}</div>
             <h3>{stage.title}</h3>
-            <p className="career-stage-org">{stage.org}</p>
+            <p className="career-stage-org">{stage.period}</p>
             <p className="career-stage-text">{stage.text}</p>
+            <div className="evolution-tags">
+              {stage.tags.map((tag) => (
+                <span key={tag} className="skill-tag">{tag}</span>
+              ))}
+            </div>
           </article>
         ))}
       </div>
@@ -749,6 +660,8 @@ function RelatedProjects({ current, onOpen }) {
 
 function ProjectDetail({ project, onBack, onOpenRelated }) {
   const screenshots = project.images.length > 0 ? project.images : [project.image].filter(Boolean)
+  const proof = getProjectProof(project)
+  const connected = getConnectedIdeas(project.id)
 
   return (
     <div className="project-detail">
@@ -838,6 +751,39 @@ function ProjectDetail({ project, onBack, onOpenRelated }) {
             ))}
           </div>
         </section>
+        <section className="case-section glass case-section-wide connected-ideas">
+          <h2>Ideas connected to this project</h2>
+          {connected.ideas.length > 0 && (
+            <ul className="connected-ideas-list">
+              {connected.ideas.map((idea) => (
+                <li key={idea}>{idea}</li>
+              ))}
+            </ul>
+          )}
+          {connected.note && <p>{connected.note}</p>}
+          {!connected.note && connected.ideas.length === 0 && (
+            <p>This project supports my broader direction of turning complex data systems into usable software.</p>
+          )}
+        </section>
+        <section className="case-section glass case-section-wide project-proof-block">
+          <h2>What this project proves</h2>
+          <div className="proof-grid">
+            <div className="proof-item">
+              <span className="proof-label">Technical proof</span>
+              <p>{proof.technical}</p>
+            </div>
+            <div className="proof-item">
+              <span className="proof-label">Product proof</span>
+              <p>{proof.product}</p>
+            </div>
+            {proof.research && (
+              <div className="proof-item proof-research">
+                <span className="proof-label">Research / open-science proof</span>
+                <p>{proof.research}</p>
+              </div>
+            )}
+          </div>
+        </section>
         {project.openScienceRelevance && (
           <section className="case-section glass case-section-wide relevance-block">
             <h2>Why this matters for research software</h2>
@@ -879,32 +825,201 @@ function ProjectDetail({ project, onBack, onOpenRelated }) {
   )
 }
 
-function Skills() {
+function LevelIndicator({ level, size }) {
+  const meta = getLevelMeta(level)
+  const barClass = size === 'mini' ? 'skill-mini-bar' : 'level-bar'
+  const fillClass = size === 'mini' ? 'skill-mini-fill' : 'level-fill'
+  const dotsClass = size === 'mini' ? 'category-level-dots mini' : 'category-level-dots'
+
   return (
-    <section id="skills" className="section">
-      <div className="section-head">
-        <h2>Skills</h2>
-        <p>Technologies and domains I work with across the stack.</p>
+    <div className={`level-indicator ${size || 'full'}`}>
+      <div className={barClass} aria-hidden="true">
+        <div
+          className={`${fillClass} ${meta.className}`}
+          style={{ width: `${meta.fill}%` }}
+        />
       </div>
-      <div className="skills-grid">
-        {SKILLS.map((group) => (
-          <article key={group.category} className="skill-card glass">
-            <div className="skill-head">
-              <h3>{group.category}</h3>
-              <div className="skill-dots" aria-hidden="true">
-                {[1, 2, 3, 4, 5].map((d) => (
-                  <span key={d} className={d <= Math.round(group.level / 20) ? 'dot active' : 'dot'} />
+      <div className={dotsClass} aria-hidden="true">
+        {[1, 2, 3, 4].map((d) => (
+          <span key={d} className={d <= meta.dots ? `level-dot active ${meta.className}` : 'level-dot'} />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function SkillCategoryCard({ group }) {
+  const categoryMeta = getLevelMeta(group.overallLevel)
+
+  return (
+    <article className="skill-category-card glass">
+      <div className="skill-card-header">
+        <div className="skill-card-header-text">
+          <h3>{group.name}</h3>
+          <p className="category-summary">{group.summary}</p>
+        </div>
+        <div className="category-level">
+          <span className={`skill-level-label ${categoryMeta.className}`}>{categoryMeta.label}</span>
+          <LevelIndicator level={group.overallLevel} />
+        </div>
+      </div>
+      <div className="skill-rows">
+        {group.skills.map((skill) => {
+          const meta = getLevelMeta(skill.level)
+          return (
+            <div key={skill.name} className="skill-row">
+              <div className="skill-row-head">
+                <span className="skill-name">{skill.name}</span>
+                <span className={`skill-level-label ${meta.className}`}>{meta.label}</span>
+              </div>
+              <LevelIndicator level={skill.level} size="mini" />
+            </div>
+          )
+        })}
+      </div>
+    </article>
+  )
+}
+
+function ResearchIdeasFromPractice({ onOpenProject }) {
+  const scrollToProjects = () => {
+    document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
+  }
+
+  return (
+    <section id="research-ideas" className="section research-ideas-section">
+      <div className="section-head">
+        <h2>Research Ideas From Practice</h2>
+        <p className="research-ideas-subtitle">
+          Ideas that came from seeing real problems in operations, research data, documentation, and AI systems.
+        </p>
+      </div>
+
+      <div className="research-ideas-intro glass">
+        <p>
+          These ideas were not developed in isolation. They grew from repeated problems I saw across operational workflows,
+          research data infrastructure, FAIR documentation, knowledge graphs, and AI-assisted systems: important context gets lost,
+          systems remember the wrong details, and useful knowledge often fails to reach users in a usable form.
+        </p>
+      </div>
+
+      <div className="idea-grid">
+        {RESEARCH_IDEAS.map((idea) => (
+          <article key={idea.id} className="idea-card-large glass">
+            <div className="idea-card-top">
+              <div className="idea-badges">
+                <span className="idea-badge">Research Idea</span>
+                <span className="idea-badge badge-practice">From Practice</span>
+                <span className="idea-badge badge-future">Future Prototype</span>
+              </div>
+              <span className="idea-status">{idea.status}</span>
+            </div>
+
+            <h3>{idea.title}</h3>
+            <p className="idea-tagline">{idea.tagline}</p>
+
+            <div className="idea-block idea-origin">
+              <span className="idea-label">Origin</span>
+              <p>{idea.origin}</p>
+            </div>
+
+            <div className="idea-block">
+              <span className="idea-label">Problem</span>
+              <p>{idea.problem}</p>
+            </div>
+
+            <div className="idea-block">
+              <span className="idea-label">Idea</span>
+              <p>{idea.idea}</p>
+            </div>
+
+            <div className="idea-block">
+              <span className="idea-label">System concept</span>
+              <ArchitectureFlow architecture={idea.systemConcept} />
+            </div>
+
+            <div className="idea-block idea-stack">
+              <span className="idea-label">Possible tech stack</span>
+              <div className="lab-tech">
+                {idea.techStack.map((t) => (
+                  <span key={t} className="skill-tag">{t}</span>
                 ))}
               </div>
             </div>
-            <div className="skill-bar" aria-hidden="true">
-              <div className="skill-bar-fill" style={{ width: `${group.level}%` }} />
+
+            <div className="idea-block">
+              <span className="idea-label">What it demonstrates</span>
+              <p>{idea.demonstrates}</p>
             </div>
-            <ul>
-              {group.items.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
+
+            <div className="idea-block idea-related">
+              <span className="idea-label">Related projects</span>
+              <div className="idea-related-links">
+                {idea.relatedProjectIds.map((pid) => {
+                  const proj = getProjectById(pid)
+                  return proj ? (
+                    <button key={pid} type="button" className="related-link-btn" onClick={() => onOpenProject(pid)}>
+                      {proj.title}
+                    </button>
+                  ) : null
+                })}
+                {idea.relatedLabels.filter((label) => label.includes('concept')).map((label) => (
+                  <span key={label} className="skill-tag">{label}</span>
+                ))}
+              </div>
+            </div>
+
+            <button type="button" className="btn btn-outline btn-sm" onClick={scrollToProjects}>
+              View related projects
+            </button>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function SkillsMatrix() {
+  return (
+    <section id="skills" className="section skills-matrix">
+      <div className="section-head">
+        <h2>Skills Matrix</h2>
+        <p>A clearer view of what I use confidently, what I can build with, and what I am currently strengthening.</p>
+      </div>
+
+      <div className="skills-legend glass">
+        {SKILL_LEGEND.map((item) => (
+          <div key={item.level} className="legend-item">
+            <span className="legend-level">{item.level}</span>
+            <span className="legend-text">{item.text}</span>
+          </div>
+        ))}
+      </div>
+
+      <div className="skills-matrix-grid">
+        {SKILL_GROUPS.map((group) => (
+          <SkillCategoryCard key={group.name} group={group} />
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function CurrentlyStrengthening() {
+  return (
+    <section className="section currently-strengthening">
+      <div className="section-head">
+        <h2>Currently Strengthening</h2>
+        <p>
+          To grow further as a full-stack and research software developer, I am currently strengthening the production-side stack around typed frontend development, Java/Spring Boot, testing, CI/CD, and deployment.
+        </p>
+      </div>
+      <div className="growth-grid">
+        {STRENGTHENING_ITEMS.map((item) => (
+          <article key={item} className="growth-card glass">
+            <span className="growth-icon" aria-hidden="true">↗</span>
+            <h3>{item}</h3>
+            <p>Active growth area</p>
           </article>
         ))}
       </div>
@@ -951,22 +1066,22 @@ function WhyFullStack() {
 
 function Experience() {
   return (
-    <section id="experience" className="section">
+    <section id="experience" className="section experience-detailed">
       <div className="section-head">
         <h2>Experience</h2>
-        <p>From operations and reporting to research data infrastructure, knowledge graphs, and full-stack product development.</p>
+        <p>A non-linear path from operations and reporting to research data infrastructure, knowledge graphs, and full-stack product development.</p>
       </div>
       <div className="experience-timeline">
         {EXPERIENCE.map((job, index) => (
-          <article key={`${job.company}-${job.period}`} className="experience-card glass">
+          <article key={`${job.organization}-${job.period}`} className="experience-card experience-card-large">
             <div className="exp-marker" aria-hidden="true">
               <span className="exp-marker-dot" />
               {index < EXPERIENCE.length - 1 && <span className="exp-marker-line" />}
             </div>
-            <div className="exp-card-content">
-              <div className="exp-top">
+            <div className="exp-card-content experience-card-large">
+              <div className="exp-top experience-meta">
                 <div>
-                  <p className="exp-company">{job.company}</p>
+                  <p className="exp-company">{job.organization}</p>
                   <h3>{job.role}</h3>
                 </div>
                 <div className="exp-meta">
@@ -974,11 +1089,23 @@ function Experience() {
                   <span>{job.location}</span>
                 </div>
               </div>
-              <p className="exp-description">{job.description}</p>
+
+              <div className="experience-columns">
+                <div className="experience-col">
+                  <span className="exp-field-label">Context</span>
+                  <p>{job.context}</p>
+                </div>
+                <div className="experience-col">
+                  <span className="exp-field-label">What I did</span>
+                  <p>{job.whatIDid}</p>
+                </div>
+              </div>
+
               <div className="exp-impact">
-                <span className="impact-badge">Impact</span>
+                <span className="impact-badge">Impact / What I learned</span>
                 <p>{job.impact}</p>
               </div>
+
               <div className="exp-skills">
                 {job.skills.map((skill) => (
                   <span key={skill} className="skill-tag">{skill}</span>
@@ -1037,7 +1164,9 @@ function HomePage({ onOpenProject, activeFilter, onFilterChange, onOpenScienceVi
       <OpenScienceLab onOpenProject={onOpenProject} onOpenScienceView={onOpenScienceView} />
       <OpenSciencePledge />
       <Experience />
-      <Skills />
+      <SkillsMatrix />
+      <CurrentlyStrengthening />
+      <ResearchIdeasFromPractice onOpenProject={onOpenProject} />
       <Stats />
       <WhyFullStack />
       <About />
