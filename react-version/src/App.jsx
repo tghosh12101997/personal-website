@@ -3,6 +3,7 @@ import { projects, FILTER_OPTIONS, getProjectById, matchesFilter, getRelatedProj
 import { CAREER_EVOLUTION_STAGES, EXPERIENCE } from './experienceData.js'
 import { SKILL_GROUPS, SKILL_LEGEND, STRENGTHENING_ITEMS, getLevelMeta } from './skillsData.js'
 import { RESEARCH_IDEAS, getConnectedIdeas } from './researchIdeasData.js'
+import { CERTIFICATIONS } from './certificationsData.js'
 
 /* photo.png must live in public/photo.png for Vite static serving */
 
@@ -848,34 +849,35 @@ function LevelIndicator({ level, size }) {
   )
 }
 
+function SkillChip({ skill }) {
+  const meta = getLevelMeta(skill.level)
+  return (
+    <span
+      className={`skill-chip ${meta.className}`}
+      title={`${skill.name} — ${meta.label}`}
+    >
+      {skill.name}
+    </span>
+  )
+}
+
 function SkillCategoryCard({ group }) {
   const categoryMeta = getLevelMeta(group.overallLevel)
 
   return (
     <article className="skill-category-card glass">
       <div className="skill-card-header">
-        <div className="skill-card-header-text">
+        <div className="skill-card-title-row">
           <h3>{group.name}</h3>
-          <p className="category-summary">{group.summary}</p>
-        </div>
-        <div className="category-level">
           <span className={`skill-level-label ${categoryMeta.className}`}>{categoryMeta.label}</span>
-          <LevelIndicator level={group.overallLevel} />
         </div>
+        <p className="category-summary">{group.summary}</p>
+        <LevelIndicator level={group.overallLevel} />
       </div>
-      <div className="skill-rows">
-        {group.skills.map((skill) => {
-          const meta = getLevelMeta(skill.level)
-          return (
-            <div key={skill.name} className="skill-row">
-              <div className="skill-row-head">
-                <span className="skill-name">{skill.name}</span>
-                <span className={`skill-level-label ${meta.className}`}>{meta.label}</span>
-              </div>
-              <LevelIndicator level={skill.level} size="mini" />
-            </div>
-          )
-        })}
+      <div className="skill-chip-grid">
+        {group.skills.map((skill) => (
+          <SkillChip key={skill.name} skill={skill} />
+        ))}
       </div>
     </article>
   )
@@ -984,7 +986,7 @@ function SkillsMatrix() {
     <section id="skills" className="section skills-matrix">
       <div className="section-head">
         <h2>Skills Matrix</h2>
-        <p>A clearer view of what I use confidently, what I can build with, and what I am currently strengthening.</p>
+        <p>Category bars show overall strength; chip color shows each skill&apos;s level — hover a chip for the full label.</p>
       </div>
 
       <div className="skills-legend glass">
@@ -1020,6 +1022,117 @@ function CurrentlyStrengthening() {
             <span className="growth-icon" aria-hidden="true">↗</span>
             <h3>{item}</h3>
             <p>Active growth area</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function Certifications() {
+  return (
+    <section id="certifications" className="section certifications-section">
+      <div className="section-head">
+        <h2>Certifications &amp; Training</h2>
+        <p>Cloud, data platform, SAP, process improvement, and research-relevant training that supports my full-stack and data engineering work.</p>
+      </div>
+
+      <div className="cert-grid">
+        {CERTIFICATIONS.map((cert) => (
+          <article
+            key={cert.id}
+            className={`cert-card glass ${cert.featured ? 'cert-card-featured' : 'cert-card-compact'}`}
+          >
+            <div className="cert-card-head">
+              <div>
+                <span className="cert-status">{cert.status}</span>
+                <h3>{cert.title}</h3>
+                <p className="cert-subtitle">{cert.subtitle}</p>
+              </div>
+              <div className="cert-meta">
+                <span className="cert-issuer">{cert.issuer}</span>
+                {cert.date && <span className="cert-duration">{cert.date}</span>}
+                {cert.duration && <span className="cert-duration">{cert.duration}</span>}
+                {cert.certificateId && (
+                  <span className="cert-duration">ID: {cert.certificateId}</span>
+                )}
+              </div>
+            </div>
+
+            <p className="cert-summary">{cert.summary}</p>
+
+            {cert.partners?.length > 0 && (
+              <div className="cert-partners">
+                {cert.partners.map((partner) => (
+                  <span key={partner} className="cert-partner-badge">{partner}</span>
+                ))}
+              </div>
+            )}
+
+            {cert.highlights?.length > 0 && (
+              <div className="cert-block">
+                <span className="cert-label">What it covered</span>
+                <ul className="cert-list">
+                  {cert.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {cert.modules?.length > 0 && (
+              <div className="cert-block">
+                <span className="cert-label">{cert.modulesLabel || 'Modules'}</span>
+                <ul className="cert-list cert-list-compact">
+                  {cert.modules.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {cert.relatedRole && (
+              <div className="cert-block">
+                <span className="cert-label">Related experience</span>
+                <p className="cert-related">{cert.relatedRole}</p>
+              </div>
+            )}
+
+            {cert.tech?.length > 0 && (
+              <div className="lab-tech cert-tech">
+                {cert.tech.map((t) => (
+                  <span key={t} className="skill-tag">{t}</span>
+                ))}
+              </div>
+            )}
+
+            {(cert.verifyUrl || cert.courseUrl) && (
+              <div className="cert-links">
+                {cert.verifyUrl && (
+                  <a href={cert.verifyUrl} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">
+                    Verify badge
+                  </a>
+                )}
+                {cert.courseUrl && (
+                  <a href={cert.courseUrl} target="_blank" rel="noreferrer" className="btn btn-ghost btn-sm">
+                    View course
+                  </a>
+                )}
+              </div>
+            )}
+
+            {cert.images?.length > 0 && (
+              <div className={`cert-images ${cert.featured ? '' : 'cert-images-single'}`}>
+                {cert.images.map((img) => (
+                  <SafeImage
+                    key={img.src}
+                    src={img.src}
+                    alt={img.alt}
+                    className="cert-image"
+                  />
+                ))}
+              </div>
+            )}
           </article>
         ))}
       </div>
@@ -1121,21 +1234,80 @@ function Experience() {
 
 function About() {
   return (
-    <section id="about" className="section">
-      <div className="about-card glass">
+    <section id="about" className="section about-section">
+      <div className="section-head">
         <h2>About Me</h2>
-        <p>
-          I am a developer and research data engineer passionate about building meaningful, data-driven products.
-          My work combines computer science, data engineering, and design to solve real-world problems.
-        </p>
-        <p>
-          I enjoy turning complex datasets into simple, delightful tools that enable researchers, analysts,
-          and decision makers to explore, understand, and act with confidence.
-        </p>
+        <p>Full-stack developer and research software engineer — from shop floors and service operations to FAIR data, knowledge graphs, and production SaaS.</p>
       </div>
-      <div id="contact" className="contact-card glass">
+
+      <div className="about-layout">
+        <div className="about-card glass">
+          <p className="about-lead">
+            I&apos;m <strong>Tathagata Ghosh</strong>, based in <strong>Magdeburg, Germany</strong>. I build systems that connect complex data to clear, trustworthy interfaces — whether the context is manufacturing, clinical research, experimental physics, or maritime operations.
+          </p>
+          <p>
+            My path was not linear. I started in <strong>operations at Brandix</strong>, redesigning garment production workflows with Lean, Kanban, Six Sigma, and Just-in-Time principles — learning early that reliable systems depend on visibility, coordination, and decisions made with live information. At <strong>TTEC</strong>, I moved into real-time operations, workforce management (IEX NICE, Aspect WFM), service-level monitoring, and fraud prevention — work that sharpened my instinct for metrics, escalation paths, and operational trust.
+          </p>
+          <p>
+            That foundation carried into research software in Germany. At <strong>Universitätsklinikum Magdeburg (MIRACUM)</strong>, I built Python/SQL ETL pipelines and worked with FHIR, OMOP, and GDPR-aware clinical data integration. At <strong>Otto-von-Guericke Universität Magdeburg</strong>, I supported FAIR- and CARE-compliant research data management — RDMO, RADAR, bilingual RDM documentation, and later GCP-based cloud workflows with BigQuery, Terraform, and AI-assisted document extraction.
+          </p>
+          <p>
+            At <strong>Helmholtz-Zentrum Dresden-Rossendorf (HZDR)</strong>, I designed <strong>DRACO DataMaster</strong>, a FAIR-oriented platform with ontology-driven knowledge graphs, MongoDB/MinIO ingestion, and interactive Streamlit/PyVis exploration. That work grew directly into my <strong>Master&apos;s thesis</strong> — turning unsorted experimental laser data into structured, reusable research infrastructure.
+          </p>
+          <p>
+            Today I work as a <strong>freelance full-stack engineer at OWIPL</strong>, building <strong>Navik</strong> — a maritime SaaS platform with employer ERP and crew portals, hybrid MongoDB/PostgreSQL architecture, JWT auth, AI document extraction (PaddleOCR + Ollama), and Docker Compose deployment. Alongside product work, I keep exploring open science, semantic technologies, and research ideas that emerge from practice — because I care about software that preserves and shares knowledge, not just processes transactions.
+          </p>
+          <p>
+            I&apos;m open to <strong>full-time roles</strong> in research software, data infrastructure, and full-stack product teams — especially where scientific trust, metadata, and user-facing clarity need to meet in one system.
+          </p>
+        </div>
+
+        <aside className="about-aside glass">
+          <h3>At a glance</h3>
+          <dl className="about-facts">
+            <div className="about-fact">
+              <dt>Location</dt>
+              <dd>Magdeburg, Germany</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Current focus</dt>
+              <dd>Full-stack SaaS · Research software · Data infrastructure</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Now building</dt>
+              <dd>Navik @ OWIPL — maritime ERP &amp; crew platforms</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Thesis</dt>
+              <dd>DRACO DataMaster — ontology-driven research data @ HZDR</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Strengths</dt>
+              <dd>Python · SQL · React · FAIR/RDM · Knowledge graphs · Docker</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Also exploring</dt>
+              <dd>Open science · SAP · GCP · LLM/OCR document workflows</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Open to</dt>
+              <dd>Full-time roles · Research software teams · Impactful collaborations</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  )
+}
+
+function Contact() {
+  return (
+    <section id="contact" className="section contact-section">
+      <div className="contact-card glass">
         <h2>Contact</h2>
-        <p>Open to full-time roles in research software, full-stack development, and data infrastructure.</p>
+        <p>
+          Interested in research software, full-stack development, or data infrastructure roles? I&apos;d love to hear from teams building products where data quality, openness, and usability matter.
+        </p>
         <div className="contact-links">
           <a href={LINKS.email} className="btn btn-outline btn-sm">Email</a>
           <a href={LINKS.linkedin} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">LinkedIn</a>
@@ -1160,16 +1332,18 @@ function HomePage({ onOpenProject, activeFilter, onFilterChange, onOpenScienceVi
     <>
       <Hero />
       <CareerEvolution />
+      <About />
       <ProjectSection onOpen={onOpenProject} activeFilter={activeFilter} onFilterChange={onFilterChange} />
+      <ResearchIdeasFromPractice onOpenProject={onOpenProject} />
       <OpenScienceLab onOpenProject={onOpenProject} onOpenScienceView={onOpenScienceView} />
       <OpenSciencePledge />
       <Experience />
       <SkillsMatrix />
       <CurrentlyStrengthening />
-      <ResearchIdeasFromPractice onOpenProject={onOpenProject} />
+      <Certifications />
       <Stats />
       <WhyFullStack />
-      <About />
+      <Contact />
     </>
   )
 }
