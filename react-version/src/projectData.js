@@ -42,6 +42,7 @@ export const projects = [
       'ML-ready feature table concept',
     ],
     tech: ['Python', 'FastAPI', 'Redpanda', 'ClickHouse', 'dbt', 'Streamlit', 'Docker', 'SQL'],
+    openScienceRelevance: 'Backend/data platform and operational dashboards — relevant to research data monitoring, pipeline visibility, and operational decision support in scientific environments.',
     demonstrates: 'Event-driven architecture, analytics engineering, backend APIs, dashboard design, operational metrics, and production-style local deployment.',
     readme: 'The project demonstrates a full local analytics environment with Docker Compose, event simulation, analytical database setup, transformation models, backend APIs, and dashboard views. It is designed as a portfolio project for backend/data engineering and analytics roles.',
     next: [
@@ -84,6 +85,7 @@ export const projects = [
       'Risk engine service',
     ],
     tech: ['Python', 'Streamlit', 'Grafana', 'PostgreSQL', 'RDF', 'Docker', 'SPARQL', 'Risk Engine'],
+    openScienceRelevance: 'Decision-support dashboard and domain data integration — relevant to research data exploration, semantic context, and multi-source scientific monitoring.',
     demonstrates: 'Product thinking, dashboard engineering, backend services, semantic modelling, maritime-domain reasoning, and decision-support design.',
     readme: 'The repository is positioned as a maritime AI command center and portfolio project for logistics, shipping, data engineering, and operational decision-support roles.',
     next: [
@@ -167,6 +169,7 @@ export const projects = [
       'SPARQL-ready analysis',
     ],
     tech: ['Python', 'RDF', 'SPARQL', 'Knowledge Graphs', 'Streamlit', 'Semantic Modelling'],
+    openScienceRelevance: 'Explainable graph-based decision support — relevant to semantic modelling, operational reasoning, and trustworthy research infrastructure.',
     demonstrates: 'Semantic modelling, systems thinking, graph-based decision support, and the ability to turn operational data into explainable relationships.',
     readme: 'The GitHub description positions SemOpsKG as a semantic decision-support prototype connecting production orders, WIP, suppliers, inventory, deadlines, and disruptions into RDF knowledge.',
     next: [
@@ -207,6 +210,7 @@ export const projects = [
       'Answer formatting',
     ],
     tech: ['Python', 'RDF', 'Turtle', 'SPARQL', 'LLM', 'Knowledge Graphs'],
+    openScienceRelevance: 'Natural language access to semantic knowledge — relevant to making research graphs and repository metadata accessible to non-technical users.',
     demonstrates: 'Semantic search, user-facing AI interfaces, graph querying, and bridging technical data structures with human questions.',
     readme: 'The repository is described as a Knowledge Graph QA system that converts natural language questions into SPARQL queries and retrieves answers from RDF/Turtle graphs.',
     next: [
@@ -247,6 +251,7 @@ export const projects = [
       'Research-paper workflow',
     ],
     tech: ['Python', 'RDFLib', 'SPARQL', 'Knowledge Graphs', 'LLM', 'PDF Processing'],
+    openScienceRelevance: 'Scientific document structuring and semantic discovery — relevant to research repositories, metadata extraction, and knowledge graph exploration.',
     demonstrates: 'Research software design, semantic technologies, document intelligence, knowledge representation, and AI-assisted user interfaces.',
     readme: 'The repository describes a system that began as a PDF-to-RDF conversion pipeline and expanded toward Knowledge Graph + LLM QA.',
     next: [
@@ -328,6 +333,7 @@ export const projects = [
       'FAIR research-data workflow',
     ],
     tech: ['Python', 'MongoDB', 'MinIO', 'RDF/OWL', 'RDFLib', 'Streamlit', 'PyVis', 'Plotly', 'Docker'],
+    openScienceRelevance: 'FAIR research data infrastructure and metadata-rich scientific workflows — directly relevant to CERN-style research software, experimental data management, and open science.',
     demonstrates: 'Scientific data infrastructure, research software engineering, ontology-driven modelling, FAIR implementation, and dashboard-based exploration.',
     readme: 'The work focused on making DRACO experimental data more structured, searchable, reusable, and visually explorable through metadata-rich models and knowledge graphs.',
     next: [

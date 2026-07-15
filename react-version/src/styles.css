@@ -1189,7 +1189,460 @@ main {
   line-height: 1.5;
 }
 
-/* ── Experience ── */
+/* ── Career Evolution ── */
+.career-evolution .career-subtitle {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--blue2);
+  margin-top: 4px;
+}
+
+.career-intro {
+  padding: 28px 32px;
+  margin-bottom: 32px;
+}
+
+.career-intro p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--text);
+  max-width: 900px;
+}
+
+.career-timeline {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  position: relative;
+}
+
+.career-timeline::before {
+  content: '';
+  position: absolute;
+  top: 28px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--blue), rgba(59, 130, 246, 0.15));
+  z-index: 0;
+}
+
+.career-stage {
+  padding: 22px 18px;
+  position: relative;
+  z-index: 1;
+  transition: border-color 0.25s, transform 0.25s;
+}
+
+.career-stage:hover {
+  border-color: rgba(59, 130, 246, 0.35);
+  transform: translateY(-2px);
+}
+
+.career-stage-num {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue2);
+  background: rgba(59, 130, 246, 0.12);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.career-stage h3 {
+  margin: 0 0 6px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.career-stage-org {
+  margin: 0 0 10px;
+  font-size: 0.72rem;
+  font-family: var(--mono);
+  color: var(--blue2);
+}
+
+.career-stage-text {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+/* ── Open Science Lab ── */
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.lab-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lab-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.lab-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.status-badge {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: #fbbf24;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.lab-description {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
+.lab-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue2);
+  margin-bottom: 6px;
+}
+
+.lab-why p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.lab-related-links,
+.proposal-proof-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.related-link-btn {
+  padding: 5px 12px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--blue2);
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.22);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.related-link-btn:hover {
+  background: rgba(59, 130, 246, 0.16);
+  border-color: rgba(59, 130, 246, 0.4);
+}
+
+.lab-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  padding: 4px 10px;
+  font-size: 0.68rem;
+  font-family: var(--mono);
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+/* ── Open Science Pledge ── */
+.open-science-pledge {
+  padding-top: 0;
+}
+
+.pledge-card {
+  padding: 40px 48px;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(12, 20, 40, 0.8), rgba(30, 58, 95, 0.35));
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.pledge-card h2 {
+  margin: 0 0 16px;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  font-weight: 800;
+  color: var(--text);
+}
+
+.pledge-card p {
+  margin: 0 auto;
+  max-width: 720px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+
+/* ── Open Science View ── */
+.open-science-view {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 32px 24px 72px;
+}
+
+.os-view-hero {
+  padding: 32px;
+  margin-bottom: 32px;
+}
+
+.os-view-hero h1 {
+  margin: 0 0 16px;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.os-view-intro {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  max-width: 760px;
+}
+
+.proposal-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.proposal-card {
+  padding: 32px;
+}
+
+.proposal-card h2 {
+  margin: 0 0 24px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.proposal-block {
+  margin-bottom: 20px;
+}
+
+.proposal-block:last-child {
+  margin-bottom: 0;
+}
+
+.proposal-block h3 {
+  margin: 0 0 8px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--blue2);
+}
+
+.proposal-block p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.learning-item {
+  padding: 16px;
+  background: rgba(6, 10, 20, 0.4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.learning-days {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+.learning-item p {
+  font-size: 0.82rem !important;
+  line-height: 1.6 !important;
+}
+
+/* ── Experience Timeline ── */
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 20px;
+  padding: 0;
+  background: transparent !important;
+  border: none !important;
+  backdrop-filter: none !important;
+}
+
+.exp-marker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 28px;
+}
+
+.exp-marker-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 14px rgba(59, 130, 246, 0.5);
+  border: 2px solid var(--bg2);
+  flex-shrink: 0;
+}
+
+.exp-marker-line {
+  width: 2px;
+  flex: 1;
+  min-height: 40px;
+  background: linear-gradient(to bottom, var(--blue), rgba(59, 130, 246, 0.1));
+  margin-top: 4px;
+}
+
+.exp-card-content {
+  padding: 24px;
+  margin-bottom: 16px;
+  background: var(--card);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.25s;
+}
+
+.exp-card-content:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.exp-description {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.exp-impact {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  background: rgba(52, 211, 153, 0.06);
+  border: 1px solid rgba(52, 211, 153, 0.15);
+  border-radius: var(--radius-sm);
+}
+
+.impact-badge {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--green);
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.25);
+  border-radius: 999px;
+}
+
+.exp-impact p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.exp-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ── Case Study Relevance ── */
+.relevance-block {
+  background: linear-gradient(135deg, rgba(12, 20, 40, 0.85), rgba(30, 58, 95, 0.3)) !important;
+  border-color: rgba(59, 130, 246, 0.25) !important;
+}
+
+.relevance-block h2 {
+  color: var(--blue2) !important;
+}
+
+.relevance-block p {
+  color: var(--text) !important;
+  font-size: 0.92rem !important;
+}
+
+/* ── Contact ── */
+.contact-card {
+  padding: 32px 36px;
+  margin-top: 24px;
+  max-width: 800px;
+}
+
+.contact-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.contact-card p {
+  margin: 0 0 20px;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ── Experience (legacy compat) ── */
 .experience-list {
   display: flex;
   flex-direction: column;
@@ -1200,6 +1653,12 @@ main {
   padding: 24px;
 }
 
+.exp-card > p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
 .exp-top {
   display: flex;
   justify-content: space-between;
@@ -1208,14 +1667,15 @@ main {
   margin-bottom: 10px;
 }
 
-.exp-card h3 {
+.exp-card h3,
+.exp-card-content h3 {
   margin: 0 0 4px;
   font-size: 1rem;
   color: var(--text);
 }
 
 .exp-company {
-  margin: 0;
+  margin: 0 0 4px;
   font-size: 0.85rem;
   color: var(--blue2);
   font-weight: 600;
@@ -1229,13 +1689,6 @@ main {
   color: var(--muted);
 }
 
-.exp-card > p {
-  margin: 0;
-  font-size: 0.88rem;
-  line-height: 1.65;
-}
-
-/* ── About ── */
 .about-card {
   padding: 40px 36px;
   max-width: 800px;
@@ -1306,6 +1759,22 @@ main {
 
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .career-timeline {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .career-timeline::before {
+    display: none;
+  }
+
+  .lab-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1433,6 +1902,23 @@ main {
 
   .exp-meta {
     align-items: flex-start;
+  }
+
+  .career-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .pledge-card {
+    padding: 28px 24px;
+  }
+
+  .proposal-card {
+    padding: 24px 20px;
+  }
+
+  .experience-card {
+    grid-template-columns: 24px 1fr;
+    gap: 12px;
   }
 }
 

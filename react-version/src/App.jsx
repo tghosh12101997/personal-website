@@ -11,13 +11,136 @@ const LINKS = {
   cv: '/Tathagata_Ghosh_Resume.pdf',
 }
 
-const NAV_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'About', href: '#about' },
-  { label: 'Blog', href: LINKS.website },
+const NAV_ITEMS = [
+  { label: 'Home', type: 'home', href: '#home' },
+  { label: 'Journey', type: 'section', href: '#journey' },
+  { label: 'Projects', type: 'section', href: '#projects' },
+  { label: 'Experience', type: 'section', href: '#experience' },
+  { label: 'Open Science', type: 'view', view: 'openScience' },
+  { label: 'Skills', type: 'section', href: '#skills' },
+  { label: 'About', type: 'section', href: '#about' },
+  { label: 'Contact', type: 'section', href: '#contact' },
+]
+
+const CAREER_EVOLUTION_STAGES = [
+  {
+    stage: 1,
+    title: 'Operations Foundation',
+    org: 'Brandix / TTEC',
+    text: 'Learned how production, service operations, reporting, deadlines, and process coordination work in real environments.',
+  },
+  {
+    stage: 2,
+    title: 'Data and Reporting',
+    org: 'TTEC / Early analytics work',
+    text: 'Worked with monitoring, service-level visibility, reporting, fraud review, and operational decision support.',
+  },
+  {
+    stage: 3,
+    title: 'Research Data',
+    org: 'MIRACUM / OVGU',
+    text: 'Moved into research and clinical data environments, working with ETL, metadata, FAIR documentation, and research data management.',
+  },
+  {
+    stage: 4,
+    title: 'Scientific Infrastructure',
+    org: 'HZDR / DRACO DataMaster',
+    text: 'Built metadata-driven research infrastructure using MongoDB, MinIO, RDF/OWL, Streamlit, Docker, and knowledge graphs.',
+  },
+  {
+    stage: 5,
+    title: 'Full-Stack Systems',
+    org: 'OWIPL / Portfolio Projects',
+    text: 'Expanded into frontend and full-stack development to build usable platforms, APIs, dashboards, and end-to-end products.',
+  },
+]
+
+const OPEN_SCIENCE_LAB = [
+  {
+    id: 'rdj-visualizer',
+    title: 'Research Data Journey Visualizer',
+    status: 'Concept / Prototype planned',
+    description: 'An interactive visualization showing how research data moves from experiment to metadata, repository, discovery, reuse, and long-term preservation.',
+    whyItMatters: 'It explains the research data lifecycle visually and connects my DRACO, FAIR, and repository interests.',
+    relatedProjects: ['draco', 'papergraph'],
+    tech: ['React', 'D3.js', 'RDF', 'Streamlit', 'Metadata APIs'],
+  },
+  {
+    id: 'mini-cds-search',
+    title: 'Mini-CDS Semantic Search',
+    status: 'Prototype planned',
+    description: 'A prototype search interface inspired by research repositories, using metadata, embeddings, FAISS, and knowledge graph context to improve discovery.',
+    whyItMatters: 'It connects my KG-LLM-QA and PaperGraph work with repository-style search and discovery.',
+    relatedProjects: ['kgllmqa', 'papergraph'],
+    tech: ['Python', 'FAISS', 'Embeddings', 'RDF', 'FastAPI'],
+  },
+  {
+    id: 'fair-score',
+    title: 'FAIR Score Calculator',
+    status: 'Prototype planned',
+    description: 'An interactive tool that checks dataset or repository metadata against FAIR dimensions: Findable, Accessible, Interoperable, and Reusable.',
+    whyItMatters: 'It demonstrates practical FAIR thinking and could support better metadata quality during upload workflows.',
+    relatedProjects: ['draco', 'insurancefraud'],
+    tech: ['Python', 'JSON-LD', 'RDF', 'React', 'Metadata Validation'],
+  },
+  {
+    id: 'contribution-ideas',
+    title: 'Open Science Contribution Ideas',
+    status: 'Writing in progress',
+    description: 'A short proposal-style page showing ideas I would explore in a research software team: semantic search, automated metadata assistance, and multilingual discovery.',
+    whyItMatters: 'It shows technical vision and alignment with open science, not only coding ability.',
+    relatedProjects: ['kgllmqa', 'papergraph', 'draco'],
+    tech: ['Research Software', 'Metadata', 'Semantic Search', 'Documentation'],
+    opensView: true,
+  },
+]
+
+const OPEN_SCIENCE_PROPOSALS = [
+  {
+    id: 'semantic-search',
+    title: 'Semantic search enhancement for research records',
+    problem: 'Research repositories often rely on keyword search, which misses conceptual connections between datasets, publications, and experimental metadata.',
+    idea: 'Build a hybrid search layer that combines structured metadata, embeddings, and knowledge graph context to help researchers discover related records more naturally.',
+    prototype: 'Start with a small corpus of sample records, extract metadata and RDF triples, index embeddings with FAISS, and build a simple search UI that shows both keyword and semantic matches with graph context.',
+    relatedProof: ['PaperGraph AI', 'KG-LLM-QA', 'DRACO DataMaster'],
+    relatedIds: ['papergraph', 'kgllmqa', 'draco'],
+    tech: ['Python', 'FAISS', 'RDF/SPARQL', 'FastAPI', 'React'],
+    learningPlan: {
+      days30: 'Review CERN CDS/Invenio metadata models, prototype embedding pipeline on sample records, and map graph relationships.',
+      days60: 'Build hybrid search API with metadata filters, semantic ranking, and basic graph context panel.',
+      days90: 'Add evaluation queries, improve relevance tuning, and document architecture for team review.',
+    },
+  },
+  {
+    id: 'fair-assistant',
+    title: 'FAIR metadata assistant for uploads',
+    problem: 'Researchers often upload datasets with incomplete metadata, making records harder to find, understand, and reuse later.',
+    idea: 'Create an upload-time assistant that suggests metadata fields, checks FAIR dimensions, and highlights gaps before publication.',
+    prototype: 'Build a form-based upload flow with rule-based FAIR checks, suggested vocabulary from ontologies, and a simple score breakdown per FAIR principle.',
+    relatedProof: ['DRACO DataMaster', 'Insurance Fraud Pipeline', 'Research Data Management work'],
+    relatedIds: ['draco', 'insurancefraud'],
+    tech: ['Python', 'JSON Schema', 'RDF/OWL', 'React', 'MongoDB'],
+    learningPlan: {
+      days30: 'Study FAIR assessment tools and repository upload workflows; define a minimal metadata schema and scoring rubric.',
+      days60: 'Implement assistant logic with field suggestions, validation rules, and FAIR dimension feedback.',
+      days90: 'Test with sample datasets, refine UX for researchers, and prepare integration notes for a real repository.',
+    },
+  },
+  {
+    id: 'multilingual-discovery',
+    title: 'Multilingual discovery interface',
+    problem: 'Scientific knowledge is published in many languages, but discovery interfaces are often English-centric, limiting access for international research communities.',
+    idea: 'Design a discovery interface that supports multilingual metadata display, cross-language search, and language-aware filtering for research records.',
+    prototype: 'Use bilingual metadata samples, add language tags to records, and build a UI that lets users search and browse in more than one language with clear provenance.',
+    relatedProof: ['OVGU Research Data Management', 'PaperGraph AI', 'DRACO DataMaster'],
+    relatedIds: ['papergraph', 'draco'],
+    tech: ['React', 'i18n', 'Metadata APIs', 'Python', 'Elasticsearch or similar'],
+    learningPlan: {
+      days30: 'Research multilingual repository UX patterns and prepare bilingual sample metadata.',
+      days60: 'Build prototype UI with language switching, translated field labels, and cross-language search.',
+      days90: 'Evaluate discoverability with test queries, refine metadata mapping, and document scalability approach.',
+    },
+  },
 ]
 
 const JOURNEY = [
@@ -71,25 +194,58 @@ const VALUE_CARDS = [
 
 const EXPERIENCE = [
   {
-    role: 'Full-Stack Developer / Platform Builder',
-    company: 'OWIPL',
-    period: 'Oct 2024 – Present',
-    location: 'Remote',
-    text: 'Developed full-stack HR automation and analytics concepts, including platform workflows, dashboards, backend logic, and user-facing operational tools.',
+    company: 'Brandix',
+    role: 'Operations / Production Coordination Experience',
+    period: 'Feb 2019 – Oct 2019',
+      location: 'Visakhapatnam, Andhra Pradesh, India',
+    description: 'Worked in an operations-focused environment where production timelines, reporting accuracy, coordination, and process visibility were critical. This experience gave me early exposure to how real-world operational systems work: people, materials, deadlines, quality checks, and management reporting all need to stay aligned.',
+    impact: 'This shaped my interest in using data and software to improve operational visibility and decision-making.',
+    skills: ['Operations', 'Production Workflows', 'Reporting', 'Coordination', 'Process Visibility', 'Stakeholder Communication'],
   },
   {
-    role: 'Data Science and Visualization Student Assistant',
-    company: 'Helmholtz-Zentrum Dresden-Rossendorf (HZDR)',
-    period: 'Apr 2024 – Mar 2025',
-    location: 'Dresden, Germany',
-    text: 'Built DRACO DataMaster, a FAIR-oriented research data infrastructure combining metadata pipelines, MongoDB, MinIO, RDF/OWL, and Streamlit dashboards.',
+    company: 'TTEC',
+    role: 'Real-Time Analyst / Fraud Prevention Representative',
+    period: 'Jan 2020 – Sep 2021',
+    location: 'Ahmedabad, Gujarat, India',
+    description: 'Worked on workforce scheduling, intraday service-level monitoring, operational reporting, fraud investigation, customer communication, and issue resolution in a time-sensitive service environment.',
+    impact: 'This experience taught me how dashboards, metrics, and accurate reporting support operational decisions.',
+    skills: ['Workforce Analytics', 'Service Levels', 'Reporting', 'Fraud Review', 'Excel', 'Operations Monitoring'],
   },
   {
-    role: 'Research Data Management Assistant',
+    company: 'Universitätsmedizin Magdeburg / MIRACUM',
+    role: 'Technical IT Staff',
+    period: 'May 2022 – Dec 2022',
+    location: 'Magdeburg, Germany',
+    description: 'Worked on clinical research data integration using Python ETL, PostgreSQL, FHIR, OMOP, and local/intranet deployment support.',
+    impact: 'This introduced me to healthcare research data, interoperability, and structured data models.',
+    skills: ['Python', 'PostgreSQL', 'ETL', 'FHIR', 'OMOP', 'Clinical Data'],
+  },
+  {
     company: 'Otto-von-Guericke Universität Magdeburg',
+    role: 'Research Data Management Assistant',
     period: 'Mar 2023 – Sep 2023',
     location: 'Magdeburg, Germany',
-    text: 'Supported research data stewardship, DMP workflows, FAIR/CARE-aligned documentation, and bilingual web content for researchers.',
+    description: 'Supported research data stewardship, DMP workflows, FAIR/CARE-aligned documentation, RDMO/RADAR evaluation, and bilingual web content for researchers.',
+    impact: 'This strengthened my understanding of FAIR research data, metadata, and researcher-facing documentation.',
+    skills: ['FAIR', 'CARE', 'RDMO', 'RADAR', 'Documentation', 'Metadata', 'Research Support'],
+  },
+  {
+    company: 'Helmholtz-Zentrum Dresden-Rossendorf (HZDR)',
+    role: 'Data Science and Visualization Student Assistant / Master\'s Thesis',
+    period: 'Apr 2024 – Mar 2025',
+    location: 'Dresden, Germany',
+    description: 'Built DRACO DataMaster, a FAIR-oriented research data infrastructure for experimental workflows, combining metadata-driven pipelines, MongoDB, MinIO, RDF/OWL modelling, Streamlit dashboards, PyVis graph exploration, and Docker-based reproducibility.',
+    impact: 'This project connected scientific data infrastructure, knowledge graphs, dashboards, and research software engineering.',
+    skills: ['Python', 'MongoDB', 'MinIO', 'RDF/OWL', 'RDFLib', 'Streamlit', 'PyVis', 'Plotly', 'Docker'],
+  },
+  {
+    company: 'OWIPL',
+    role: 'Full-Stack Developer / Platform Builder',
+    period: 'Oct 2024 – Present',
+    location: 'Remote',
+    description: 'Developed full-stack HR automation and analytics concepts, including platform workflows, dashboards, backend logic, tenant-aware services, document pipelines, and user-facing operational tools.',
+    impact: 'This moved my work from data infrastructure toward end-to-end software products.',
+    skills: ['React', 'Node.js', 'FastAPI', 'Flask', 'MongoDB', 'Docker', 'Dashboards', 'Platform Design'],
   },
 ]
 
@@ -146,20 +302,28 @@ function ArchitectureFlow({ architecture }) {
   )
 }
 
-function Navbar({ onContact, onHome }) {
+function Navbar({ onContact, onHome, onOpenScience, onNavSection }) {
   const [open, setOpen] = useState(false)
 
-  const handleNav = (href, external) => {
+  const handleNav = (item) => {
     setOpen(false)
-    if (!external && href.startsWith('#')) {
+    if (item.type === 'view' && item.view === 'openScience') {
+      onOpenScience()
+      return
+    }
+    if (item.type === 'home') {
       onHome()
+      return
+    }
+    if (item.type === 'section') {
+      onNavSection(item.href)
     }
   }
 
   return (
     <header className="navbar">
       <div className="navbar-inner">
-        <a href="#home" className="brand" onClick={() => { setOpen(false); onHome() }}>
+        <a href="#home" className="brand" onClick={(e) => { e.preventDefault(); setOpen(false); onHome() }}>
           <span className="brand-logo">TG</span>
           <span className="brand-name">TATHAGATA GHOSH</span>
         </a>
@@ -176,15 +340,16 @@ function Navbar({ onContact, onHome }) {
 
         <nav className={`nav ${open ? 'nav-open' : ''}`}>
           <ul className="nav-list">
-            {NAV_LINKS.map((link) => (
-              <li key={link.label}>
+            {NAV_ITEMS.map((item) => (
+              <li key={item.label}>
                 <a
-                  href={link.href}
-                  target={link.href.startsWith('http') ? '_blank' : undefined}
-                  rel={link.href.startsWith('http') ? 'noreferrer' : undefined}
-                  onClick={() => handleNav(link.href, link.href.startsWith('http'))}
+                  href={item.href || '#'}
+                  onClick={(e) => {
+                    e.preventDefault()
+                    handleNav(item)
+                  }}
                 >
-                  {link.label}
+                  {item.label}
                 </a>
               </li>
             ))}
@@ -198,6 +363,182 @@ function Navbar({ onContact, onHome }) {
         </nav>
       </div>
     </header>
+  )
+}
+
+function CareerEvolution() {
+  return (
+    <section id="journey" className="section career-evolution">
+      <div className="section-head">
+        <h2>Career Evolution</h2>
+        <p className="career-subtitle">My path was not linear, and that is the point.</p>
+      </div>
+      <div className="career-intro glass">
+        <p>
+          I started in operations, where I saw how real-world workflows depend on timing, coordination, and reliable information.
+          Then I moved into data, where I learned how to measure systems and turn raw information into insight.
+          Research software taught me how to structure complex scientific data so it can be reused and trusted.
+          Frontend development taught me how to make that work visible and usable.
+          Full-stack development now lets me connect the whole chain: data, backend logic, databases, interfaces, and users.
+        </p>
+      </div>
+      <div className="career-timeline">
+        {CAREER_EVOLUTION_STAGES.map((stage) => (
+          <article key={stage.stage} className="career-stage glass">
+            <div className="career-stage-num">Stage {stage.stage}</div>
+            <h3>{stage.title}</h3>
+            <p className="career-stage-org">{stage.org}</p>
+            <p className="career-stage-text">{stage.text}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function OpenScienceLab({ onOpenProject, onOpenScienceView }) {
+  return (
+    <section id="open-science-lab" className="section open-science-lab">
+      <div className="section-head">
+        <h2>Open Science Lab</h2>
+        <p>Small prototypes and ideas for research repositories, FAIR metadata, semantic discovery, and open science infrastructure.</p>
+      </div>
+      <div className="lab-grid">
+        {OPEN_SCIENCE_LAB.map((lab) => (
+          <article key={lab.id} className="lab-card glass">
+            <div className="lab-card-head">
+              <h3>{lab.title}</h3>
+              <span className="status-badge">{lab.status}</span>
+            </div>
+            <p className="lab-description">{lab.description}</p>
+            <div className="lab-why">
+              <span className="lab-label">Why it matters</span>
+              <p>{lab.whyItMatters}</p>
+            </div>
+            <div className="lab-related">
+              <span className="lab-label">Related projects</span>
+              <div className="lab-related-links">
+                {lab.relatedProjects.map((pid) => {
+                  const proj = getProjectById(pid)
+                  return proj ? (
+                    <button key={pid} type="button" className="related-link-btn" onClick={() => onOpenProject(pid)}>
+                      {proj.title}
+                    </button>
+                  ) : null
+                })}
+              </div>
+            </div>
+            <div className="lab-tech">
+              {lab.tech.map((t) => (
+                <span key={t} className="skill-tag">{t}</span>
+              ))}
+            </div>
+            {lab.opensView && (
+              <button type="button" className="btn btn-outline btn-sm" onClick={onOpenScienceView}>
+                Read Contribution Ideas
+              </button>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function OpenSciencePledge() {
+  return (
+    <section className="section open-science-pledge">
+      <div className="pledge-card glass">
+        <h2>Open Science Pledge</h2>
+        <p>
+          I believe research software should make knowledge easier to preserve, discover, understand, and reuse.
+          My goal is to build systems that respect metadata, reproducibility, openness, and user needs.
+          Whether the system is a dashboard, repository interface, knowledge graph, or search tool, the purpose is the same:
+          help people turn complex information into shared progress.
+        </p>
+      </div>
+    </section>
+  )
+}
+
+function OpenScienceView({ onBack, onOpenProject }) {
+  return (
+    <div className="open-science-view">
+      <div className="os-view-hero glass">
+        <button type="button" className="btn btn-ghost back-button" onClick={onBack}>
+          ← Back to Home
+        </button>
+        <h1>Open Science &amp; Repository Ideas</h1>
+        <p className="os-view-intro">
+          If I joined a research software team, these are the kinds of problems I would be excited to explore.
+          Each idea below connects to work I have already done in metadata, knowledge graphs, FAIR data, and user-facing research tools.
+        </p>
+      </div>
+
+      <div className="proposal-grid">
+        {OPEN_SCIENCE_PROPOSALS.map((proposal) => (
+          <article key={proposal.id} className="proposal-card glass">
+            <h2>{proposal.title}</h2>
+
+            <div className="proposal-block">
+              <h3>Problem</h3>
+              <p>{proposal.problem}</p>
+            </div>
+
+            <div className="proposal-block">
+              <h3>Idea</h3>
+              <p>{proposal.idea}</p>
+            </div>
+
+            <div className="proposal-block">
+              <h3>How I would prototype it</h3>
+              <p>{proposal.prototype}</p>
+            </div>
+
+            <div className="proposal-block">
+              <h3>Related portfolio proof</h3>
+              <div className="proposal-proof-links">
+                {proposal.relatedIds.map((pid) => {
+                  const proj = getProjectById(pid)
+                  return proj ? (
+                    <button key={pid} type="button" className="related-link-btn" onClick={() => onOpenProject(pid)}>
+                      {proj.title}
+                    </button>
+                  ) : null
+                })}
+              </div>
+            </div>
+
+            <div className="proposal-block">
+              <h3>Tech stack</h3>
+              <div className="lab-tech">
+                {proposal.tech.map((t) => (
+                  <span key={t} className="skill-tag">{t}</span>
+                ))}
+              </div>
+            </div>
+
+            <div className="proposal-block learning-plan">
+              <h3>Learning plan</h3>
+              <div className="learning-grid">
+                <div className="learning-item">
+                  <span className="learning-days">First 30 days</span>
+                  <p>{proposal.learningPlan.days30}</p>
+                </div>
+                <div className="learning-item">
+                  <span className="learning-days">Days 31–60</span>
+                  <p>{proposal.learningPlan.days60}</p>
+                </div>
+                <div className="learning-item">
+                  <span className="learning-days">Days 61–90</span>
+                  <p>{proposal.learningPlan.days90}</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
   )
 }
 
@@ -497,6 +838,12 @@ function ProjectDetail({ project, onBack, onOpenRelated }) {
             ))}
           </div>
         </section>
+        {project.openScienceRelevance && (
+          <section className="case-section glass case-section-wide relevance-block">
+            <h2>Why this matters for research software</h2>
+            <p>{project.openScienceRelevance}</p>
+          </section>
+        )}
         <section className="case-section glass case-section-wide">
           <h2>What It Demonstrates</h2>
           <p>{project.demonstrates}</p>
@@ -607,22 +954,37 @@ function Experience() {
     <section id="experience" className="section">
       <div className="section-head">
         <h2>Experience</h2>
-        <p>Roles where I connected data systems, research software, and product development.</p>
+        <p>From operations and reporting to research data infrastructure, knowledge graphs, and full-stack product development.</p>
       </div>
-      <div className="experience-list">
-        {EXPERIENCE.map((job) => (
-          <article key={`${job.company}-${job.period}`} className="exp-card glass">
-            <div className="exp-top">
-              <div>
-                <h3>{job.role}</h3>
-                <p className="exp-company">{job.company}</p>
+      <div className="experience-timeline">
+        {EXPERIENCE.map((job, index) => (
+          <article key={`${job.company}-${job.period}`} className="experience-card glass">
+            <div className="exp-marker" aria-hidden="true">
+              <span className="exp-marker-dot" />
+              {index < EXPERIENCE.length - 1 && <span className="exp-marker-line" />}
+            </div>
+            <div className="exp-card-content">
+              <div className="exp-top">
+                <div>
+                  <p className="exp-company">{job.company}</p>
+                  <h3>{job.role}</h3>
+                </div>
+                <div className="exp-meta">
+                  <span>{job.period}</span>
+                  <span>{job.location}</span>
+                </div>
               </div>
-              <div className="exp-meta">
-                <span>{job.period}</span>
-                <span>{job.location}</span>
+              <p className="exp-description">{job.description}</p>
+              <div className="exp-impact">
+                <span className="impact-badge">Impact</span>
+                <p>{job.impact}</p>
+              </div>
+              <div className="exp-skills">
+                {job.skills.map((skill) => (
+                  <span key={skill} className="skill-tag">{skill}</span>
+                ))}
               </div>
             </div>
-            <p>{job.text}</p>
           </article>
         ))}
       </div>
@@ -644,6 +1006,16 @@ function About() {
           and decision makers to explore, understand, and act with confidence.
         </p>
       </div>
+      <div id="contact" className="contact-card glass">
+        <h2>Contact</h2>
+        <p>Open to full-time roles in research software, full-stack development, and data infrastructure.</p>
+        <div className="contact-links">
+          <a href={LINKS.email} className="btn btn-outline btn-sm">Email</a>
+          <a href={LINKS.linkedin} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">LinkedIn</a>
+          <a href={LINKS.github} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">GitHub</a>
+          <a href={LINKS.cv} download className="btn btn-primary btn-sm">Download CV</a>
+        </div>
+      </div>
     </section>
   )
 }
@@ -656,15 +1028,18 @@ function Footer() {
   )
 }
 
-function HomePage({ onOpenProject, activeFilter, onFilterChange }) {
+function HomePage({ onOpenProject, activeFilter, onFilterChange, onOpenScienceView }) {
   return (
     <>
       <Hero />
+      <CareerEvolution />
       <ProjectSection onOpen={onOpenProject} activeFilter={activeFilter} onFilterChange={onFilterChange} />
+      <OpenScienceLab onOpenProject={onOpenProject} onOpenScienceView={onOpenScienceView} />
+      <OpenSciencePledge />
+      <Experience />
       <Skills />
       <Stats />
       <WhyFullStack />
-      <Experience />
       <About />
     </>
   )
@@ -673,9 +1048,11 @@ function HomePage({ onOpenProject, activeFilter, onFilterChange }) {
 export default function App() {
   const [selectedProject, setSelectedProject] = useState(null)
   const [activeFilter, setActiveFilter] = useState('All')
+  const [activeView, setActiveView] = useState('home')
 
   const openProject = (id) => {
     setSelectedProject(id)
+    setActiveView('home')
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
@@ -687,10 +1064,37 @@ export default function App() {
     }, 50)
   }
 
+  const goHome = () => {
+    setSelectedProject(null)
+    setActiveView('home')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const openOpenScience = () => {
+    setSelectedProject(null)
+    setActiveView('openScience')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const closeOpenScience = () => {
+    setActiveView('home')
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const scrollToSection = (href) => {
+    setSelectedProject(null)
+    setActiveView('home')
+    setTimeout(() => {
+      const id = href.replace('#', '')
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+    }, 50)
+  }
+
   const scrollToContact = () => {
     setSelectedProject(null)
+    setActiveView('home')
     setTimeout(() => {
-      document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })
+      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
     }, 50)
   }
 
@@ -700,6 +1104,7 @@ export default function App() {
       const id = hash.replace('project/', '')
       if (getProjectById(id)) {
         setSelectedProject(id)
+        setActiveView('home')
       }
     }
   }, [])
@@ -716,7 +1121,12 @@ export default function App() {
 
   return (
     <div className="app">
-      <Navbar onContact={scrollToContact} onHome={closeProject} />
+      <Navbar
+        onContact={scrollToContact}
+        onHome={goHome}
+        onOpenScience={openOpenScience}
+        onNavSection={scrollToSection}
+      />
       <main>
         {project ? (
           <ProjectDetail
@@ -724,11 +1134,14 @@ export default function App() {
             onBack={closeProject}
             onOpenRelated={openProject}
           />
+        ) : activeView === 'openScience' ? (
+          <OpenScienceView onBack={closeOpenScience} onOpenProject={openProject} />
         ) : (
           <HomePage
             onOpenProject={openProject}
             activeFilter={activeFilter}
             onFilterChange={setActiveFilter}
+            onOpenScienceView={openOpenScience}
           />
         )}
       </main>
