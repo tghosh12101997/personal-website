@@ -2,9 +2,9 @@ export const CAREER_EVOLUTION_STAGES = [
   {
     stage: 1,
     title: 'Operations Foundation',
-    period: 'Brandix / TTEC',
-    text: 'Learned how production, service operations, reporting, deadlines, quality pressure, and process coordination work in real environments.',
-    tags: ['Operations', 'Reporting', 'Coordination', 'Process Visibility'],
+    period: 'Brandix',
+    text: 'Redesigned garment production workflows using Lean, Kanban, Six Sigma, and JIT — learning how dashboards, traceability, and synchronized operations reduce defects and improve decisions in real manufacturing environments.',
+    tags: ['Lean', 'Kanban', 'Dashboards', 'JIT', 'Process Visibility'],
   },
   {
     stage: 2,
@@ -39,13 +39,13 @@ export const CAREER_EVOLUTION_STAGES = [
 export const EXPERIENCE = [
   {
     organization: 'Brandix',
-    role: 'Operations / Production Coordination Experience',
-    period: 'Add exact dates later',
-    location: 'Sri Lanka / India',
-    context: 'Worked in an operations-focused environment where production timelines, reporting accuracy, coordination, and process visibility were critical.',
-    whatIDid: 'Supported operational workflows involving timelines, reporting, quality awareness, process coordination, and communication between people and workstreams.',
-    impact: 'This gave me my first understanding of how real-world systems depend on reliable information. It later shaped my interest in dashboards, data visibility, and software that helps teams make better decisions.',
-    skills: ['Operations', 'Production Workflows', 'Reporting', 'Coordination', 'Process Visibility', 'Stakeholder Communication'],
+    role: 'Executive Trainee',
+    period: 'Feb 2019 – Aug 2019',
+    location: 'Visakhapatnam, Andhra Pradesh, India',
+    context: 'Worked in a garment manufacturing environment where production defects, batch traceability, line synchronization, and shipment compliance were critical operational challenges.',
+    whatIDid: 'Led the end-to-end redesign of garment production workflow to reduce systemic defects using Lean (Kanban), Six Sigma (DMAIC), and Just-in-Time principles. Introduced destination-based line segregation with color-coded Kanban cards and batch labels, installed shop-floor dashboards for live WIP and throughput visibility, synchronized cutting-to-stitching handover to under 30 minutes, consolidated QA into a single hub with balanced workload allocation, redesigned post-QA flow for straight-line movement, and built a smart final staging zone with shipment-linked barcoding and real-time packing monitors.',
+    impact: 'Reduced defect rate by ~45% within four months (from ~21–22% to ~12%), nearly eliminated missing-garment incidents, and improved on-time shipment compliance by 30%. This laid foundational experience in process digitization, operational transparency, and human-centered workflow design — principles I now apply in data infrastructure, visualization, and FAIR-compliant knowledge systems.',
+    skills: ['Lean Manufacturing', 'Kanban', 'Six Sigma (DMAIC)', 'Just-in-Time', 'Production Dashboards', 'Process Visibility', 'Quality Improvement', 'Workflow Design'],
   },
   {
     organization: 'TTEC',
