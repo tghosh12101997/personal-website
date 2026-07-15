@@ -11,9 +11,22 @@ const LINKS = {
   github: 'https://github.com/tghosh12101997',
   website: 'https://ghoshtathagata.de/',
   linkedin: 'https://www.linkedin.com/in/t-ghosh/',
-  email: 'mailto:contact@example.com',
+  email: 'mailto:gh.tathagata@gmail.com',
+  emailDisplay: 'gh.tathagata@gmail.com',
+  phone: 'tel:+4915208258194',
+  phoneDisplay: '+49 152 0825 8194',
+  address: '0402, Wather-Rathenau str. 56, Magdeburg, Germany',
   cv: '/Tathagata_Ghosh_Resume.pdf',
 }
+
+const CONTACT_DETAILS = [
+  { label: 'Address', value: LINKS.address, href: null },
+  { label: 'Email', value: LINKS.emailDisplay, href: LINKS.email },
+  { label: 'Phone', value: LINKS.phoneDisplay, href: LINKS.phone },
+  { label: 'LinkedIn', value: 'linkedin.com/in/t-ghosh', href: LINKS.linkedin },
+  { label: 'GitHub', value: 'github.com/tghosh12101997', href: LINKS.github },
+  { label: 'Website', value: 'ghoshtathagata.de', href: LINKS.website },
+]
 
 const NAV_ITEMS = [
   { label: 'Home', type: 'home', href: '#home' },
@@ -501,6 +514,7 @@ function Hero() {
           <a href={LINKS.github} target="_blank" rel="noreferrer" className="social-btn">GitHub</a>
           <a href={LINKS.linkedin} target="_blank" rel="noreferrer" className="social-btn">LinkedIn</a>
           <a href={LINKS.email} className="social-btn">Email</a>
+          <a href={LINKS.phone} className="social-btn">Phone</a>
         </div>
       </div>
 
@@ -1266,8 +1280,16 @@ function About() {
           <h3>At a glance</h3>
           <dl className="about-facts">
             <div className="about-fact">
-              <dt>Location</dt>
-              <dd>Magdeburg, Germany</dd>
+              <dt>Address</dt>
+              <dd>{LINKS.address}</dd>
+            </div>
+            <div className="about-fact">
+              <dt>Email</dt>
+              <dd><a href={LINKS.email} className="about-contact-link">{LINKS.emailDisplay}</a></dd>
+            </div>
+            <div className="about-fact">
+              <dt>Phone</dt>
+              <dd><a href={LINKS.phone} className="about-contact-link">{LINKS.phoneDisplay}</a></dd>
             </div>
             <div className="about-fact">
               <dt>Current focus</dt>
@@ -1308,10 +1330,35 @@ function Contact() {
         <p>
           Interested in research software, full-stack development, or data infrastructure roles? I&apos;d love to hear from teams building products where data quality, openness, and usability matter.
         </p>
+
+        <dl className="contact-details">
+          {CONTACT_DETAILS.map((item) => (
+            <div key={item.label} className="contact-detail">
+              <dt>{item.label}</dt>
+              <dd>
+                {item.href ? (
+                  <a
+                    href={item.href}
+                    target={item.href.startsWith('http') ? '_blank' : undefined}
+                    rel={item.href.startsWith('http') ? 'noreferrer' : undefined}
+                    className="contact-detail-link"
+                  >
+                    {item.value}
+                  </a>
+                ) : (
+                  item.value
+                )}
+              </dd>
+            </div>
+          ))}
+        </dl>
+
         <div className="contact-links">
           <a href={LINKS.email} className="btn btn-outline btn-sm">Email</a>
+          <a href={LINKS.phone} className="btn btn-outline btn-sm">Phone</a>
           <a href={LINKS.linkedin} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">LinkedIn</a>
           <a href={LINKS.github} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">GitHub</a>
+          <a href={LINKS.website} target="_blank" rel="noreferrer" className="btn btn-outline btn-sm">Website</a>
           <a href={LINKS.cv} download className="btn btn-primary btn-sm">Download CV</a>
         </div>
       </div>

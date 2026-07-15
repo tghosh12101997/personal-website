@@ -2396,9 +2396,57 @@ main {
 }
 
 .contact-card p {
-  margin: 0 0 20px;
+  margin: 0 0 24px;
   font-size: 0.92rem;
   line-height: 1.65;
+}
+
+.contact-details {
+  margin: 0 0 24px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 28px;
+}
+
+.contact-detail {
+  display: grid;
+  gap: 4px;
+}
+
+.contact-detail dt {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue2);
+}
+
+.contact-detail dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.contact-detail-link {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-detail-link:hover {
+  color: var(--blue2);
+}
+
+.about-contact-link {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.about-contact-link:hover {
+  color: var(--blue2);
 }
 
 .contact-links {
@@ -2793,6 +2841,10 @@ main {
   }
 
   .skills-matrix-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-details {
     grid-template-columns: 1fr;
   }
 
