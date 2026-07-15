@@ -10,8 +10,8 @@ export const CAREER_EVOLUTION_STAGES = [
     stage: 2,
     title: 'Data and Monitoring',
     period: 'TTEC / Early analytics work',
-    text: 'Worked with workforce visibility, WFM scheduling (IEX NICE, Aspect WFM), service-level monitoring, Airbnb fraud prevention, reporting, and real-time operational decision support at TTEC.',
-    tags: ['Workforce Management', 'Service Levels', 'Real-Time Ops', 'Fraud Prevention', 'Reporting'],
+    text: 'Worked with workforce visibility, WFM scheduling (IEX NICE, Aspect WFM), service-level monitoring, Power BI reporting, Airbnb fraud prevention, and real-time operational decision support at TTEC.',
+    tags: ['Workforce Management', 'Power BI', 'Service Levels', 'Real-Time Ops', 'Fraud Prevention', 'Reporting'],
   },
   {
     stage: 3,
@@ -53,7 +53,7 @@ export const EXPERIENCE = [
     period: 'Jan 2020 – Sep 2021',
     location: 'Ahmedabad, Gujarat, India',
     context: 'Worked in a time-sensitive BPO/service operations environment across two roles: first on fraud prevention for Airbnb, then on workforce scheduling and real-time service-level management for multi-skilled agent teams.',
-    whatIDid: 'As Fraud Prevention Representative (Jan–Oct 2020), worked on Airbnb fraud prevention through chat and email, identifying and resolving fraud patterns while meeting daily productivity and quality targets and handling customer concerns. As Real-Time Analyst (Nov 2020–Sep 2021), managed workforce scheduling and planning using IEX NICE and Aspect WFM, coordinated staffing across multiple lines of business, tracked absenteeism, monitored intraday volume and service-level performance, and interfaced with clients in weekly staffing reviews. Supported real-time resource optimization, PTO coordination, shrinkage planning, and remote-team operational monitoring to keep staffing aligned with service-level targets.',
+    whatIDid: 'As Fraud Prevention Representative (Jan–Oct 2020), worked on Airbnb fraud prevention through chat and email, identifying and resolving fraud patterns while meeting daily productivity and quality targets and handling customer concerns. As Real-Time Analyst (Nov 2020–Sep 2021), managed workforce scheduling and planning using IEX NICE and Aspect WFM, coordinated staffing across multiple lines of business, tracked absenteeism, monitored intraday volume and service-level performance, and interfaced with clients in weekly staffing reviews. Built and maintained Power BI reports and dashboards for workforce, service-level, and operational metrics to support real-time decisions. Supported real-time resource optimization, PTO coordination, shrinkage planning, and remote-team operational monitoring to keep staffing aligned with service-level targets.',
     impact: 'This experience taught me how real-time metrics, workforce visibility, and accurate operational reporting support decisions under pressure — an early foundation for the dashboards, monitoring, and data-driven workflow thinking I later applied in analytics and software roles.',
     skills: [
       'IEX NICE',
@@ -65,6 +65,7 @@ export const EXPERIENCE = [
       'Process Optimization',
       'Downtime Reduction',
       'Data Visualization',
+      'Power BI',
       'Fraud Detection',
       'Fraud Investigations',
       'Customer Support',

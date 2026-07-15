@@ -178,6 +178,7 @@ export const SKILL_GROUPS = [
       { name: 'Responsive Design', level: 'intermediate' },
       { name: 'Recharts', level: 'working' },
       { name: 'Grafana', level: 'working' },
+      { name: 'Power BI', level: 'working' },
       { name: 'SAP Analytics Cloud', level: 'working' },
     ],
   },
